@@ -1807,3 +1807,17 @@
   - https://www.cfa.go.jp/policies/hitori-oya
   published_slug: shinmama_aijou_tarinai_fuan
   published: '2026-11-27'
+- slug: hatsuiku-sanseiji-kenshin-basics
+  type: basics
+  title_seed: 3歳児健診の「できない」に悩まない！公的基準と準備の基本
+  angle: 健診の目的は判定ではなく発達サポートへの接続/未達成項目の受け止め方と当日のコツ/公的ガイドラインに基づく基本の解説
+  category: hatsuiku
+  official_sources:
+  - https://www.cfa.go.jp/policies/boshihoken
+  - https://www.jpeds.or.jp/
+  ref_urls: []
+  status: published
+  generated: true
+  stage: age3_pre
+  published_slug: hatsuiku-sanseiji-kenshin-basics
+  published: '2026-11-28'

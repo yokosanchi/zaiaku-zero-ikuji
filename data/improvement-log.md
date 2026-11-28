@@ -213,3 +213,5 @@
 - 2026-11-27 🔧 点検 `shinmama-otousan-wa-kikareta` — 問題なし
 - 2026-11-28 ➕ 新規 `shinmama-mensetsu-kouryu-sen-hiki` (basics / shinmama) — 元パートナーとの面会交流がしんどい時の考え方と心の線引きの基本
 - 2026-11-28 🔧 点検 `shinmama-mensetsu-kouryu-sen-hiki` — 問題なし
+- 2026-11-28 ➕ 新規 `hatsuiku-sanseiji-kenshin-basics` (basics / hatsuiku) — 3歳児健診の「できない」に悩まない！公的基準と準備の基本
+- 2026-11-28 🔧 点検 `hatsuiku-sanseiji-kenshin-basics` — 問題なし
