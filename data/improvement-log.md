@@ -215,3 +215,5 @@
 - 2026-11-28 🔧 点検 `shinmama-mensetsu-kouryu-sen-hiki` — 問題なし
 - 2026-11-28 ➕ 新規 `hatsuiku-sanseiji-kenshin-basics` (basics / hatsuiku) — 3歳児健診の「できない」に悩まない！公的基準と準備の基本
 - 2026-11-28 🔧 点検 `hatsuiku-sanseiji-kenshin-basics` — 問題なし
+- 2026-11-29 ➕ 新規 `youjishoku-reitou-subsc-service` (service / gohan) — 幼児食作りに疲れたら頼って大丈夫。市販冷凍フード＆レトルトで心の余裕を取り戻す方法
+- 2026-11-29 🔧 点検 `shinmama-renai-saikon-zaiakukan` — 問題なし

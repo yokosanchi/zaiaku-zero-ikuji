@@ -1821,3 +1821,17 @@
   stage: age3_pre
   published_slug: hatsuiku-sanseiji-kenshin-basics
   published: '2026-11-28'
+- slug: youjishoku-reitou-subsc-service
+  type: service
+  title_seed: 幼児食作りに疲れたら頼りたい市販冷凍フード＆レトルト活用術
+  angle: 離乳食完了後の食事作りに罪悪感を持たない考え方/市販幼児食や冷凍宅配サービスの賢い活用法/栄養バランスの悩みを専門家に相談できる公的窓口の紹介
+  category: gohan
+  official_sources:
+  - https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000134208.html
+  - https://www.cfa.go.jp/policies/boshihoken
+  ref_urls: []
+  status: published
+  generated: true
+  stage: age3_pre
+  published_slug: youjishoku-reitou-subsc-service
+  published: '2026-11-29'
