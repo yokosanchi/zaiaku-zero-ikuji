@@ -1835,3 +1835,15 @@
   stage: age3_pre
   published_slug: youjishoku-reitou-subsc-service
   published: '2026-11-29'
+- slug: ninshin-uenoko-asabi-zaiakukan
+  type: voice
+  title_seed: 妊娠中に上の子と遊べない罪悪感｜当事者の声と公的支援の活用法
+  angle: 遊べない罪悪感に悩む当事者のリアルな声/体調優先で問題ないとする公的・発達的見解/ファミサポなど公的支援サービスの具体的な取り入れ方
+  category: kakawari
+  official_sources:
+  - https://www.cfa.go.jp/policies/taibatsu
+  - https://www.cfa.go.jp/policies/jidougyakutai
+  ref_urls: []
+  status: queued
+  generated: true
+  stage: ninshin
