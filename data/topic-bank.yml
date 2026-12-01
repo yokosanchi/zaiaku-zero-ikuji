@@ -1844,6 +1844,8 @@
   - https://www.cfa.go.jp/policies/taibatsu
   - https://www.cfa.go.jp/policies/jidougyakutai
   ref_urls: []
-  status: queued
+  status: published
   generated: true
   stage: ninshin
+  published_slug: ninshin-uenoko-asabi-zaiakukan
+  published: '2026-12-01'

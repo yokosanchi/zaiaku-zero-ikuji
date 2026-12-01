@@ -217,3 +217,5 @@
 - 2026-11-28 🔧 点検 `hatsuiku-sanseiji-kenshin-basics` — 問題なし
 - 2026-11-29 ➕ 新規 `youjishoku-reitou-subsc-service` (service / gohan) — 幼児食作りに疲れたら頼って大丈夫。市販冷凍フード＆レトルトで心の余裕を取り戻す方法
 - 2026-11-29 🔧 点検 `shinmama-renai-saikon-zaiakukan` — 問題なし
+- 2026-12-01 ➕ 新規 `ninshin-uenoko-asabi-zaiakukan` (voice / kakawari) — 妊娠中に上の子と遊べない…罪悪感を抱えるママへ伝えたい体調優先の考え方と公的支援
+- 2026-12-01 🔧 点検 `ninshin-uenoko-asabi-zaiakukan` — 問題なし
