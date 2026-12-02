@@ -1849,3 +1849,17 @@
   stage: ninshin
   published_slug: ninshin-uenoko-asabi-zaiakukan
   published: '2026-12-01'
+- slug: age3-odekake-dekinai-hi-cheer
+  type: cheer
+  title_seed: 3歳前の「靴履かない」で出かけられなかった日、自分を責めなくていい
+  angle: 一歩も外に出られなかった日も子どもの安全を守り切ったことを肯定/SNSの楽しそうなお出かけ写真と比較しない/「何もしなかった一日」の価値をそっと再定義
+  category: kokoro
+  official_sources:
+  - https://www.cfa.go.jp/
+  - https://www.mhlw.go.jp/kokoro/
+  ref_urls: []
+  status: published
+  generated: true
+  stage: age3_pre
+  published_slug: age3-odekake-dekinai-hi-cheer
+  published: '2026-12-02'

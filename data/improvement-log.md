@@ -219,3 +219,5 @@
 - 2026-11-29 🔧 点検 `shinmama-renai-saikon-zaiakukan` — 問題なし
 - 2026-12-01 ➕ 新規 `ninshin-uenoko-asabi-zaiakukan` (voice / kakawari) — 妊娠中に上の子と遊べない…罪悪感を抱えるママへ伝えたい体調優先の考え方と公的支援
 - 2026-12-01 🔧 点検 `ninshin-uenoko-asabi-zaiakukan` — 問題なし
+- 2026-12-02 ➕ 新規 `age3-odekake-dekinai-hi-cheer` (cheer / kokoro) — 「靴履かない」で出かけられなかった今日、自分を責めなくて大丈夫
+- 2026-12-02 🔧 点検 `age3-odekake-dekinai-hi-cheer` — 問題なし
