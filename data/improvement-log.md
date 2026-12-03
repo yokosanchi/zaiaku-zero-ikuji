@@ -221,3 +221,5 @@
 - 2026-12-01 🔧 点検 `ninshin-uenoko-asabi-zaiakukan` — 問題なし
 - 2026-12-02 ➕ 新規 `age3-odekake-dekinai-hi-cheer` (cheer / kokoro) — 「靴履かない」で出かけられなかった今日、自分を責めなくて大丈夫
 - 2026-12-02 🔧 点検 `age3-odekake-dekinai-hi-cheer` — 問題なし
+- 2026-12-03 ➕ 新規 `sns-gakudo-gps-smartphone-trend` (trend / sns) — 小学生のGPS・スマホ解禁に焦らなくて大丈夫！周りと比べず「我が家サイズ」で選ぶヒント
+- 2026-12-03 🔧 点検 `shinmama-taichou-fuan-taisaku` — 問題なし

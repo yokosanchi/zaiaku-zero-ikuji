@@ -1863,3 +1863,16 @@
   stage: age3_pre
   published_slug: age3-odekake-dekinai-hi-cheer
   published: '2026-12-02'
+- slug: sns-gakudo-gps-smartphone-trend
+  type: trend
+  title_seed: SNSで焦る小学生のGPS・スマホ解禁論争、我が家のペースで考えるヒント
+  angle: SNSの『周りは持っている』投稿による焦りを整理/防犯に応じた公的機関の指針を参考に解説/断定せず自家の生活スタイルに合う選択を後押し
+  category: sns
+  official_sources:
+  - https://www.cfa.go.jp/
+  ref_urls: []
+  status: published
+  generated: true
+  stage: gakudo
+  published_slug: sns-gakudo-gps-smartphone-trend
+  published: '2026-12-03'
