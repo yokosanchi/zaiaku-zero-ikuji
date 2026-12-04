@@ -1890,3 +1890,16 @@
   stage: ninshin
   published_slug: ninshin-sango-care-basics
   published: '2026-12-04'
+- slug: gakudo-rusuban-mimamori-service
+  type: service
+  title_seed: 小学生の留守番・放課後を助ける！見守りサービスと公的支援の活用法
+  angle: 親の精神的負担を減らす公的ファミサポや児童館の活用/市販の見守りGPS・キッズ用便利ツールの比較/手抜きではなく安全と心のゆとりを得る選択肢として提案
+  category: kurashi
+  official_sources:
+  - https://www.caa.go.jp/policies/policy/consumer_safety/child/
+  ref_urls: []
+  status: published
+  generated: true
+  stage: gakudo
+  published_slug: gakudo-rusuban-mimamori-service
+  published: '2026-12-04'

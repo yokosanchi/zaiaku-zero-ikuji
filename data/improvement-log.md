@@ -225,3 +225,5 @@
 - 2026-12-03 🔧 点検 `shinmama-taichou-fuan-taisaku` — 問題なし
 - 2026-12-04 ➕ 新規 `ninshin-sango-care-basics` (basics / sango) — 産後ケア事業ってどう使う？妊娠中から知りたい公的支援の基本
 - 2026-12-04 🔧 点検 `ninshin-sango-care-basics` — 問題なし（産後うつカテゴリのためリライトは行わず）
+- 2026-12-04 ➕ 新規 `gakudo-rusuban-mimamori-service` (service / kurashi) — 小学生の留守番・放課後不安はGPSやサービスに頼って大丈夫！親の心を守る選択肢
+- 2026-12-04 🔧 点検 `gakudo-rusuban-mimamori-service` — 問題なし
