@@ -1876,3 +1876,17 @@
   stage: gakudo
   published_slug: sns-gakudo-gps-smartphone-trend
   published: '2026-12-03'
+- slug: ninshin-sango-care-basics
+  type: basics
+  title_seed: 産後ケア事業ってどう使う？妊娠中から知りたい公的支援の基本
+  angle: 宿泊・日帰り・訪問などの種類や公的補助の仕組みを解説/申請時期や自治体の相談窓口の使い方を無理なく整理/産後に一人で抱え込まないための準備
+  category: sango
+  official_sources:
+  - https://www.mhlw.go.jp/kokoro/
+  - https://www.cfa.go.jp/policies/boshihoken
+  ref_urls: []
+  status: published
+  generated: true
+  stage: ninshin
+  published_slug: ninshin-sango-care-basics
+  published: '2026-12-04'

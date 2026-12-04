@@ -223,3 +223,5 @@
 - 2026-12-02 🔧 点検 `age3-odekake-dekinai-hi-cheer` — 問題なし
 - 2026-12-03 ➕ 新規 `sns-gakudo-gps-smartphone-trend` (trend / sns) — 小学生のGPS・スマホ解禁に焦らなくて大丈夫！周りと比べず「我が家サイズ」で選ぶヒント
 - 2026-12-03 🔧 点検 `shinmama-taichou-fuan-taisaku` — 問題なし
+- 2026-12-04 ➕ 新規 `ninshin-sango-care-basics` (basics / sango) — 産後ケア事業ってどう使う？妊娠中から知りたい公的支援の基本
+- 2026-12-04 🔧 点検 `ninshin-sango-care-basics` — 問題なし（産後うつカテゴリのためリライトは行わず）

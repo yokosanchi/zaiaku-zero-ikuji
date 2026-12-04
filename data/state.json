@@ -1,6 +1,6 @@
 {
-  "rotation_index": 111,
-  "last_run": "2026-12-03",
+  "rotation_index": 112,
+  "last_run": "2026-12-04",
   "published": [
     {
       "slug": "sns-neteru-aida-ni-kaji",
@@ -667,6 +667,12 @@
       "type": "trend",
       "category": "sns",
       "date": "2026-12-03"
+    },
+    {
+      "slug": "ninshin-sango-care-basics",
+      "type": "basics",
+      "category": "sango",
+      "date": "2026-12-04"
     }
   ],
   "improve": {
@@ -780,6 +786,7 @@
     "shinmama-renai-saikon-zaiakukan": "2026-11-29",
     "ninshin-uenoko-asabi-zaiakukan": "2026-12-01",
     "age3-odekake-dekinai-hi-cheer": "2026-12-02",
-    "shinmama-taichou-fuan-taisaku": "2026-12-03"
+    "shinmama-taichou-fuan-taisaku": "2026-12-03",
+    "ninshin-sango-care-basics": "2026-12-04"
   }
 }
