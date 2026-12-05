@@ -227,3 +227,5 @@
 - 2026-12-04 🔧 点検 `ninshin-sango-care-basics` — 問題なし（産後うつカテゴリのためリライトは行わず）
 - 2026-12-04 ➕ 新規 `gakudo-rusuban-mimamori-service` (service / kurashi) — 小学生の留守番・放課後不安はGPSやサービスに頼って大丈夫！親の心を守る選択肢
 - 2026-12-04 🔧 点検 `gakudo-rusuban-mimamori-service` — 問題なし
+- 2026-12-05 ➕ 新規 `ninshin-taijuu-kanri-stress-voice` (voice / kokoro) — 妊娠中の体重管理がつらいあなたへ。自分を責めずに母子の健康を守る考え方
+- 2026-12-05 🔧 点検 `ninshin-taijuu-kanri-stress-voice` — 問題なし

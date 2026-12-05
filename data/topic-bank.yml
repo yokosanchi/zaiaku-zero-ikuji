@@ -1903,3 +1903,17 @@
   stage: gakudo
   published_slug: gakudo-rusuban-mimamori-service
   published: '2026-12-04'
+- slug: ninshin-taijuu-kanri-stress-voice
+  type: voice
+  title_seed: 妊娠中の体重管理につらくなったら／改定された公的目安と当事者のリアルな声
+  angle: 厚労省が改定した妊婦の体重増加目安の公的事実を提示/管理プレッシャーに悩む当事者のリアルな声/完璧を目指さず母子の健康を最優先にする考え方を提示
+  category: kokoro
+  official_sources:
+  - https://www.cfa.go.jp/
+  - https://www.mhlw.go.jp/kokoro/
+  ref_urls: []
+  status: published
+  generated: true
+  stage: ninshin
+  published_slug: ninshin-taijuu-kanri-stress-voice
+  published: '2026-12-05'
