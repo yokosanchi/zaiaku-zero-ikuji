@@ -229,3 +229,5 @@
 - 2026-12-04 🔧 点検 `gakudo-rusuban-mimamori-service` — 問題なし
 - 2026-12-05 ➕ 新規 `ninshin-taijuu-kanri-stress-voice` (voice / kokoro) — 妊娠中の体重管理がつらいあなたへ。自分を責めずに母子の健康を守る考え方
 - 2026-12-05 🔧 点検 `ninshin-taijuu-kanri-stress-voice` — 問題なし
+- 2026-12-06 ➕ 新規 `age3-gohan-nokosareta-hi-cheer` (cheer / gohan) — 作っても残されたご飯を捨てる夜。胸が痛むあなたへ
+- 2026-12-06 🔧 点検 `age3-gohan-nokosareta-hi-cheer` — 問題なし

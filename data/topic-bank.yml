@@ -1917,3 +1917,17 @@
   stage: ninshin
   published_slug: ninshin-taijuu-kanri-stress-voice
   published: '2026-12-05'
+- slug: age3-gohan-nokosareta-hi-cheer
+  type: cheer
+  title_seed: 作っても残されたご飯を捨てる夜。胸が痛むあなたへ送るエッセイ
+  angle: 一生懸命作ったのに残されて落ち込む夜の肯定 / 完食に縛られず食卓に出した行動自体を称える視点 / 親の心の平和を最優先にして罪悪感を手放す考え方
+  category: gohan
+  official_sources:
+  - https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000134208.html
+  - https://www.cfa.go.jp/policies/boshihoken
+  ref_urls: []
+  status: published
+  generated: true
+  stage: age3_pre
+  published_slug: age3-gohan-nokosareta-hi-cheer
+  published: '2026-12-06'
