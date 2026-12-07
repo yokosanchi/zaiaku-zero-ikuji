@@ -1931,3 +1931,14 @@
   stage: age3_pre
   published_slug: age3-gohan-nokosareta-hi-cheer
   published: '2026-12-06'
+- slug: sns-maternity-life-hikaku-trend
+  type: trend
+  title_seed: SNSの完璧な妊娠生活と比べて落ち込む夜に｜理想と現実のギャップを解く
+  angle: SNSの煌びやかなマタニティ投稿で焦る心理を整理 / 厚労省指針等を元に妊娠中の休養の重要性を解説 / 他人と比較せず無理なく過ごす考え方を提案
+  category: sns
+  official_sources:
+  - https://www.cfa.go.jp/
+  ref_urls: []
+  status: queued
+  generated: true
+  stage: ninshin
