@@ -1944,3 +1944,16 @@
   stage: ninshin
   published_slug: sns-maternity-life-hikaku-trend
   published: '2026-12-08'
+- slug: ninshin-heya-zukuri-anzen-basics
+  type: basics
+  title_seed: 妊娠中から始める赤ちゃんを迎える部屋づくりの基本と安全対策
+  angle: 公的機関の事故予防ガイドに基づき最低限必要な部屋配置を解説 / 完璧を目指さず「これだけで十分」な基準を提示 / 妊婦の体調を最優先にする無理のない準備手順
+  category: kurashi
+  official_sources:
+  - https://www.caa.go.jp/policies/policy/consumer_safety/child/
+  ref_urls: []
+  status: published
+  generated: true
+  stage: ninshin
+  published_slug: ninshin-heya-zukuri-anzen-basics
+  published: '2026-12-08'

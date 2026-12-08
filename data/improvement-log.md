@@ -233,3 +233,5 @@
 - 2026-12-06 🔧 点検 `age3-gohan-nokosareta-hi-cheer` — 問題なし
 - 2026-12-08 ➕ 新規 `sns-maternity-life-hikaku-trend` (trend / sns) — SNSで完璧なマタニティライフを見て落ち込む夜に。理想と現実のギャップを手放す考え方
 - 2026-12-08 🔧 点検 `shinmama-yoikuhi-todokoru-kihon` — 問題なし
+- 2026-12-08 ➕ 新規 `ninshin-heya-zukuri-anzen-basics` (basics / kurashi) — 妊娠中から始める赤ちゃん部屋づくりの基本と安全対策
+- 2026-12-08 🔧 点検 `ninshin-heya-zukuri-anzen-basics` — 問題なし
