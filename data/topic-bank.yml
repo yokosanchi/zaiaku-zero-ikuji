@@ -1939,6 +1939,8 @@
   official_sources:
   - https://www.cfa.go.jp/
   ref_urls: []
-  status: queued
+  status: published
   generated: true
   stage: ninshin
+  published_slug: sns-maternity-life-hikaku-trend
+  published: '2026-12-08'

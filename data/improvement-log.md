@@ -231,3 +231,5 @@
 - 2026-12-05 🔧 点検 `ninshin-taijuu-kanri-stress-voice` — 問題なし
 - 2026-12-06 ➕ 新規 `age3-gohan-nokosareta-hi-cheer` (cheer / gohan) — 作っても残されたご飯を捨てる夜。胸が痛むあなたへ
 - 2026-12-06 🔧 点検 `age3-gohan-nokosareta-hi-cheer` — 問題なし
+- 2026-12-08 ➕ 新規 `sns-maternity-life-hikaku-trend` (trend / sns) — SNSで完璧なマタニティライフを見て落ち込む夜に。理想と現実のギャップを手放す考え方
+- 2026-12-08 🔧 点検 `shinmama-yoikuhi-todokoru-kihon` — 問題なし

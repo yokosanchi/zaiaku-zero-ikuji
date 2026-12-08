@@ -1,6 +1,6 @@
 {
-  "rotation_index": 115,
-  "last_run": "2026-12-06",
+  "rotation_index": 116,
+  "last_run": "2026-12-08",
   "published": [
     {
       "slug": "sns-neteru-aida-ni-kaji",
@@ -691,6 +691,12 @@
       "type": "cheer",
       "category": "gohan",
       "date": "2026-12-06"
+    },
+    {
+      "slug": "sns-maternity-life-hikaku-trend",
+      "type": "trend",
+      "category": "sns",
+      "date": "2026-12-08"
     }
   ],
   "improve": {
@@ -808,6 +814,7 @@
     "ninshin-sango-care-basics": "2026-12-04",
     "gakudo-rusuban-mimamori-service": "2026-12-04",
     "ninshin-taijuu-kanri-stress-voice": "2026-12-05",
-    "age3-gohan-nokosareta-hi-cheer": "2026-12-06"
+    "age3-gohan-nokosareta-hi-cheer": "2026-12-06",
+    "shinmama-yoikuhi-todokoru-kihon": "2026-12-08"
   }
 }
