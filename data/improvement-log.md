@@ -235,3 +235,5 @@
 - 2026-12-08 🔧 点検 `shinmama-yoikuhi-todokoru-kihon` — 問題なし
 - 2026-12-08 ➕ 新規 `ninshin-heya-zukuri-anzen-basics` (basics / kurashi) — 妊娠中から始める赤ちゃん部屋づくりの基本と安全対策
 - 2026-12-08 🔧 点検 `ninshin-heya-zukuri-anzen-basics` — 問題なし
+- 2026-12-09 ➕ 新規 `age3-kaji-shien-tetsudai-service` (service / kurashi) — 3歳児のイヤイヤ期家事は頼ってOK！市販グッズと一時預かりで心が軽くなる方法
+- 2026-12-09 🔧 点検 `age3-kaji-shien-tetsudai-service` — 問題なし

@@ -1957,3 +1957,16 @@
   stage: ninshin
   published_slug: ninshin-heya-zukuri-anzen-basics
   published: '2026-12-08'
+- slug: age3-kaji-shien-tetsudai-service
+  type: service
+  title_seed: 3歳児のイヤイヤ期家事を乗り切る市販便利グッズと自治体の一時預かり活用術
+  angle: 手伝いたがる時期の家事ストレスを市販グッズで軽減 / 公的サービスや一時預かりの具体的な利用ガイド / 自分の時間を確保する罪悪感のない工夫
+  category: kurashi
+  official_sources:
+  - https://www.caa.go.jp/policies/policy/consumer_safety/child/
+  ref_urls: []
+  status: published
+  generated: true
+  stage: age3_pre
+  published_slug: age3-kaji-shien-tetsudai-service
+  published: '2026-12-09'
