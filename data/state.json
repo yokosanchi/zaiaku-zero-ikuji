@@ -1,5 +1,5 @@
 {
-  "rotation_index": 119,
+  "rotation_index": 120,
   "last_run": "2026-12-10",
   "published": [
     {
@@ -715,6 +715,12 @@
       "type": "voice",
       "category": "hatsuiku",
       "date": "2026-12-10"
+    },
+    {
+      "slug": "age3-arukanai-dakko-genkai-cheer",
+      "type": "cheer",
+      "category": "kakawari",
+      "date": "2026-12-10"
     }
   ],
   "improve": {
@@ -836,6 +842,7 @@
     "shinmama-yoikuhi-todokoru-kihon": "2026-12-08",
     "ninshin-heya-zukuri-anzen-basics": "2026-12-08",
     "age3-kaji-shien-tetsudai-service": "2026-12-09",
-    "age3-undou-shishin-hikaku-voice": "2026-12-10"
+    "age3-undou-shishin-hikaku-voice": "2026-12-10",
+    "age3-arukanai-dakko-genkai-cheer": "2026-12-10"
   }
 }

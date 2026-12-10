@@ -1984,3 +1984,17 @@
   stage: age3_pre
   published_slug: age3-undou-shishin-hikaku-voice
   published: '2026-12-10'
+- slug: age3-arukanai-dakko-genkai-cheer
+  type: cheer
+  title_seed: 3歳児の「歩かない」に途方に暮れる日。今日を乗り切っただけで十分な理由
+  angle: 抱っこに応えられない体力限界を否定せず寄り添う/幼児期の移動時の葛藤は発達過程の自然な姿だと伝える/親の安全と体力温存を最優先にしていい視点を提示
+  category: kakawari
+  official_sources:
+  - https://www.cfa.go.jp/policies/taibatsu
+  - https://www.cfa.go.jp/policies/jidougyakutai
+  ref_urls: []
+  status: published
+  generated: true
+  stage: age3_pre
+  published_slug: age3-arukanai-dakko-genkai-cheer
+  published: '2026-12-10'

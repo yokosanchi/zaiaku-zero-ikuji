@@ -239,3 +239,5 @@
 - 2026-12-09 🔧 点検 `age3-kaji-shien-tetsudai-service` — 問題なし
 - 2026-12-10 ➕ 新規 `age3-undou-shishin-hikaku-voice` (voice / hatsuiku) — 「周りは体操教室へ…」焦る3歳児の習い事問題と日々の遊びで育つ運動機能
 - 2026-12-10 🔧 点検 `age3-undou-shishin-hikaku-voice` — 問題なし
+- 2026-12-10 ➕ 新規 `age3-arukanai-dakko-genkai-cheer` (cheer / kakawari) — 3歳児の「歩かない」に途方に暮れる日。今日を乗り切ったあなたへ
+- 2026-12-10 🔧 点検 `age3-arukanai-dakko-genkai-cheer` — 問題なし
