@@ -1970,3 +1970,17 @@
   stage: age3_pre
   published_slug: age3-kaji-shien-tetsudai-service
   published: '2026-12-09'
+- slug: age3-undou-shishin-hikaku-voice
+  type: voice
+  title_seed: 「周りは体操教室へ」焦る3歳児親のリアルと幼児期運動指針の現実
+  angle: 体操教室に通わせられない罪悪感の声を紹介/文科省「幼児期運動指針」に基づく遊びの意義を整理/習い事に限定せず普段の動きを肯定する視点を提示
+  category: hatsuiku
+  official_sources:
+  - https://www.cfa.go.jp/policies/boshihoken
+  - https://www.jpeds.or.jp/
+  ref_urls: []
+  status: published
+  generated: true
+  stage: age3_pre
+  published_slug: age3-undou-shishin-hikaku-voice
+  published: '2026-12-10'
