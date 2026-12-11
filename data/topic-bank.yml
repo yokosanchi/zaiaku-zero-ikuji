@@ -1998,3 +1998,15 @@
   stage: age3_pre
   published_slug: age3-arukanai-dakko-genkai-cheer
   published: '2026-12-10'
+- slug: sns-3sai-madeni-yarubeki-trend
+  type: trend
+  title_seed: SNSで流れる「3歳までにやるべきこと」に焦る夜に知りたいこと
+  angle: バズ動画のチェックリスト化による焦りを整理/発達の個人の幅と公的情報を提示/できている関わりに目を向ける考え方
+  category: hatsuiku
+  official_sources:
+  - https://www.cfa.go.jp/policies/boshihoken
+  - https://www.jpeds.or.jp/
+  ref_urls: []
+  status: queued
+  generated: true
+  stage: age3_pre
