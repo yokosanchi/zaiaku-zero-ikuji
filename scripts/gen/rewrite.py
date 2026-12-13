@@ -36,17 +36,29 @@ def concept_rewrite(draft: dict, topic: dict) -> dict:
             art[k] = out[k].strip()
 
     # 1) 禁止語の除去（最大2回の言い換えパス）
+    #    タイトルと本文は別々に直す（本文だけ直してもタイトルの禁止語は消えないため）
     for _ in range(2):
-        hits = check_banned(art["title"] + "\n" + art["body_md"])
-        if not hits:
-            break
-        log(f"  rewrite: 禁止語 {hits} → 言い換え")
-        art["body_md"] = generate(
-            "次の記事本文から、禁止語「" + "」「".join(hits) + "」を、"
-            "意味を変えずに一切使わない表現へ全て書き換えてください。"
-            "マークダウンの見出し・箇条書き構造は保ち、本文だけを返してください。\n\n"
-            + art["body_md"]
-        ).strip()
+        title_hits = check_banned(art["title"])
+        if title_hits:
+            log(f"  rewrite: タイトルに禁止語 {title_hits} → 言い換え")
+            new_title = generate(
+                "次の記事タイトルから、禁止語「" + "」「".join(title_hits) + "」を、"
+                "かぎかっこ内の引用も含めて一切使わない表現に書き換えてください"
+                "（例：「やるべきこと」→「やること」）。タイトル1行だけを返してください。\n\n"
+                + art["title"]
+            ).strip()
+            if new_title:
+                art["title"] = new_title.splitlines()[0].lstrip("# ").strip()
+
+        body_hits = check_banned(art["body_md"])
+        if body_hits:
+            log(f"  rewrite: 禁止語 {body_hits} → 言い換え")
+            art["body_md"] = generate(
+                "次の記事本文から、禁止語「" + "」「".join(body_hits) + "」を、"
+                "意味を変えずに一切使わない表現へ全て書き換えてください。"
+                "マークダウンの見出し・箇条書き構造は保ち、本文だけを返してください。\n\n"
+                + art["body_md"]
+            ).strip()
     if check_banned(art["title"] + "\n" + art["body_md"]):
         raise RuntimeError("禁止語を除去できませんでした")
 
