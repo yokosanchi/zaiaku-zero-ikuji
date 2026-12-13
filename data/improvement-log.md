@@ -241,3 +241,5 @@
 - 2026-12-10 🔧 点検 `age3-undou-shishin-hikaku-voice` — 問題なし
 - 2026-12-10 ➕ 新規 `age3-arukanai-dakko-genkai-cheer` (cheer / kakawari) — 3歳児の「歩かない」に途方に暮れる日。今日を乗り切ったあなたへ
 - 2026-12-10 🔧 点検 `age3-arukanai-dakko-genkai-cheer` — 問題なし
+- 2026-12-13 ➕ 新規 `sns-3sai-madeni-yarubeki-trend` (trend / hatsuiku) — 「3歳までにやること」SNSのチェックリストに焦る夜に伝えたい大切なこと
+- 2026-12-13 🔧 点検 `shinmama-yowane-mieru-zaiakukan` — 問題なし

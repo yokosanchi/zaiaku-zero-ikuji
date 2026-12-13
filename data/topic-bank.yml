@@ -2007,6 +2007,8 @@
   - https://www.cfa.go.jp/policies/boshihoken
   - https://www.jpeds.or.jp/
   ref_urls: []
-  status: queued
+  status: published
   generated: true
   stage: age3_pre
+  published_slug: sns-3sai-madeni-yarubeki-trend
+  published: '2026-12-13'
