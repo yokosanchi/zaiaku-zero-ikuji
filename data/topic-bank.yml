@@ -2012,3 +2012,15 @@
   stage: age3_pre
   published_slug: sns-3sai-madeni-yarubeki-trend
   published: '2026-12-13'
+- slug: ninshin-suimin-shise-basics
+  type: basics
+  title_seed: 妊娠中の眠れなさ・横になり方の基本と無理のない休むコツ
+  angle: 妊娠期の快適な寝姿勢の公的な基本解説 / 眠れない夜も体を横にするだけで休息になる考え方 / 眠気や倦怠感で動けない自分を責めない工夫
+  category: nenne
+  official_sources:
+  - https://www.cfa.go.jp/policies/boshihoken
+  - https://www.jpeds.or.jp/
+  ref_urls: []
+  status: queued
+  generated: true
+  stage: ninshin
