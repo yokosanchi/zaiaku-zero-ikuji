@@ -243,3 +243,5 @@
 - 2026-12-10 🔧 点検 `age3-arukanai-dakko-genkai-cheer` — 問題なし
 - 2026-12-13 ➕ 新規 `sns-3sai-madeni-yarubeki-trend` (trend / hatsuiku) — 「3歳までにやること」SNSのチェックリストに焦る夜に伝えたい大切なこと
 - 2026-12-13 🔧 点検 `shinmama-yowane-mieru-zaiakukan` — 問題なし
+- 2026-12-15 ➕ 新規 `ninshin-suimin-shise-basics` (basics / nenne) — 妊娠中のおやすみ時間の基本／夜眠れない・横になるだけでも大丈夫
+- 2026-12-15 🔧 点検 `ninshin-suimin-shise-basics` — 問題なし
