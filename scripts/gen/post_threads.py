@@ -22,6 +22,7 @@ import urllib.request
 
 import re
 
+from .guardrails import check_banned, check_governance
 from .util import CATEGORY_LABEL, log
 
 SITE = "https://zaiaku-zero-ikuji.pages.dev"
@@ -61,6 +62,43 @@ def _build_tags(meta: dict) -> list[str]:
     return out
 
 
+def _summary_points(body_md: str) -> list[str]:
+    """記事の「## まとめ」にある箇条書きを取り出す（投稿に載せる要点）。"""
+    m = re.search(r"^## [^\n]*まとめ[^\n]*\n(.*?)(?=^## |\Z)", body_md or "", re.M | re.S)
+    if not m:
+        return []
+    points: list[str] = []
+    for line in m.group(1).splitlines():
+        item = re.match(r"^[-*・]\s+(.+)", line)
+        if not item:
+            continue
+        text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", item.group(1))  # リンクは文字だけ残す
+        text = text.replace("**", "").strip().rstrip("。")
+        if text:
+            points.append(text)
+    return points[:3]
+
+
+def _compose_value_post(meta: dict, hook: str, url: str, tagline: str) -> str | None:
+    """投稿だけでも役に立つ形（一文＋まとめの要点＋続きのリンク）。組めなければ None。"""
+    # 産後うつの記事は相談窓口の案内と切り離して抜き出さない
+    if meta.get("category") == "sango":
+        return None
+    points = _summary_points(meta.get("body_md") or "")
+    while len(points) >= 2:
+        parts = [hook] if hook else []
+        parts.append("\n".join(f"・{p}" for p in points))
+        parts.append(f"続きはこちら\n{url}")
+        parts.append(tagline)
+        text = "\n\n".join(parts)
+        excerpt = "\n".join([hook, *points])
+        # 抜き出しで注意書きが落ちる（対で書くルールを満たさない）場合は使わない
+        if len(text) <= _LIMIT and not check_banned(excerpt) and not check_governance(excerpt):
+            return text
+        points = points[:-1]
+    return None
+
+
 def compose_post(meta: dict, slug: str, tags: list[str] | None = None) -> str:
     """記事メタから投稿本文を組み立てる（500字以内）。"""
     tag_list = tags or _build_tags(meta) or DEFAULT_TAGS
@@ -74,6 +112,11 @@ def compose_post(meta: dict, slug: str, tags: list[str] | None = None) -> str:
     # SEO向けのdescriptionよりSNSの一文として自然なので優先する。
     hook_text = (meta.get("thumbHook") or meta.get("description") or "").strip()
 
+    value_post = _compose_value_post(meta, hook_text, url, tagline)
+    if value_post:
+        return value_post
+
+    # 要点を載せられない記事は、従来の形（一文＋タイトル＋リンク）で投稿する
     def build(hook: str) -> str:
         # 「タイトル→説明文→リンク→タグ」という並びは、いかにもRSS自動転載ボットの
         # テンプレに見えやすく、Threadsでは人間の投稿に比べて伸びにくい傾向がある。
