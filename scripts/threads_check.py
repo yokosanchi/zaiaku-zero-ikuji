@@ -32,7 +32,7 @@ def _load_dotenv() -> None:
 
 
 def _meta_from_path(p: pathlib.Path) -> dict:
-    fm = p.read_text(encoding="utf-8").split("---", 2)[1]
+    _, fm, body = p.read_text(encoding="utf-8").split("---", 2)
 
     def g(k: str) -> str:
         m = re.search(rf'^{k}:\s*"?(.+?)"?\s*$', fm, re.M)
@@ -51,6 +51,7 @@ def _meta_from_path(p: pathlib.Path) -> dict:
         "thumbHook": g("thumbHook"),
         "category": g("category"),
         "tags": g_list("tags"),
+        "body_md": body,
     }
 
 
