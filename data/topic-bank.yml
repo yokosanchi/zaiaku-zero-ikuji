@@ -2026,3 +2026,17 @@
   stage: ninshin
   published_slug: ninshin-suimin-shise-basics
   published: '2026-12-15'
+- slug: gakudo-chushoku-taikou-service
+  type: service
+  title_seed: 長期休みの学童弁当初制作りの負担を減らす！市販弁当・宅配サービス活用法
+  angle: 長期休暇の昼食作りや弁当準備の重圧を減らす視点/学童向けお弁当宅配や冷凍おかずの選択肢/完璧を目指さず便利サービスを使う罪悪感をほぐす
+  category: gohan
+  official_sources:
+  - https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000134208.html
+  - https://www.cfa.go.jp/policies/boshihoken
+  ref_urls: []
+  status: published
+  generated: true
+  stage: gakudo
+  published_slug: gakudo-chushoku-taikou-service
+  published: '2026-12-16'

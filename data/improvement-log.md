@@ -245,3 +245,5 @@
 - 2026-12-13 🔧 点検 `shinmama-yowane-mieru-zaiakukan` — 問題なし
 - 2026-12-15 ➕ 新規 `ninshin-suimin-shise-basics` (basics / nenne) — 妊娠中のおやすみ時間の基本／夜眠れない・横になるだけでも大丈夫
 - 2026-12-15 🔧 点検 `ninshin-suimin-shise-basics` — 問題なし
+- 2026-12-16 ➕ 新規 `gakudo-chushoku-taikou-service` (service / gohan) — 学童の弁当作りに限界を感じたら。宅配や市販品を頼る選択は心と笑顔を守るスマートな選択
+- 2026-12-16 🔧 点検 `gakudo-chushoku-taikou-service` — 問題なし
