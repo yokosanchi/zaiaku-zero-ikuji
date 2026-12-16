@@ -247,3 +247,5 @@
 - 2026-12-15 🔧 点検 `ninshin-suimin-shise-basics` — 問題なし
 - 2026-12-16 ➕ 新規 `gakudo-chushoku-taikou-service` (service / gohan) — 学童の弁当作りに限界を感じたら。宅配や市販品を頼る選択は心と笑顔を守るスマートな選択
 - 2026-12-16 🔧 点検 `gakudo-chushoku-taikou-service` — 問題なし
+- 2026-12-16 ➕ 新規 `gakudo-asagohan-monosashi-data-voice` (voice / gohan) — 「完璧な朝ごはん」じゃなくて大丈夫。毎朝の食事の悩みと現実的な乗り切り方
+- 2026-12-16 🔧 点検 `gakudo-asagohan-monosashi-data-voice` — 問題なし

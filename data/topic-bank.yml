@@ -2040,3 +2040,17 @@
   stage: gakudo
   published_slug: gakudo-chushoku-taikou-service
   published: '2026-12-16'
+- slug: gakudo-asagohan-monosashi-data-voice
+  type: voice
+  title_seed: 「完璧な朝食」でなくて大丈夫。小学生の朝ごはん悩みと公的データの現実
+  angle: SNSの豪華な朝食比較で焦る声/文科省等の公的データに基づく「十分な朝食」のライン/毎朝を乗り切る現実的な体験談
+  category: gohan
+  official_sources:
+  - https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000134208.html
+  - https://www.cfa.go.jp/policies/boshihoken
+  ref_urls: []
+  status: published
+  generated: true
+  stage: gakudo
+  published_slug: gakudo-asagohan-monosashi-data-voice
+  published: '2026-12-16'
