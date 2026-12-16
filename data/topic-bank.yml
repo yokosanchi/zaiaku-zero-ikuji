@@ -2054,3 +2054,17 @@
   stage: gakudo
   published_slug: gakudo-asagohan-monosashi-data-voice
   published: '2026-12-16'
+- slug: age3-yada-kokoro-oya-cheer
+  type: cheer
+  title_seed: 「何でもイヤ」に傷つく日。思い通りにいかないのは育て方のせいじゃない
+  angle: イヤイヤ期の強い拒否に落ち込む親の感情に寄り添い肯定 / 発達過程における拒否の公的知見に触れつつ罪悪感を和らげる / 完璧を目指さず今日をやり過ごした自分を労う
+  category: kokoro
+  official_sources:
+  - https://www.cfa.go.jp/
+  - https://www.mhlw.go.jp/kokoro/
+  ref_urls: []
+  status: published
+  generated: true
+  stage: age3_pre
+  published_slug: age3-yada-kokoro-oya-cheer
+  published: '2026-12-16'

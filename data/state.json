@@ -1,5 +1,5 @@
 {
-  "rotation_index": 124,
+  "rotation_index": 125,
   "last_run": "2026-12-16",
   "published": [
     {
@@ -745,6 +745,12 @@
       "type": "voice",
       "category": "gohan",
       "date": "2026-12-16"
+    },
+    {
+      "slug": "age3-yada-kokoro-oya-cheer",
+      "type": "cheer",
+      "category": "kokoro",
+      "date": "2026-12-16"
     }
   ],
   "improve": {
@@ -871,6 +877,7 @@
     "shinmama-yowane-mieru-zaiakukan": "2026-12-13",
     "ninshin-suimin-shise-basics": "2026-12-15",
     "gakudo-chushoku-taikou-service": "2026-12-16",
-    "gakudo-asagohan-monosashi-data-voice": "2026-12-16"
+    "gakudo-asagohan-monosashi-data-voice": "2026-12-16",
+    "age3-yada-kokoro-oya-cheer": "2026-12-16"
   }
 }

@@ -249,3 +249,5 @@
 - 2026-12-16 🔧 点検 `gakudo-chushoku-taikou-service` — 問題なし
 - 2026-12-16 ➕ 新規 `gakudo-asagohan-monosashi-data-voice` (voice / gohan) — 「完璧な朝ごはん」じゃなくて大丈夫。毎朝の食事の悩みと現実的な乗り切り方
 - 2026-12-16 🔧 点検 `gakudo-asagohan-monosashi-data-voice` — 問題なし
+- 2026-12-16 ➕ 新規 `age3-yada-kokoro-oya-cheer` (cheer / kokoro) — 「何でもイヤ！」に傷ついた今日を過ごしたあなたへ
+- 2026-12-16 🔧 点検 `age3-yada-kokoro-oya-cheer` — 問題なし
