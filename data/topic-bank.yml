@@ -2068,3 +2068,15 @@
   stage: age3_pre
   published_slug: age3-yada-kokoro-oya-cheer
   published: '2026-12-16'
+- slug: sns-gakudo-are-kokoro-trend
+  type: trend
+  title_seed: SNSで話題の「学童荒れ」にどう向き合う？親の負担を減らす視点
+  angle: SNSで共感が集まる帰宅後の癇癪の背景を整理/外で頑張った反動と捉える専門的な見方/怒ってしまった自分を責めず省エネ対応する工夫
+  category: kokoro
+  official_sources:
+  - https://www.cfa.go.jp/
+  - https://www.mhlw.go.jp/kokoro/
+  ref_urls: []
+  status: queued
+  generated: true
+  stage: gakudo
