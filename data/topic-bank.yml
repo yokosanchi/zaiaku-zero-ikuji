@@ -2077,6 +2077,8 @@
   - https://www.cfa.go.jp/
   - https://www.mhlw.go.jp/kokoro/
   ref_urls: []
-  status: queued
+  status: published
   generated: true
   stage: gakudo
+  published_slug: sns-gakudo-are-kokoro-trend
+  published: '2026-12-17'

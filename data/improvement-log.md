@@ -251,3 +251,5 @@
 - 2026-12-16 🔧 点検 `gakudo-asagohan-monosashi-data-voice` — 問題なし
 - 2026-12-16 ➕ 新規 `age3-yada-kokoro-oya-cheer` (cheer / kokoro) — 「何でもイヤ！」に傷ついた今日を過ごしたあなたへ
 - 2026-12-16 🔧 点検 `age3-yada-kokoro-oya-cheer` — 問題なし
+- 2026-12-17 ➕ 新規 `sns-gakudo-are-kokoro-trend` (trend / kokoro) — 学童から帰るとイライラ＆癇癪…SNSで話題の「学童荒れ」に寄り添う省エネ対処法
+- 2026-12-17 🔧 点検 `shinmama_aijou_tarinai_fuan` — 問題なし
