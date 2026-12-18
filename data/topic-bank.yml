@@ -2082,3 +2082,15 @@
   stage: gakudo
   published_slug: sns-gakudo-are-kokoro-trend
   published: '2026-12-17'
+- slug: age3-yojishoku-henshoku-kihon-basics
+  type: basics
+  title_seed: 3歳からの偏食・小食に悩んだら。完璧を求めない幼児食の「基本のき」
+  angle: 厚労省の幼児食指針をベースにした栄養基準の考え方 / 「食べない」時の短期的・長期的アプローチの基本 / 親の罪悪感を減らす食事作りの割り切りポイント
+  category: gohan
+  official_sources:
+  - https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000134208.html
+  - https://www.cfa.go.jp/policies/boshihoken
+  ref_urls: []
+  status: queued
+  generated: true
+  stage: age3_pre
