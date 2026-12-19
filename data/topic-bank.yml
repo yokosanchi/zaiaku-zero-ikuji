@@ -2091,6 +2091,8 @@
   - https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000134208.html
   - https://www.cfa.go.jp/policies/boshihoken
   ref_urls: []
-  status: queued
+  status: published
   generated: true
   stage: age3_pre
+  published_slug: age3-yojishoku-henshoku-kihon-basics
+  published: '2026-12-19'

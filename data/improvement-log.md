@@ -253,3 +253,5 @@
 - 2026-12-16 🔧 点検 `age3-yada-kokoro-oya-cheer` — 問題なし
 - 2026-12-17 ➕ 新規 `sns-gakudo-are-kokoro-trend` (trend / kokoro) — 学童から帰るとイライラ＆癇癪…SNSで話題の「学童荒れ」に寄り添う省エネ対処法
 - 2026-12-17 🔧 点検 `shinmama_aijou_tarinai_fuan` — 問題なし
+- 2026-12-19 ➕ 新規 `age3-yojishoku-henshoku-kihon-basics` (basics / gohan) — 3歳からの偏食・小食に悩んだら。完璧を求めない幼児食の「基本のき」
+- 2026-12-19 🔧 点検 `age3-yojishoku-henshoku-kihon-basics` — 問題なし
