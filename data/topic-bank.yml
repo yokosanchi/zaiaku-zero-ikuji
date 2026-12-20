@@ -2096,3 +2096,15 @@
   stage: age3_pre
   published_slug: age3-yojishoku-henshoku-kihon-basics
   published: '2026-12-19'
+- slug: ninshin-toshoku-subsc-service
+  type: service
+  title_seed: 妊娠中の料理がつらい日に頼れる宅配弁当と自治体サポートの活用法
+  angle: 体調不良時の食事準備を市販宅配食や公的サービスで省力化する選択肢/栄養面への過度な負担感を和らげ休養を優先/自治体の助成や使い方のコツを紹介
+  category: gohan
+  official_sources:
+  - https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000134208.html
+  - https://www.cfa.go.jp/policies/boshihoken
+  ref_urls: []
+  status: queued
+  generated: true
+  stage: ninshin
