@@ -29,7 +29,8 @@ SITE = "https://zaiaku-zero-ikuji.pages.dev"
 BRAND_TAG = "#罪悪感ゼロ育児"
 DEFAULT_TAGS = ["#育児", "#新米ママ", "#新米パパ", "#罪悪感ゼロ育児"]
 _BASE = "https://graph.threads.net/v1.0"
-_LIMIT = 480  # 公式上限500。余裕をみる
+_LIMIT = 500
+# 公式上限500
 
 
 def _creds() -> dict | None:
@@ -100,43 +101,60 @@ def _compose_value_post(meta: dict, hook: str, url: str, tagline: str) -> str | 
 
 
 def compose_post(meta: dict, slug: str, tags: list[str] | None = None) -> str:
-    """記事メタから投稿本文を組み立てる（500字以内）。"""
-    tag_list = tags or _build_tags(meta) or DEFAULT_TAGS
-    tagline = " ".join(tag_list)
+    """記事メタから投稿本文を組み立てる（500字以内、ハッシュタグなし）。
+
+    型: タイトル → description → 箇条書き（本文のH2見出し最大2つ）→
+    返信を促す問い → リンク。tags引数は互換のため残すが使わない。
+    """
     # Threads経由の流入を GA4 / Cloudflare Web Analytics で追えるようUTMを付与。
     # 末尾スラッシュ付きにして、Cloudflare Pages の /slug → /slug/ リダイレクトを挟まない
     # （リダイレクトを経由しないので UTM が確実にそのまま着地ページに届く）。
     url = f"{SITE}/blog/{slug.strip('/')}/?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
     title = (meta.get("title") or "").strip()
-    # thumbHookはサムネ用に設計済みの「読み手のペイン起点のキャッチ」。
-    # SEO向けのdescriptionよりSNSの一文として自然なので優先する。
-    hook_text = (meta.get("thumbHook") or meta.get("description") or "").strip()
+    description = (meta.get("description") or "").strip()
+    nl = chr(10)
 
-    value_post = _compose_value_post(meta, hook_text, url, tagline)
-    if value_post:
-        return value_post
+    # 答えを全部出さないよう、箇条書きは本文のH2見出しを最大2つまでにする。
+    headings: list[str] = []
+    for line in (meta.get("body_md") or "").splitlines():
+        stripped = line.strip()
+        if not stripped.startswith("## ") or stripped.startswith("### "):
+            continue
+        heading = stripped[3:].strip().strip("#").strip()
+        heading = heading.replace("**", "").replace("`", "")
+        if heading and "まとめ" not in heading:
+            headings.append(heading)
+        if len(headings) >= 2:
+            break
 
-    # 要点を載せられない記事は、従来の形（一文＋タイトル＋リンク）で投稿する
-    def build(hook: str) -> str:
-        # 「タイトル→説明文→リンク→タグ」という並びは、いかにもRSS自動転載ボットの
-        # テンプレに見えやすく、Threadsでは人間の投稿に比べて伸びにくい傾向がある。
-        # ペイン起点の一文を最初に置いて共感で止めてから、タイトルとリンクをひとまとまりで
-        # 添える方が、実際に人が書いた投稿に近い流れになる。
-        parts = []
-        if hook:
-            parts.append(hook)
-        title_and_url = f"{title}\n{url}" if title else url
-        parts.append(title_and_url)
-        parts.append(tagline)
-        return "\n\n".join(parts)
+    def build(desc: str, heads: list[str], ttl: str) -> str:
+        parts: list[str] = []
+        if ttl:
+            parts.append(ttl)
+        if desc:
+            parts.append(desc)
+        if heads:
+            parts.append("こんなことを書いています👇" + nl + nl.join(f"・{h}" for h in heads))
+        parts.append("みなさんは、こういうときどうしていますか？")
+        parts.append(f"詳しくはこちら👇{nl}{url}")
+        return (nl + nl).join(parts)
 
-    hook = hook_text
-    text = build(hook)
-    while hook and len(text) > _LIMIT:
-        hook = hook[: max(1, len(hook) - 6)]
-        text = build(hook.rstrip("、。・ ") + "…")
-    if len(text) > _LIMIT:
-        text = build("")
+    text = build(description, headings, title)
+    # 500字を超える場合は、リンクURLが途中で切れないようリンクより前から削る。
+    # まず箇条書きを1つずつ減らし、次にdescription、最後にタイトルを詰める。
+    while len(text) > _LIMIT and headings:
+        headings = headings[:-1]
+        text = build(description, headings, title)
+    while len(text) > _LIMIT and description:
+        overflow = len(text) - _LIMIT
+        keep = max(0, len(description) - overflow - 1)
+        description = description[:keep].rstrip("、。・ ") + ("…" if keep else "")
+        text = build(description, headings, title)
+    while len(text) > _LIMIT and title:
+        overflow = len(text) - _LIMIT
+        keep = max(0, len(title) - overflow - 1)
+        title = title[:keep].rstrip("、。・ ") + ("…" if keep else "")
+        text = build(description, headings, title)
     return text
 
 
