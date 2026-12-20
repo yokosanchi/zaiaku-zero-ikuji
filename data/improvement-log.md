@@ -255,3 +255,5 @@
 - 2026-12-17 🔧 点検 `shinmama_aijou_tarinai_fuan` — 問題なし
 - 2026-12-19 ➕ 新規 `age3-yojishoku-henshoku-kihon-basics` (basics / gohan) — 3歳からの偏食・小食に悩んだら。完璧を求めない幼児食の「基本のき」
 - 2026-12-19 🔧 点検 `age3-yojishoku-henshoku-kihon-basics` — 問題なし
+- 2026-12-20 ➕ 新規 `ninshin-toshoku-subsc-service` (service / gohan) — 妊娠中の料理がつらい日は頼っていい。宅配弁当と自治体支援で心が軽くなる方法
+- 2026-12-20 🔧 点検 `ninshin-toshoku-subsc-service` — 問題なし

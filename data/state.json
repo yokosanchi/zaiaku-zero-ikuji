@@ -1,6 +1,6 @@
 {
-  "rotation_index": 127,
-  "last_run": "2026-12-19",
+  "rotation_index": 128,
+  "last_run": "2026-12-20",
   "published": [
     {
       "slug": "sns-neteru-aida-ni-kaji",
@@ -763,6 +763,12 @@
       "type": "basics",
       "category": "gohan",
       "date": "2026-12-19"
+    },
+    {
+      "slug": "ninshin-toshoku-subsc-service",
+      "type": "service",
+      "category": "gohan",
+      "date": "2026-12-20"
     }
   ],
   "improve": {
@@ -892,6 +898,7 @@
     "gakudo-asagohan-monosashi-data-voice": "2026-12-16",
     "age3-yada-kokoro-oya-cheer": "2026-12-16",
     "shinmama_aijou_tarinai_fuan": "2026-12-17",
-    "age3-yojishoku-henshoku-kihon-basics": "2026-12-19"
+    "age3-yojishoku-henshoku-kihon-basics": "2026-12-19",
+    "ninshin-toshoku-subsc-service": "2026-12-20"
   }
 }
