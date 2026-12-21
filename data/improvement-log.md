@@ -257,3 +257,5 @@
 - 2026-12-19 🔧 点検 `age3-yojishoku-henshoku-kihon-basics` — 問題なし
 - 2026-12-20 ➕ 新規 `ninshin-toshoku-subsc-service` (service / gohan) — 妊娠中の料理がつらい日は頼っていい。宅配弁当と自治体支援で心が軽くなる方法
 - 2026-12-20 🔧 点検 `ninshin-toshoku-subsc-service` — 問題なし
+- 2026-12-21 ➕ 新規 `ninshin-fuan-sns-hikaku-voice` (voice / kokoro) — SNSのキラキラ妊婦生活と比べて落ち込む夜へ。つらい気持ちをやわらげる考え方
+- 2026-12-21 🔧 点検 `ninshin-fuan-sns-hikaku-voice` — 問題なし

@@ -1,6 +1,6 @@
 {
-  "rotation_index": 128,
-  "last_run": "2026-12-20",
+  "rotation_index": 129,
+  "last_run": "2026-12-21",
   "published": [
     {
       "slug": "sns-neteru-aida-ni-kaji",
@@ -769,6 +769,12 @@
       "type": "service",
       "category": "gohan",
       "date": "2026-12-20"
+    },
+    {
+      "slug": "ninshin-fuan-sns-hikaku-voice",
+      "type": "voice",
+      "category": "kokoro",
+      "date": "2026-12-21"
     }
   ],
   "improve": {
@@ -899,6 +905,7 @@
     "age3-yada-kokoro-oya-cheer": "2026-12-16",
     "shinmama_aijou_tarinai_fuan": "2026-12-17",
     "age3-yojishoku-henshoku-kihon-basics": "2026-12-19",
-    "ninshin-toshoku-subsc-service": "2026-12-20"
+    "ninshin-toshoku-subsc-service": "2026-12-20",
+    "ninshin-fuan-sns-hikaku-voice": "2026-12-21"
   }
 }

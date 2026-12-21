@@ -2110,3 +2110,17 @@
   stage: ninshin
   published_slug: ninshin-toshoku-subsc-service
   published: '2026-12-20'
+- slug: ninshin-fuan-sns-hikaku-voice
+  type: voice
+  title_seed: 妊娠中のSNS比較でしんどい夜へ。妊婦のメンタル調査データと当事者の声
+  angle: 映える妊婦生活のSNS比較で落ち込むリアルな声/厚労省等の妊婦の心身変化に関する公的データ提示/個人差を認め相談窓口や現状の自分を肯定する視点
+  category: kokoro
+  official_sources:
+  - https://www.cfa.go.jp/
+  - https://www.mhlw.go.jp/kokoro/
+  ref_urls: []
+  status: published
+  generated: true
+  stage: ninshin
+  published_slug: ninshin-fuan-sns-hikaku-voice
+  published: '2026-12-21'
