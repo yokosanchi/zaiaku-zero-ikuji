@@ -2,6 +2,7 @@
 import type { CollectionEntry } from 'astro:content';
 import BaseLayout from './BaseLayout.astro';
 import ArticleCard from '../components/ArticleCard.astro';
+import CrossSiteCard from '../components/CrossSiteCard.astro';
 import { CATEGORY_MAP, STAGE_MAP, ARTICLE_TYPES, ACCENT } from '../lib/site';
 
 interface Props {
@@ -309,7 +310,7 @@ const share = {
       related.length > 0 && (
         <section class="mt-12">
           <h2 class="mb-5 font-heading text-xl font-bold text-ink">
-            あわせて読みたい
+                    近い悩みの記事
           </h2>
           <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {related.map((r) => (
@@ -319,6 +320,7 @@ const share = {
         </section>
       )
     }
+    {post.slug === 'hoikuen-youchien-erabikata' && <CrossSiteCard />}
 
     <div class="mt-12">
       <a
