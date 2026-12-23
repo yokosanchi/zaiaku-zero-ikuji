@@ -2138,3 +2138,17 @@
   stage: gakudo
   published_slug: gakudo-nenne-soine-zaiakukan-cheer
   published: '2026-12-23'
+- slug: sns-age3-pre-shudankoudou-trend
+  type: trend
+  title_seed: プレ保育でうちの子だけウロウロ？SNSの比較で焦る親への処方箋
+  angle: SNSで目立つ「プレで座れる子」との比較の焦りを深掘り / 3歳前後の発達差と公的指針に基づく見解を提示 / 完璧を求めず寄り添う視点を提案
+  category: kakawari
+  official_sources:
+  - https://www.cfa.go.jp/policies/taibatsu
+  - https://www.cfa.go.jp/policies/jidougyakutai
+  ref_urls: []
+  status: published
+  generated: true
+  stage: age3_pre
+  published_slug: sns-age3-pre-shudankoudou-trend
+  published: '2026-12-23'

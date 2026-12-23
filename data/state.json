@@ -1,5 +1,5 @@
 {
-  "rotation_index": 130,
+  "rotation_index": 131,
   "last_run": "2026-12-23",
   "published": [
     {
@@ -781,6 +781,12 @@
       "type": "cheer",
       "category": "nenne",
       "date": "2026-12-23"
+    },
+    {
+      "slug": "sns-age3-pre-shudankoudou-trend",
+      "type": "trend",
+      "category": "kakawari",
+      "date": "2026-12-23"
     }
   ],
   "improve": {
@@ -913,6 +919,7 @@
     "age3-yojishoku-henshoku-kihon-basics": "2026-12-19",
     "ninshin-toshoku-subsc-service": "2026-12-20",
     "ninshin-fuan-sns-hikaku-voice": "2026-12-21",
-    "gakudo-nenne-soine-zaiakukan-cheer": "2026-12-23"
+    "gakudo-nenne-soine-zaiakukan-cheer": "2026-12-23",
+    "shogakko-asa-junbi-basics": "2026-12-23"
   }
 }

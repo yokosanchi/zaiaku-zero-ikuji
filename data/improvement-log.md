@@ -261,3 +261,5 @@
 - 2026-12-21 🔧 点検 `ninshin-fuan-sns-hikaku-voice` — 問題なし
 - 2026-12-23 ➕ 新規 `gakudo-nenne-soine-zaiakukan-cheer` (cheer / nenne) — 小学生になっても添い寝が必要な夜。迷うあなたへ
 - 2026-12-23 🔧 点検 `gakudo-nenne-soine-zaiakukan-cheer` — 問題なし
+- 2026-12-23 ➕ 新規 `sns-age3-pre-shudankoudou-trend` (trend / kakawari) — プレ保育でうちの子だけウロウロ？SNSと比較して焦る親への処方箋
+- 2026-12-23 🔧 点検 `shogakko-asa-junbi-basics` — 問題なし
