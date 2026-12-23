@@ -259,3 +259,5 @@
 - 2026-12-20 🔧 点検 `ninshin-toshoku-subsc-service` — 問題なし
 - 2026-12-21 ➕ 新規 `ninshin-fuan-sns-hikaku-voice` (voice / kokoro) — SNSのキラキラ妊婦生活と比べて落ち込む夜へ。つらい気持ちをやわらげる考え方
 - 2026-12-21 🔧 点検 `ninshin-fuan-sns-hikaku-voice` — 問題なし
+- 2026-12-23 ➕ 新規 `gakudo-nenne-soine-zaiakukan-cheer` (cheer / nenne) — 小学生になっても添い寝が必要な夜。迷うあなたへ
+- 2026-12-23 🔧 点検 `gakudo-nenne-soine-zaiakukan-cheer` — 問題なし

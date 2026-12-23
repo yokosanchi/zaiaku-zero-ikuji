@@ -2124,3 +2124,17 @@
   stage: ninshin
   published_slug: ninshin-fuan-sns-hikaku-voice
   published: '2026-12-21'
+- slug: gakudo-nenne-soine-zaiakukan-cheer
+  type: cheer
+  title_seed: 小学生になっても添い寝が必要な夜。「もう一人で寝かせるべき？」と迷う親へ
+  angle: 小学生の添い寝への焦りを優しく解きほぐす。/ 発達や睡眠の個人差に関する知見を添えて無理な自立を追わない方針を提示。/ 親子が安心して眠れる今の選択を肯定する。
+  category: nenne
+  official_sources:
+  - https://www.cfa.go.jp/policies/boshihoken
+  - https://www.jpeds.or.jp/
+  ref_urls: []
+  status: published
+  generated: true
+  stage: gakudo
+  published_slug: gakudo-nenne-soine-zaiakukan-cheer
+  published: '2026-12-23'
