@@ -1,6 +1,7 @@
 ---
 import { getCollection, type CollectionEntry } from 'astro:content';
 import BlogPost from '../../layouts/BlogPost.astro';
+import { pickRelated } from '../../lib/relatedPosts';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => !data.draft);
@@ -19,23 +20,7 @@ const { post, posts } = Astro.props;
 const { Content, headings } = await post.render();
 const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
 
-// 関連記事：同カテゴリ +2点 / 共通タグ +1点ずつ。上位3件。
-const related = posts
-  .filter((p) => p.slug !== post.slug)
-  .map((p) => ({
-    p,
-    score:
-      (p.data.category === post.data.category ? 2 : 0) +
-      p.data.tags.filter((t) => post.data.tags.includes(t)).length,
-  }))
-  .filter((x) => x.score > 0)
-  .sort(
-    (a, b) =>
-      b.score - a.score ||
-      b.p.data.pubDate.valueOf() - a.p.data.pubDate.valueOf()
-  )
-  .slice(0, 3)
-  .map((x) => x.p);
+const related = pickRelated(post, posts);
 ---
 
 <BlogPost post={post} related={related} toc={toc}>
