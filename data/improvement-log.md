@@ -263,3 +263,5 @@
 - 2026-12-23 🔧 点検 `gakudo-nenne-soine-zaiakukan-cheer` — 問題なし
 - 2026-12-23 ➕ 新規 `sns-age3-pre-shudankoudou-trend` (trend / kakawari) — プレ保育でうちの子だけウロウロ？SNSと比較して焦る親への処方箋
 - 2026-12-23 🔧 点検 `shogakko-asa-junbi-basics` — 問題なし
+- 2026-12-24 ➕ 新規 `ninshin-bousai-junbi-basics` (basics / kurashi) — 妊娠中に備える防災の基本｜母子手帳の携行と最低限の備蓄リスト
+- 2026-12-24 🔧 点検 `ninshin-bousai-junbi-basics` — 問題なし

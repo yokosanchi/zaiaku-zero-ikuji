@@ -2152,3 +2152,16 @@
   stage: age3_pre
   published_slug: sns-age3-pre-shudankoudou-trend
   published: '2026-12-23'
+- slug: ninshin-bousai-junbi-basics
+  type: basics
+  title_seed: 妊娠中に備える防災の基本｜母子手帳の携行と最低限の備蓄リスト
+  angle: 公的機関のガイドラインに基づく非常用持ち出し袋の最低限の準備 / 妊娠中の体調に応じた無理のない避難計画 / 必要最低限に絞る考え方
+  category: kurashi
+  official_sources:
+  - https://www.caa.go.jp/policies/policy/consumer_safety/child/
+  ref_urls: []
+  status: published
+  generated: true
+  stage: ninshin
+  published_slug: ninshin-bousai-junbi-basics
+  published: '2026-12-24'
