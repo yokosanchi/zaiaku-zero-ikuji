@@ -265,3 +265,5 @@
 - 2026-12-23 🔧 点検 `shogakko-asa-junbi-basics` — 問題なし
 - 2026-12-24 ➕ 新規 `ninshin-bousai-junbi-basics` (basics / kurashi) — 妊娠中に備える防災の基本｜母子手帳の携行と最低限の備蓄リスト
 - 2026-12-24 🔧 点検 `ninshin-bousai-junbi-basics` — 問題なし
+- 2026-12-24 ➕ 新規 `age3-pre-ichiji-azukari-service` (service / wanope) — イヤイヤ期の一時預かり利用は甘えじゃない！親の心を守る賢い頼り方
+- 2026-12-24 🔧 点検 `age3-pre-ichiji-azukari-service` — 問題なし

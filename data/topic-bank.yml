@@ -2165,3 +2165,16 @@
   stage: ninshin
   published_slug: ninshin-bousai-junbi-basics
   published: '2026-12-24'
+- slug: age3-pre-ichiji-azukari-service
+  type: service
+  title_seed: 【3歳前】イヤイヤ期の限界を防ぐ「一時預かり制度」の賢い頼り方
+  angle: リフレッシュ目的の一時預かり利用を肯定/自治体制度の仕組みと申請のコツを公的に解説/罪悪感を持たずに親の休息時間を生み出す提案
+  category: wanope
+  official_sources:
+  - https://www.cfa.go.jp/policies/boshihoken
+  ref_urls: []
+  status: published
+  generated: true
+  stage: age3_pre
+  published_slug: age3-pre-ichiji-azukari-service
+  published: '2026-12-24'
