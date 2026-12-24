@@ -5,7 +5,7 @@ export default function midImage() {
     const fm = (file.data && file.data.astro && file.data.astro.frontmatter) || {};
     const slug = String(file.path || '').split('/').pop().replace(/\.mdx?$/, '');
     const ps = tree.children.filter((n) => n.type === 'element' && n.tagName === 'p');
-    if (ps.length < 14) return;
+    if(ps.length<8)return;
     const target = ps[Math.floor(ps.length / 2)];
     const idx = tree.children.indexOf(target);
     const img = { type: 'element', tagName: 'img', properties: { src: eyecatchFor({ data: fm, slug }, 960, 1), alt: fm.title || '', loading: 'lazy', decoding: 'async', width: 960, height: 540, style: 'width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:16px;margin:24px 0' }, children: [] };
