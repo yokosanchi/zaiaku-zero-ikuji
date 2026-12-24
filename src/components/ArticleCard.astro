@@ -1,6 +1,10 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import { CATEGORY_MAP, ARTICLE_TYPES, ACCENT, type AccentKey } from '../lib/site';
+import
+{eyecatchFor}
+from
+'../lib/eyecatch.mjs';
 
 interface Props {
   post: CollectionEntry<'blog'>;
@@ -11,6 +15,8 @@ interface Props {
 const { post, accent } = Astro.props;
 const { title, description, pubDate, emoji, heroImage, category, articleType } =
   post.data;
+  const
+  eye=eyecatchFor(post,640);
 
 const cat = CATEGORY_MAP[category];
 const type = ARTICLE_TYPES[articleType];
@@ -35,10 +41,10 @@ const dateLabel = pubDate.toLocaleDateString('ja-JP', {
       ]}
     >
       {
-        heroImage ? (
+        eye ? (
           <img
-            src={heroImage}
-            alt=""
+            src={eye}
+            alt={title}
             loading="lazy"
             class="absolute inset-0 h-full w-full object-cover"
           />
