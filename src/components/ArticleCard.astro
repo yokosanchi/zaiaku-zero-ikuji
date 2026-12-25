@@ -9,14 +9,14 @@ from
 interface Props {
   post: CollectionEntry<'blog'>;
   /** 通常はカテゴリ色を使う。明示指定で上書き可。 */
-  accent?: AccentKey;
+  accent?: AccentKey; image?: string;
 }
 
-const { post, accent } = Astro.props;
+const { post, accent, image } = Astro.props;
 const { title, description, pubDate, emoji, heroImage, category, articleType } =
   post.data;
   const
-  eye=eyecatchFor(post,640);
+  eye=image || eyecatchFor(post,640);
 
 const cat = CATEGORY_MAP[category];
 const type = ARTICLE_TYPES[articleType];
