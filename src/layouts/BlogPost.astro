@@ -34,7 +34,7 @@ const {
   generatedBy,
 } = post.data;
 const
-eye=eyecatchFor(post,1200);
+eye=eyecatchFor(post,1200); import { assignEyecatches } from '../lib/eyecatch.mjs'; const relatedImages = assignEyecatches(related, 640, [eye, eyecatchFor(post, 1200, 1)]);
 
 const cat = CATEGORY_MAP[category];
 const stg = STAGE_MAP[stage];
@@ -319,8 +319,8 @@ const share = {
                     近い悩みの記事
           </h2>
           <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {related.map((r) => (
-              <ArticleCard post={r} />
+            {related.map((r, i) => (
+              <ArticleCard post={r} image={relatedImages[i]} />
             ))}
           </div>
         </section>
