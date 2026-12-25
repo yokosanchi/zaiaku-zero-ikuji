@@ -267,3 +267,5 @@
 - 2026-12-24 🔧 点検 `ninshin-bousai-junbi-basics` — 問題なし
 - 2026-12-24 ➕ 新規 `age3-pre-ichiji-azukari-service` (service / wanope) — イヤイヤ期の一時預かり利用は甘えじゃない！親の心を守る賢い頼り方
 - 2026-12-24 🔧 点検 `age3-pre-ichiji-azukari-service` — 問題なし
+- 2026-12-25 ➕ 新規 `ninshin-fumin-honne-data-voice` (voice / nenne) — 妊娠中に眠れない夜の焦り…「横になるだけでOK」と自分を許す睡眠の考え方
+- 2026-12-25 🔧 点検 `ninshin-fumin-honne-data-voice` — 問題なし

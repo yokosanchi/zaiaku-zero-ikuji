@@ -2178,3 +2178,17 @@
   stage: age3_pre
   published_slug: age3-pre-ichiji-azukari-service
   published: '2026-12-24'
+- slug: ninshin-fumin-honne-data-voice
+  type: voice
+  title_seed: 妊娠中に眠れない夜の焦り／当事者のリアルな声と公的データで知る睡眠の変化
+  angle: 妊娠後期の不眠に対する当事者の切実な悩みの声を紹介／厚労省等の妊婦の生理的睡眠変化データを提示／眠れない自分を責めず横になるだけでOKと寄り添う
+  category: nenne
+  official_sources:
+  - https://www.cfa.go.jp/policies/boshihoken
+  - https://www.jpeds.or.jp/
+  ref_urls: []
+  status: published
+  generated: true
+  stage: ninshin
+  published_slug: ninshin-fumin-honne-data-voice
+  published: '2026-12-25'
