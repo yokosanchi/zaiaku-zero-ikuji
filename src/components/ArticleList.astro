@@ -4,10 +4,10 @@ import ArticleCard from './ArticleCard.astro';
 
 interface Props {
   posts: CollectionEntry<'blog'>[];
-  heading?: string;
+  heading?: string; excludeImages?: string[];
 }
 
-const { posts, heading } = Astro.props;
+import { assignEyecatches } from '../lib/eyecatch.mjs'; const { posts, heading, excludeImages = [] } = Astro.props; const images = assignEyecatches(posts, 640, excludeImages);
 const accents = ['sun', 'sky', 'mint', 'coral', 'grape'] as const;
 ---
 
@@ -31,7 +31,7 @@ const accents = ['sun', 'sky', 'mint', 'coral', 'grape'] as const;
     ) : (
       <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {posts.map((post, i) => (
-          <ArticleCard post={post} accent={accents[i % accents.length]} />
+          <ArticleCard post={post} accent={accents[i % accents.length]} image={images[i]} />
         ))}
       </div>
     )
