@@ -269,3 +269,5 @@
 - 2026-12-24 🔧 点検 `age3-pre-ichiji-azukari-service` — 問題なし
 - 2026-12-25 ➕ 新規 `ninshin-fumin-honne-data-voice` (voice / nenne) — 妊娠中に眠れない夜の焦り…「横になるだけでOK」と自分を許す睡眠の考え方
 - 2026-12-25 🔧 点検 `ninshin-fumin-honne-data-voice` — 問題なし
+- 2026-12-25 ➕ 新規 `ninshin-yoko-ni-naru-bakari-cheer` (cheer / kokoro) — 横になってばかりの妊娠期、何もできない自分を許したいあなたへ
+- 2026-12-25 🔧 点検 `ninshin-yoko-ni-naru-bakari-cheer` — 問題なし
