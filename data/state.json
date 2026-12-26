@@ -1,5 +1,5 @@
 {
-  "rotation_index": 136,
+  "rotation_index": 137,
   "last_run": "2026-12-26",
   "published": [
     {
@@ -817,6 +817,12 @@
       "type": "trend",
       "category": "sns",
       "date": "2026-12-26"
+    },
+    {
+      "slug": "gakudo-shiryoku-eyecare-kihon-basics",
+      "type": "basics",
+      "category": "hatsuiku",
+      "date": "2026-12-26"
     }
   ],
   "improve": {
@@ -955,6 +961,7 @@
     "age3-pre-ichiji-azukari-service": "2026-12-24",
     "ninshin-fumin-honne-data-voice": "2026-12-25",
     "ninshin-yoko-ni-naru-bakari-cheer": "2026-12-25",
-    "shoichi-no-kabe": "2026-12-26"
+    "shoichi-no-kabe": "2026-12-26",
+    "gakudo-shiryoku-eyecare-kihon-basics": "2026-12-26"
   }
 }

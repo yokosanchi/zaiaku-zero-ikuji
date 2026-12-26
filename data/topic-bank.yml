@@ -2219,3 +2219,17 @@
   stage: age3_pre
   published_slug: sns-age3-pre-nyuen-junbi-trend
   published: '2026-12-26'
+- slug: gakudo-shiryoku-eyecare-kihon-basics
+  type: basics
+  title_seed: 学童期の目の健康とタブレット学習／公的指針に学ぶ視力ケアの基本
+  angle: 文科省等の学習端末利用・目の健康ガイドラインを解説/ゲームや勉強での視力低下を防ぐ基本ルール/家庭ごとの環境に応じた現実的な配慮を提案し自分を責めない視点を提供
+  category: hatsuiku
+  official_sources:
+  - https://www.cfa.go.jp/policies/boshihoken
+  - https://www.jpeds.or.jp/
+  ref_urls: []
+  status: published
+  generated: true
+  stage: gakudo
+  published_slug: gakudo-shiryoku-eyecare-kihon-basics
+  published: '2026-12-26'

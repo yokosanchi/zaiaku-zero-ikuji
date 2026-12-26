@@ -273,3 +273,5 @@
 - 2026-12-25 🔧 点検 `ninshin-yoko-ni-naru-bakari-cheer` — 問題なし
 - 2026-12-26 ➕ 新規 `sns-age3-pre-nyuen-junbi-trend` (trend / sns) — SNSの「入園前の準備リスト」に焦らなくて全然大丈夫な理由
 - 2026-12-26 🔧 点検 `shoichi-no-kabe` — 問題なし
+- 2026-12-26 ➕ 新規 `gakudo-shiryoku-eyecare-kihon-basics` (basics / hatsuiku) — 学童期の目の健康とタブレット学習の基本
+- 2026-12-26 🔧 点検 `gakudo-shiryoku-eyecare-kihon-basics` — 問題なし
