@@ -271,3 +271,5 @@
 - 2026-12-25 🔧 点検 `ninshin-fumin-honne-data-voice` — 問題なし
 - 2026-12-25 ➕ 新規 `ninshin-yoko-ni-naru-bakari-cheer` (cheer / kokoro) — 横になってばかりの妊娠期、何もできない自分を許したいあなたへ
 - 2026-12-25 🔧 点検 `ninshin-yoko-ni-naru-bakari-cheer` — 問題なし
+- 2026-12-26 ➕ 新規 `sns-age3-pre-nyuen-junbi-trend` (trend / sns) — SNSの「入園前の準備リスト」に焦らなくて全然大丈夫な理由
+- 2026-12-26 🔧 点検 `shoichi-no-kabe` — 問題なし

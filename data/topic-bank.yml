@@ -2206,3 +2206,16 @@
   stage: ninshin
   published_slug: ninshin-yoko-ni-naru-bakari-cheer
   published: '2026-12-25'
+- slug: sns-age3-pre-nyuen-junbi-trend
+  type: trend
+  title_seed: SNSで焦る「入園前にできるべきこと」リスト／完璧じゃなくて大丈夫な理由
+  angle: SNSの身の回り自立リストに焦る親の心理に寄り添う/文科省等の幼児教育指針に基づき園と協力する考え方を提示/完璧を目指さず手抜きを肯定
+  category: sns
+  official_sources:
+  - https://www.cfa.go.jp/
+  ref_urls: []
+  status: published
+  generated: true
+  stage: age3_pre
+  published_slug: sns-age3-pre-nyuen-junbi-trend
+  published: '2026-12-26'
