@@ -101,31 +101,31 @@ def _compose_value_post(meta: dict, hook: str, url: str, tagline: str) -> str | 
 
 
 def compose_post(meta: dict, slug: str, tags: list[str] | None = None) -> str:
-    """記事メタから投稿本文を組み立てる（500字以内、ハッシュタグなし）。
+    """記事メタから短い投稿本文を組み立てる（500字以内、ハッシュタグなし）。
 
-    型: タイトル → description → 箇条書き（本文のH2見出し最大2つ）→
-    返信を促す問い → リンク。tags引数は互換のため残すが使わない。
+    型: 悩みのフック1行（thumbHook、なければ title）→ 許可の1行 → リンク。
+    答えや要点リストは投稿に出さず、リンク先の記事に置く。tags引数は互換のため残す。
     """
     # Threads経由の流入を GA4 / Cloudflare Web Analytics で追えるようUTMを付与。
     # 末尾スラッシュ付きにして、Cloudflare Pages の /slug → /slug/ リダイレクトを挟まない
     # （リダイレクトを経由しないので UTM が確実にそのまま着地ページに届く）。
     url = f"{SITE}/blog/{slug.strip('/')}/?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
-    title = (meta.get("title") or "").strip()
-    description = (meta.get("description") or "").strip()
-    nl = chr(10)
+    # 許可の1行（責めない言葉）。答えや要点は投稿に出さず記事に置く。
+    permission_lines = (
+    "責めるためじゃなく、少し肩の力を抜くために書きました。",
 
-    # 答えを全部出さないよう、箇条書きは本文のH2見出しを最大2つまでにする。
+    "できていない自分を責める前に、そっと読んでほしい記事です。",
+    "今日はこれでよかった、と思えるきっかけになれば。",
+    "自分を責める言葉が浮かんだら、ここに置いていけますように。",
+    )
+    permission = permission_lines[sum(slug.encode()) % len(permission_lines)]
+    title = (meta.get("thumbHook") or meta.get("title") or "").strip()
+    description = permission
+    nl = chr(10)
     headings: list[str] = []
-    for line in (meta.get("body_md") or "").splitlines():
-        stripped = line.strip()
-        if not stripped.startswith("## ") or stripped.startswith("### "):
-            continue
-        heading = stripped[3:].strip().strip("#").strip()
-        heading = heading.replace("**", "").replace("`", "")
-        if heading and "まとめ" not in heading:
-            headings.append(heading)
-        if len(headings) >= 2:
-            break
+    # フックは thumbHook（悩みの名指し）。なければ title を使う。
+    # description の代わりに許可の1行だけを置く。
+    # リンク先に行く理由は、答えを投稿で出し切らないこと。
 
     def build(desc: str, heads: list[str], ttl: str) -> str:
         parts: list[str] = []
@@ -133,15 +133,15 @@ def compose_post(meta: dict, slug: str, tags: list[str] | None = None) -> str:
             parts.append(ttl)
         if desc:
             parts.append(desc)
-        if heads:
-            parts.append("こんなことを書いています👇" + nl + nl.join(f"・{h}" for h in heads))
-        parts.append("みなさんは、こういうときどうしていますか？")
-        parts.append(f"詳しくはこちら👇{nl}{url}")
-        return (nl + nl).join(parts)
+        # 要点リストは出さない（heads は常に空）。
+            # 投稿は フック → 許可 → リンク の3行だけ。
+        # 答えはリンク先の記事に置く。
+        parts.append(url)
+        return nl.join(parts)
 
     text = build(description, headings, title)
     # 500字を超える場合は、リンクURLが途中で切れないようリンクより前から削る。
-    # まず箇条書きを1つずつ減らし、次にdescription、最後にタイトルを詰める。
+    # まず許可の1行（description）、次にフック（title）を詰める。
     while len(text) > _LIMIT and headings:
         headings = headings[:-1]
         text = build(description, headings, title)
