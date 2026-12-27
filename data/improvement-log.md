@@ -275,3 +275,5 @@
 - 2026-12-26 🔧 点検 `shoichi-no-kabe` — 問題なし
 - 2026-12-26 ➕ 新規 `gakudo-shiryoku-eyecare-kihon-basics` (basics / hatsuiku) — 学童期の目の健康とタブレット学習の基本
 - 2026-12-26 🔧 点検 `gakudo-shiryoku-eyecare-kihon-basics` — 問題なし
+- 2026-12-27 ➕ 新規 `gakudo-shuugaku-enjo-seido-service` (service / okane) — 就学援助の申請は甘えじゃない！費用面の不安を軽くして笑顔を増やす方法
+- 2026-12-27 🔧 点検 `gakudo-shuugaku-enjo-seido-service` — 問題なし

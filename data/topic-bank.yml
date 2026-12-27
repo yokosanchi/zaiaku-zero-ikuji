@@ -2233,3 +2233,17 @@
   stage: gakudo
   published_slug: gakudo-shiryoku-eyecare-kihon-basics
   published: '2026-12-26'
+- slug: gakudo-shuugaku-enjo-seido-service
+  type: service
+  title_seed: 学用品や給食費の負担を軽減。就学援助制度の基本と申請の流れ
+  angle: 自治体が実施する就学援助制度の対象や補助項目を公的情報に基づき解説 / 申請手続きの一般的な流れと時期を整理 / 費用面の不安を抱え込まず制度を活用する考え方を提案
+  category: okane
+  official_sources:
+  - https://www.j-flec.go.jp/
+  - https://www.shiruporuto.jp/
+  ref_urls: []
+  status: published
+  generated: true
+  stage: gakudo
+  published_slug: gakudo-shuugaku-enjo-seido-service
+  published: '2026-12-27'
