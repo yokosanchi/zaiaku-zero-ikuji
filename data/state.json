@@ -1,5 +1,5 @@
 {
-  "rotation_index": 138,
+  "rotation_index": 139,
   "last_run": "2026-12-27",
   "published": [
     {
@@ -829,6 +829,12 @@
       "type": "service",
       "category": "okane",
       "date": "2026-12-27"
+    },
+    {
+      "slug": "age3-pre-sainou-hikaku-data-voice",
+      "type": "voice",
+      "category": "saino",
+      "date": "2026-12-27"
     }
   ],
   "improve": {
@@ -969,6 +975,7 @@
     "ninshin-yoko-ni-naru-bakari-cheer": "2026-12-25",
     "shoichi-no-kabe": "2026-12-26",
     "gakudo-shiryoku-eyecare-kihon-basics": "2026-12-26",
-    "gakudo-shuugaku-enjo-seido-service": "2026-12-27"
+    "gakudo-shuugaku-enjo-seido-service": "2026-12-27",
+    "age3-pre-sainou-hikaku-data-voice": "2026-12-27"
   }
 }

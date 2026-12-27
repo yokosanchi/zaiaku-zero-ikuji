@@ -277,3 +277,5 @@
 - 2026-12-26 🔧 点検 `gakudo-shiryoku-eyecare-kihon-basics` — 問題なし
 - 2026-12-27 ➕ 新規 `gakudo-shuugaku-enjo-seido-service` (service / okane) — 就学援助の申請は甘えじゃない！費用面の不安を軽くして笑顔を増やす方法
 - 2026-12-27 🔧 点検 `gakudo-shuugaku-enjo-seido-service` — 問題なし
+- 2026-12-27 ➕ 新規 `age3-pre-sainou-hikaku-data-voice` (voice / saino) — 3歳前の「うちの子遅い？」に焦る夜。SNS比較から心を守る考え方
+- 2026-12-27 🔧 点検 `age3-pre-sainou-hikaku-data-voice` — 問題なし

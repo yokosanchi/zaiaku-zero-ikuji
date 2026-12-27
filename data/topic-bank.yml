@@ -2247,3 +2247,17 @@
   stage: gakudo
   published_slug: gakudo-shuugaku-enjo-seido-service
   published: '2026-12-27'
+- slug: age3-pre-sainou-hikaku-data-voice
+  type: voice
+  title_seed: 3歳前の『うちの子遅い？』に焦る夜。公的データとSNS比較から心を守る
+  angle: SNSの英才教育投稿に焦る当事者の声を紹介/こども家庭庁の発達目安データを提示し成長の個人差を解説/『今のままで大丈夫』と親の罪悪感をほぐす切り口
+  category: saino
+  official_sources:
+  - https://www.mext.go.jp/
+  - https://www.cfa.go.jp/
+  ref_urls: []
+  status: published
+  generated: true
+  stage: age3_pre
+  published_slug: age3-pre-sainou-hikaku-data-voice
+  published: '2026-12-27'
