@@ -275,7 +275,7 @@ pick_topic → research → draft → concept_rewrite → thumbnail → publish 
 ## 8. トップページの動的パーツ
 
 - **「さいきん届いた記事」**：日付に関係なく、公開日が新しい順に最新3本を常に表示（`index.astro`）。下の「あたらしい記事」は重複しないよう4本目から、列の端に空きが出ない6の倍数で表示。カードは `ArticleCard` の `featured`。写真は `assignEyecatches` で割り当て、下の一覧へ `excludeImages` で渡して被りを防ぐ。
-- **月別の記事一覧（`/archive`）**：`src/pages/archive.astro`。全記事を公開月ごとに新しい順で並べる（写真なしの軽いリスト、月は自動で増える）。トップの「あたらしい記事」の見出し横と一覧の下からリンク。
+- **月別の記事一覧（`/archive`）**：`src/pages/archive.astro`。全記事を公開月ごとに新しい順で並べる（写真なしの軽いリスト、月は自動で増える）。トップの「さいきん届いた記事」（見出し横とカードの下）と「あたらしい記事」（見出し横と一覧の下）からリンク。
 - **きょうの訪問者数**：`functions/api/hits.js`（Cloudflare Pages Functions + KV）。`BaseLayout` のインラインスクリプトが 1 ブラウザ 1 日 1 回だけ `POST /api/hits?bump=1` して数を取得し、`[data-hits]` 要素を表示。
   - **セットアップ（CF ダッシュボード、1回だけ）**：KV 名前空間を作成 → 対象 Pages プロジェクト → Settings → Functions → KV namespace bindings に **変数名 `HITS`** で割り当て。
   - 未設定でも壊れない（`/api/hits` が使えない＝カウンタ非表示になるだけ）。`astro dev` では Functions が動かないので常に非表示。

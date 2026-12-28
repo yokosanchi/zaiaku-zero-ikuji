@@ -162,11 +162,25 @@ const cardBg = {
             <span class="mb-0.5 -rotate-2 font-hand text-sm text-coral-deep">
               あたらしい順に、3本どうぞ
             </span>
+            <a
+              href="/archive"
+              class="-my-2 ml-auto inline-flex min-h-[44px] items-center text-sm font-bold text-coral-deep hover:underline"
+            >
+              月別で見る →
+            </a>
           </div>
           <div class="grid auto-rows-fr gap-5 lg:grid-cols-3">
             {latestPosts.map((post, i) => (
               <ArticleCard post={post} image={latestImages[i]} featured />
             ))}
+          </div>
+          <div class="mt-6 text-center">
+            <a
+              href="/archive"
+              class="inline-flex min-h-[44px] items-center justify-center rounded-full border-2 border-ink/10 bg-white px-6 py-2.5 text-sm font-bold text-ink shadow-pop transition-all hover:-translate-y-0.5 hover:shadow-pop-lg"
+            >
+              📚 もっと前の記事を見る（月別） →
+            </a>
           </div>
         </div>
       </section>
