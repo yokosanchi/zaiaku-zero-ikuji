@@ -2275,3 +2275,17 @@
   stage: gakudo
   published_slug: gakudo-kyoujitsu-nani-mo-dekinakatta-che
   published: '2026-12-28'
+- slug: sns-ninshin-gender-reveal-stress
+  type: trend
+  title_seed: SNSの性別発表や過剰な演出に焦る必要なし！自分たちのペースで迎える出産
+  angle: SNSの華やかなイベント投稿で焦る心理を分析/演出の有無と愛情は無関係という視点を提示/無理なイベント化をせず体を休める選択を肯定
+  category: kokoro
+  official_sources:
+  - https://www.cfa.go.jp/
+  - https://www.mhlw.go.jp/kokoro/
+  ref_urls: []
+  status: published
+  generated: true
+  stage: ninshin
+  published_slug: sns-ninshin-gender-reveal-stress
+  published: '2026-12-28'

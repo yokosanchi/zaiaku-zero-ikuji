@@ -281,3 +281,5 @@
 - 2026-12-27 🔧 点検 `age3-pre-sainou-hikaku-data-voice` — 問題なし
 - 2026-12-28 ➕ 新規 `gakudo-kyoujitsu-nani-mo-dekinakatta-che` (cheer / kokoro) — 家でダラダラ過ごした休日に自分を責めてしまうあなたへ
 - 2026-12-28 🔧 点検 `gakudo-kyoujitsu-nani-mo-dekinakatta-che` — 問題なし
+- 2026-12-28 ➕ 新規 `sns-ninshin-gender-reveal-stress` (trend / kokoro) — 性別発表やSNS演出に焦らなくて大丈夫。自分たちのペースで迎える出産
+- 2026-12-28 🔧 点検 `shokusenki-wa-amae-janai` — 問題なし
