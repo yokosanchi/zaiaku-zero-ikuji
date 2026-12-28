@@ -11,10 +11,14 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
 );
 
-// 日付に関係なく、いちばん新しい3本（並びは「あたらしい記事」一覧と同じ）
+// 日付に関係なく、いちばん新しい3本
 const latestPosts = posts.slice(0, 3);
 // 下の一覧にも渡して、ページ全体で同じ写真が並ばないようにする
 const latestImages = assignEyecatches(latestPosts, 640);
+// 「あたらしい記事」は4本目から。3列でも2列でも最後の段に空きが出ないよう6の倍数にそろえる
+// （端数になった古い記事は /blog の一覧で読める）
+const restPosts = posts.slice(3);
+const morePosts = restPosts.slice(0, restPosts.length - (restPosts.length % 6));
 
 const values = [
   {
@@ -238,6 +242,6 @@ const cardBg = {
   </div>
 
   <div class="mt-14">
-    <ArticleList posts={posts} heading="あたらしい記事" excludeImages={latestImages} />
+    <ArticleList posts={morePosts} heading="あたらしい記事" excludeImages={latestImages} />
   </div>
 </BaseLayout>
