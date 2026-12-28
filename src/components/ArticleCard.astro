@@ -10,9 +10,11 @@ interface Props {
   post: CollectionEntry<'blog'>;
   /** 通常はカテゴリ色を使う。明示指定で上書き可。 */
   accent?: AccentKey; image?: string;
+  /** トップ「さいきん届いた記事」用。行数と高さをそろえて見比べやすくする（タブレット幅は横長カード）。 */
+  featured?: boolean;
 }
 
-const { post, accent, image } = Astro.props;
+const { post, accent, image, featured = false } = Astro.props;
 const { title, description, pubDate, emoji, heroImage, category, articleType } =
   post.data;
   const
@@ -32,11 +34,15 @@ const dateLabel = pubDate.toLocaleDateString('ja-JP', {
 <article class="group h-full">
   <a
     href={`/blog/${post.slug}`}
-    class="flex h-full flex-col overflow-hidden rounded-[1.75rem] border-2 border-ink/5 bg-white shadow-pop transition-all duration-200 group-hover:-translate-y-1.5 group-hover:shadow-pop-lg"
+    class:list={[
+      'flex h-full flex-col overflow-hidden rounded-[1.75rem] border-2 border-ink/5 bg-white shadow-pop transition-all duration-200 group-hover:-translate-y-1.5 group-hover:shadow-pop-lg',
+      featured && 'sm:max-lg:flex-row',
+    ]}
   >
     <div
       class:list={[
-        'relative flex h-40 items-center justify-center bg-gradient-to-br',
+        'relative flex items-center justify-center bg-gradient-to-br',
+        featured ? 'h-44 shrink-0 sm:max-lg:h-auto sm:max-lg:w-64' : 'h-40',
         a.grad,
       ]}
     >
@@ -68,15 +74,28 @@ const dateLabel = pubDate.toLocaleDateString('ja-JP', {
 
     <div class="flex flex-1 flex-col gap-2.5 p-5">
       <h3
-        class="font-heading text-lg font-bold leading-snug text-ink transition-colors group-hover:text-coral-deep"
+        class:list={[
+          'font-heading text-lg font-bold leading-snug text-ink transition-colors group-hover:text-coral-deep',
+          featured && 'line-clamp-3 lg:min-h-[4.65rem]',
+        ]}
       >
         {title}
       </h3>
-      <p class="line-clamp-3 text-sm leading-relaxed text-ink-soft">
+      <p
+        class:list={[
+          'text-sm leading-relaxed text-ink-soft',
+          featured ? 'line-clamp-2' : 'line-clamp-3',
+        ]}
+      >
         {description}
       </p>
-      <div class="mt-auto flex items-center justify-between pt-1">
-        <span class="text-xs text-ink-soft/80">{dateLabel}</span>
+      <div
+        class:list={[
+          'mt-auto flex items-center justify-between',
+          featured ? 'border-t-2 border-dashed border-ink/10 pt-3' : 'pt-1',
+        ]}
+      >
+        <span class:list={[featured ? 'text-sm text-ink-soft' : 'text-xs text-ink-soft/80']}>{dateLabel}</span>
         <span
           class="font-hand text-sm text-coral-deep transition-transform group-hover:translate-x-1"
         >

@@ -5,22 +5,16 @@ import ArticleList from '../components/ArticleList.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import CategoryNav from '../components/CategoryNav.astro';
 import StageNav from '../components/StageNav.astro';
+import { assignEyecatches } from '../lib/eyecatch.mjs';
 
 const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
 );
 
-// きょう公開・更新された記事（ビルド日基準）
-const todayKey = new Date().toDateString();
-const todaysPosts = posts.filter(
-  (p) =>
-    p.data.pubDate.toDateString() === todayKey ||
-    p.data.updatedDate?.toDateString() === todayKey
-);
-const todayLabel = new Date().toLocaleDateString('ja-JP', {
-  month: 'long',
-  day: 'numeric',
-});
+// 日付に関係なく、いちばん新しい3本（並びは「あたらしい記事」一覧と同じ）
+const latestPosts = posts.slice(0, 3);
+// 下の一覧にも渡して、ページ全体で同じ写真が並ばないようにする
+const latestImages = assignEyecatches(latestPosts, 640);
 
 const values = [
   {
@@ -154,20 +148,20 @@ const cardBg = {
   </section>
 
   {
-    todaysPosts.length > 0 && (
+    latestPosts.length > 0 && (
       <section class="mx-auto mt-12 max-w-5xl px-5">
-        <div class="rounded-[2rem] border-2 border-ink/5 bg-sun-soft/60 p-6 shadow-pop sm:p-8">
-          <div class="mb-5 flex flex-wrap items-end gap-x-3 gap-y-1">
-            <h2 class="font-heading text-xl font-bold text-ink">
-              🌅 {todayLabel}に届いた記事
+        <div class="rounded-[2rem] border-2 border-ink/5 bg-sun-soft/60 p-4 shadow-pop sm:p-8">
+          <div class="mb-5 flex flex-wrap items-end gap-x-3 gap-y-1 px-1 pt-1 sm:p-0">
+            <h2 class="font-heading text-xl font-bold text-ink sm:text-2xl">
+              🌅 さいきん届いた記事
             </h2>
             <span class="mb-0.5 -rotate-2 font-hand text-sm text-coral-deep">
-              毎日、新しい記事をお届けしています
+              あたらしい順に、3本どうぞ
             </span>
           </div>
-          <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {todaysPosts.map((post) => (
-              <ArticleCard post={post} />
+          <div class="grid auto-rows-fr gap-5 lg:grid-cols-3">
+            {latestPosts.map((post, i) => (
+              <ArticleCard post={post} image={latestImages[i]} featured />
             ))}
           </div>
         </div>
@@ -244,6 +238,6 @@ const cardBg = {
   </div>
 
   <div class="mt-14">
-    <ArticleList posts={posts} heading="あたらしい記事" />
+    <ArticleList posts={posts} heading="あたらしい記事" excludeImages={latestImages} />
   </div>
 </BaseLayout>
