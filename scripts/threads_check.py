@@ -84,6 +84,7 @@ def main() -> None:
 
     _load_dotenv()
     from gen.post_threads import _creds, compose_post, post
+    from gen.threads_image import image_for
 
     c = _creds()
     print("鍵2つ:", "OK（そろっている）" if c else "未設定（THREADS_USER_ID / THREADS_ACCESS_TOKEN）")
@@ -94,12 +95,13 @@ def main() -> None:
     else:
         meta, slug = _meta_by_slug(args.slug) if args.slug else _latest_meta()
         text = compose_post(meta, slug)
-        img = meta.get("ogImage") or None
+        img = image_for(meta.get("ogImage"))
         print(f"\n--- 対象記事: {slug} ---")
 
     print("\n----- 投稿予定の本文 -----")
     print(text)
     print(f"（{len(text)}字 / 上限500）")
+    print(f"添付画像: {img or 'なし'}")
     print("-------------------------")
 
     if not args.post:

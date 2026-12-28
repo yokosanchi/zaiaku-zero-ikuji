@@ -53,6 +53,7 @@ from gen import improve as improve_mod  # noqa: E402
 from gen import publish as publish_mod  # noqa: E402
 from gen import research as research_mod  # noqa: E402
 from gen import rewrite as rewrite_mod  # noqa: E402
+from gen import threads_image as threads_image_mod  # noqa: E402
 from gen import thumbnail as thumb_mod  # noqa: E402
 from gen import topic as topic_mod  # noqa: E402
 from gen.llm import is_mock, model_label  # noqa: E402
@@ -131,13 +132,16 @@ def run_daily(args) -> dict:
 
     slug = publish_mod.publish(art, tp, img["ogImage"], model_label=model_label())
 
+    # Threads 投稿用の帯つき画像（サイトの表示には使わない）。デプロイ前に作り、画像URLを公開しておく
+    threads_image_mod.render(img["ogImage"])
+
     threads_id = None
     threads_status = "disabled" if args.no_threads else "skipped"
     if not args.no_threads and not is_mock():
         from gen import post_threads as th_mod
 
         if th_mod._creds():
-            threads_id = th_mod.post(th_mod.compose_post(art, slug), image_url=art.get("ogImage"))
+            threads_id = th_mod.post(th_mod.compose_post(art, slug), image_url=threads_image_mod.image_for(art.get("ogImage")))
             threads_status = "posted" if threads_id else "failed"
             th_mod.refresh_token()  # 60日期限の延長（best effort）
         else:
