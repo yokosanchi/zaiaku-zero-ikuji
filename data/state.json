@@ -1,6 +1,6 @@
 {
-  "rotation_index": 139,
-  "last_run": "2026-12-27",
+  "rotation_index": 140,
+  "last_run": "2026-12-28",
   "published": [
     {
       "slug": "sns-neteru-aida-ni-kaji",
@@ -835,6 +835,12 @@
       "type": "voice",
       "category": "saino",
       "date": "2026-12-27"
+    },
+    {
+      "slug": "gakudo-kyoujitsu-nani-mo-dekinakatta-che",
+      "type": "cheer",
+      "category": "kokoro",
+      "date": "2026-12-28"
     }
   ],
   "improve": {
@@ -976,6 +982,7 @@
     "shoichi-no-kabe": "2026-12-26",
     "gakudo-shiryoku-eyecare-kihon-basics": "2026-12-26",
     "gakudo-shuugaku-enjo-seido-service": "2026-12-27",
-    "age3-pre-sainou-hikaku-data-voice": "2026-12-27"
+    "age3-pre-sainou-hikaku-data-voice": "2026-12-27",
+    "gakudo-kyoujitsu-nani-mo-dekinakatta-che": "2026-12-28"
   }
 }

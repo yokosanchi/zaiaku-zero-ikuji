@@ -279,3 +279,5 @@
 - 2026-12-27 🔧 点検 `gakudo-shuugaku-enjo-seido-service` — 問題なし
 - 2026-12-27 ➕ 新規 `age3-pre-sainou-hikaku-data-voice` (voice / saino) — 3歳前の「うちの子遅い？」に焦る夜。SNS比較から心を守る考え方
 - 2026-12-27 🔧 点検 `age3-pre-sainou-hikaku-data-voice` — 問題なし
+- 2026-12-28 ➕ 新規 `gakudo-kyoujitsu-nani-mo-dekinakatta-che` (cheer / kokoro) — 家でダラダラ過ごした休日に自分を責めてしまうあなたへ
+- 2026-12-28 🔧 点検 `gakudo-kyoujitsu-nani-mo-dekinakatta-che` — 問題なし

@@ -2261,3 +2261,17 @@
   stage: age3_pre
   published_slug: age3-pre-sainou-hikaku-data-voice
   published: '2026-12-27'
+- slug: gakudo-kyoujitsu-nani-mo-dekinakatta-che
+  type: cheer
+  title_seed: 休日にどこにも出かけず家で過ごした日、自分を責めなくていい
+  angle: SNSの充実した休日投稿と比較して落ち込む夜に寄り添う/家でダラダラ過ごす時間も子どもには必要な休息/完璧な思い出作りより親が休める選択を肯定する
+  category: kokoro
+  official_sources:
+  - https://www.cfa.go.jp/
+  - https://www.mhlw.go.jp/kokoro/
+  ref_urls: []
+  status: published
+  generated: true
+  stage: gakudo
+  published_slug: gakudo-kyoujitsu-nani-mo-dekinakatta-che
+  published: '2026-12-28'
