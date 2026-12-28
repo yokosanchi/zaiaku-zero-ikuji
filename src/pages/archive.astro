@@ -1,0 +1,114 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CATEGORY_MAP, ACCENT } from '../lib/site';
+
+const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+
+// 公開日が新しい順のまま、月ごとにまとめる（pubDate は UTC 0時なので UTC で読む）
+const months: { key: string; label: string; posts: typeof posts }[] = [];
+for (const post of posts) {
+  const d = post.data.pubDate;
+  const key = d.toISOString().slice(0, 7);
+  let month = months.at(-1);
+  if (month?.key !== key) {
+    month = { key, label: `${d.getUTCFullYear()}年${d.getUTCMonth() + 1}月`, posts: [] };
+    months.push(month);
+  }
+  month!.posts.push(post);
+}
+const dayLabel = (d: Date) => `${d.getUTCMonth() + 1}月${d.getUTCDate()}日`;
+---
+
+<BaseLayout
+  title="月別の記事一覧"
+  description="「罪悪感ゼロ育児」のこれまでの記事を、公開した月ごとに新しい順でまとめました。前に見かけた記事をさがしたいときや、少し前の記事をゆっくり読みたいときにどうぞ。"
+>
+  <div class="mx-auto max-w-3xl px-5">
+    <div class="flex flex-wrap items-end gap-x-3 gap-y-1">
+      <h1 class="font-heading text-2xl font-bold text-ink">月別の記事一覧</h1>
+      <span class="mb-1 -rotate-2 font-hand text-sm text-coral-deep">
+        気になる月だけ、のぞいてみて
+      </span>
+    </div>
+    <p class="mt-2 text-sm leading-relaxed text-ink-soft">
+      これまでの{posts.length}記事を、新しい順にならべています。
+      <a
+        href="/categories"
+        class="font-bold text-coral-deep underline decoration-2 underline-offset-2 hover:text-coral"
+        >カテゴリ</a
+      >や<a
+        href="/stages"
+        class="font-bold text-coral-deep underline decoration-2 underline-offset-2 hover:text-coral"
+        >月齢・年齢</a
+      >からもさがせます。
+    </p>
+
+    <nav aria-label="月をえらぶ" class="mt-5 flex flex-wrap gap-2.5">
+      {
+        months.map((m) => (
+          <a
+            href={`#m-${m.key}`}
+            class="rounded-full border-2 border-ink/5 bg-white px-4 py-2 text-sm font-bold text-ink shadow-pop transition-transform hover:-translate-y-0.5"
+          >
+            {m.label}
+            <span class="ml-0.5 text-xs font-medium text-ink-soft">{m.posts.length}</span>
+          </a>
+        ))
+      }
+    </nav>
+
+    {
+      months.map((m) => (
+        <section
+          id={`m-${m.key}`}
+          aria-labelledby={`h-${m.key}`}
+          class="mt-10 scroll-mt-40 sm:scroll-mt-24"
+        >
+          <div class="mb-4 flex items-center gap-3">
+            <h2
+              id={`h-${m.key}`}
+              class="rounded-2xl border-2 border-ink/5 bg-sun-soft px-4 py-1.5 font-heading text-xl font-bold text-ink shadow-pop"
+            >
+              {m.label}
+            </h2>
+            <span class="text-sm text-ink-soft">{m.posts.length}記事</span>
+          </div>
+          <ul class="divide-y-2 divide-dashed divide-ink/10 overflow-hidden rounded-[1.75rem] border-2 border-ink/5 bg-white shadow-pop">
+            {m.posts.map((post) => {
+              const cat = CATEGORY_MAP[post.data.category];
+              return (
+                <li>
+                  <a
+                    href={`/blog/${post.slug}`}
+                    class="group flex flex-wrap items-center gap-x-3 gap-y-1.5 px-5 py-3.5 transition-colors hover:bg-sun-soft/50 sm:flex-nowrap sm:gap-x-4"
+                  >
+                    <time
+                      datetime={post.data.pubDate.toISOString().slice(0, 10)}
+                      class="shrink-0 text-sm text-ink-soft sm:w-20"
+                    >
+                      {dayLabel(post.data.pubDate)}
+                    </time>
+                    <span
+                      class:list={[
+                        'shrink-0 rounded-full px-2.5 py-0.5 text-xs font-bold text-ink sm:order-last',
+                        ACCENT[cat.accent].softBg,
+                      ]}
+                    >
+                      {cat.emoji} {cat.short}
+                    </span>
+                    <span class="w-full font-bold leading-relaxed text-ink transition-colors group-hover:text-coral-deep sm:w-auto sm:flex-1">
+                      {post.data.title}
+                    </span>
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      ))
+    }
+  </div>
+</BaseLayout>

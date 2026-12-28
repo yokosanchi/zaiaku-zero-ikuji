@@ -16,7 +16,7 @@ const latestPosts = posts.slice(0, 3);
 // 下の一覧にも渡して、ページ全体で同じ写真が並ばないようにする
 const latestImages = assignEyecatches(latestPosts, 640);
 // 「あたらしい記事」は4本目から。3列でも2列でも最後の段に空きが出ないよう6の倍数にそろえる
-// （端数になった古い記事は /blog の一覧で読める）
+// （端数になった古い記事は月別一覧 /archive で読める）
 const restPosts = posts.slice(3);
 const morePosts = restPosts.slice(0, restPosts.length - (restPosts.length % 6));
 
@@ -242,6 +242,22 @@ const cardBg = {
   </div>
 
   <div class="mt-14">
-    <ArticleList posts={morePosts} heading="あたらしい記事" excludeImages={latestImages} />
+    <ArticleList posts={morePosts} heading="あたらしい記事" excludeImages={latestImages}>
+      <a
+        slot="heading-link"
+        href="/archive"
+        class="mb-1 text-sm font-bold text-coral-deep hover:underline sm:ml-auto"
+      >
+        月別でさがす →
+      </a>
+    </ArticleList>
+    <div class="mt-10 px-5 text-center">
+      <a
+        href="/archive"
+        class="inline-block rounded-full bg-coral px-7 py-3 text-sm font-bold text-white shadow-pop transition-all hover:-translate-y-0.5 hover:bg-coral-deep hover:shadow-pop-lg"
+      >
+        もっと前の記事を見る（月別） →
+      </a>
+    </div>
   </div>
 </BaseLayout>
