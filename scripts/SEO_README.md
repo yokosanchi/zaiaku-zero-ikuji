@@ -130,9 +130,14 @@ python scripts/auto_refine.py --apply --limit 3
 1. 上の「方法A：サービスアカウント」の手順で `scripts/.gsc/credentials.json` を作成
 2. そのJSONファイルの**中身をそのまま**、リポジトリの Secret `GSC_SERVICE_ACCOUNT_JSON` に登録
    （`Settings → Secrets and variables → Actions → New repository secret`）
-3. `.github/workflows/seo-pdca.yml` が毎週月曜7:30 JSTに自動実行される
+3. リポジトリの `Settings → Actions → General → Workflow permissions` で
+   **「Allow GitHub Actions to create and approve pull requests」をオン**にして保存する。
+   オフのままだと、最後のPR作成ステップだけが
+   `GitHub Actions is not permitted to create or approve pull requests` で失敗する
+   （ワークフロー側の `permissions` では代わりにならない）
+4. `.github/workflows/seo-pdca.yml` が毎週月曜7:30 JSTに自動実行される
    （`workflow_dispatch` で手動実行も可能。`apply: false` にすると提案生成だけで止められる）
-4. 記事の変更があれば `seo-refine/YYYYMMDD-HHMMSS` というブランチでPRが作られるので、
+5. 記事の変更があれば `seo-refine/YYYYMMDD-HHMMSS` というブランチでPRが作られるので、
    内容を確認してからマージする（マージ後、通常の `deploy.yml` の push トリガーで公開される）
 
 ---

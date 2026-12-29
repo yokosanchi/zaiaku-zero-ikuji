@@ -24,6 +24,8 @@ on:
         type: string
         default: "3"
 
+# 前提: Settings > Actions > General の「Allow GitHub Actions to create and approve pull requests」がオンであること。
+# オフだと下の pull-requests: write があっても gh pr create が失敗する（scripts/SEO_README.md 参照）。
 permissions:
   contents: write
   pull-requests: write
