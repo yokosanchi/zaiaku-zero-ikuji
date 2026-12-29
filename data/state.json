@@ -1,6 +1,6 @@
 {
-  "rotation_index": 141,
-  "last_run": "2026-12-28",
+  "rotation_index": 142,
+  "last_run": "2026-12-29",
   "published": [
     {
       "slug": "sns-neteru-aida-ni-kaji",
@@ -847,6 +847,12 @@
       "type": "trend",
       "category": "kokoro",
       "date": "2026-12-28"
+    },
+    {
+      "slug": "ninshin-eiyou-kihon-basics",
+      "type": "basics",
+      "category": "gohan",
+      "date": "2026-12-29"
     }
   ],
   "improve": {
@@ -990,6 +996,7 @@
     "gakudo-shuugaku-enjo-seido-service": "2026-12-27",
     "age3-pre-sainou-hikaku-data-voice": "2026-12-27",
     "gakudo-kyoujitsu-nani-mo-dekinakatta-che": "2026-12-28",
-    "shokusenki-wa-amae-janai": "2026-12-28"
+    "shokusenki-wa-amae-janai": "2026-12-28",
+    "ninshin-eiyou-kihon-basics": "2026-12-29"
   }
 }

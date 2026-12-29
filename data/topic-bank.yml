@@ -2289,3 +2289,17 @@
   stage: ninshin
   published_slug: sns-ninshin-gender-reveal-stress
   published: '2026-12-28'
+- slug: ninshin-eiyou-kihon-basics
+  type: basics
+  title_seed: 【公的ガイド参照】妊娠中の栄養管理の基本｜完璧を目指さない食事のコツ
+  angle: 厚労省の食生活指針に基づき妊娠中に必要な栄養の基本を解説 / サプリや総菜の活用を肯定し完璧な自炊への罪悪感を軽減 / SNSの豪華な食事投稿と比べず今日できる対策を提案
+  category: gohan
+  official_sources:
+  - https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000134208.html
+  - https://www.cfa.go.jp/policies/boshihoken
+  ref_urls: []
+  status: published
+  generated: true
+  stage: ninshin
+  published_slug: ninshin-eiyou-kihon-basics
+  published: '2026-12-29'

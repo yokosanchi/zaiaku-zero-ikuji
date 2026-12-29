@@ -283,3 +283,5 @@
 - 2026-12-28 🔧 点検 `gakudo-kyoujitsu-nani-mo-dekinakatta-che` — 問題なし
 - 2026-12-28 ➕ 新規 `sns-ninshin-gender-reveal-stress` (trend / kokoro) — 性別発表やSNS演出に焦らなくて大丈夫。自分たちのペースで迎える出産
 - 2026-12-28 🔧 点検 `shokusenki-wa-amae-janai` — 問題なし
+- 2026-12-29 ➕ 新規 `ninshin-eiyou-kihon-basics` (basics / gohan) — 妊娠中の栄養管理の基本｜完璧を目指さない食事のコツ
+- 2026-12-29 🔧 点検 `ninshin-eiyou-kihon-basics` — 問題なし
