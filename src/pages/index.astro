@@ -5,6 +5,7 @@ import ArticleList from '../components/ArticleList.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import CategoryNav from '../components/CategoryNav.astro';
 import StageNav from '../components/StageNav.astro';
+import DailyWord from '../components/DailyWord.astro';
 import { assignEyecatches } from '../lib/eyecatch.mjs';
 
 const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
@@ -105,6 +106,8 @@ const cardBg = {
         >。<br class="hidden sm:block" />
         うまくできない日があっても、ここでは誰もあなたを責めません。
       </p>
+
+      <DailyWord />
 
       <div
         class="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 font-hand text-sm text-ink-soft"

@@ -1,0 +1,38 @@
+---
+// 今日の罪悪感ゼロひとこと。読者の端末の日付（1〜31日）で切り替わる。
+import { DAILY_WORDS } from '../lib/dailyWords';
+
+if (DAILY_WORDS.length !== 31) {
+  throw new Error(`DAILY_WORDS は31個必要です（現在 ${DAILY_WORDS.length} 個）`);
+}
+
+// JS が動かない環境向けの初期表示（ビルドした日・日本時間）
+const buildDay = new Date(Date.now() + 9 * 60 * 60 * 1000).getUTCDate();
+---
+
+<aside aria-labelledby="daily-word-label" class="mx-auto mt-5 max-w-md">
+  <div
+    class="rounded-3xl border-2 border-ink/5 bg-white px-4 py-2.5 text-center shadow-pop"
+  >
+    <p id="daily-word-label" class="font-hand text-xs text-coral-deep">
+      <span aria-hidden="true">🌷</span> 今日の罪悪感ゼロひとこと
+    </p>
+    <p
+      data-daily-word
+      class="mt-0.5 font-heading text-base font-bold leading-relaxed text-ink [text-wrap:balance] [word-break:auto-phrase] sm:text-lg"
+    >
+      {DAILY_WORDS[buildDay - 1]}
+    </p>
+  </div>
+</aside>
+
+<script is:inline define:vars={{ words: DAILY_WORDS }}>
+  // 表示前に差し替えるため、要素の直後で同期実行する
+  const el = document.querySelector('[data-daily-word]');
+  const show = () => {
+    el.textContent = words[new Date().getDate() - 1];
+  };
+  show();
+  // 開いたまま日付が変わったときも、戻ってきたら今日の言葉にする
+  document.addEventListener('visibilitychange', show);
+</script>
