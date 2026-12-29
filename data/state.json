@@ -1,5 +1,5 @@
 {
-  "rotation_index": 142,
+  "rotation_index": 143,
   "last_run": "2026-12-29",
   "published": [
     {
@@ -853,6 +853,12 @@
       "type": "basics",
       "category": "gohan",
       "date": "2026-12-29"
+    },
+    {
+      "slug": "ninshin-shussan-koufukin-tsukaimichi-ser",
+      "type": "service",
+      "category": "okane",
+      "date": "2026-12-29"
     }
   ],
   "improve": {
@@ -997,6 +1003,7 @@
     "age3-pre-sainou-hikaku-data-voice": "2026-12-27",
     "gakudo-kyoujitsu-nani-mo-dekinakatta-che": "2026-12-28",
     "shokusenki-wa-amae-janai": "2026-12-28",
-    "ninshin-eiyou-kihon-basics": "2026-12-29"
+    "ninshin-eiyou-kihon-basics": "2026-12-29",
+    "ninshin-shussan-koufukin-tsukaimichi-ser": "2026-12-29"
   }
 }

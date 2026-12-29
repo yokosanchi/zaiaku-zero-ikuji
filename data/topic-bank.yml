@@ -2303,3 +2303,17 @@
   stage: ninshin
   published_slug: ninshin-eiyou-kihon-basics
   published: '2026-12-29'
+- slug: ninshin-shussan-koufukin-tsukaimichi-ser
+  type: service
+  title_seed: 妊娠中にもらえる出産応援交付金どう使う？家事代行や便利グッズへの賢い活用法
+  angle: 国の出産・育児応援給付金の仕組みを公的情報に基づき解説/産前産後の家事代行や育児グッズレンタルへの充当で負担を減らす/申請の手間やプレッシャーを減らすポイント
+  category: okane
+  official_sources:
+  - https://www.j-flec.go.jp/
+  - https://www.shiruporuto.jp/
+  ref_urls: []
+  status: published
+  generated: true
+  stage: ninshin
+  published_slug: ninshin-shussan-koufukin-tsukaimichi-ser
+  published: '2026-12-29'

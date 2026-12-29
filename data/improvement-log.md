@@ -285,3 +285,5 @@
 - 2026-12-28 🔧 点検 `shokusenki-wa-amae-janai` — 問題なし
 - 2026-12-29 ➕ 新規 `ninshin-eiyou-kihon-basics` (basics / gohan) — 妊娠中の栄養管理の基本｜完璧を目指さない食事のコツ
 - 2026-12-29 🔧 点検 `ninshin-eiyou-kihon-basics` — 問題なし
+- 2026-12-29 ➕ 新規 `ninshin-shussan-koufukin-tsukaimichi-ser` (service / okane) — 妊娠中の出産応援交付金どう使う？家事代行への活用は甘えじゃない
+- 2026-12-29 🔧 点検 `ninshin-shussan-koufukin-tsukaimichi-ser` — 問題なし
