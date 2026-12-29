@@ -12,7 +12,7 @@ name: seo-pdca
 
 on:
   schedule:
-    - cron: "30 22 * * 1" # 毎週月曜 07:30 JST（SEOデータは日次では大きく動かないため週次）
+    - cron: "30 22 * * 0" # 毎週月曜 07:30 JST = 日曜 22:30 UTC（SEOデータは日次では大きく動かないため週次）
   workflow_dispatch:
     inputs:
       apply:
