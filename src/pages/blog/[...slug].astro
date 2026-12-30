@@ -21,8 +21,13 @@ const { Content, headings } = await post.render();
 const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
 
 const related = pickRelated(post, posts);
+// 「つぎに読む」：同じカテゴリの新しい順に最大2本（posts は draft 除外済み）
+const nextReads = posts
+  .filter((p) => p.slug !== post.slug && p.data.category === post.data.category)
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .slice(0, 2);
 ---
 
-<BlogPost post={post} related={related} toc={toc}>
+<BlogPost post={post} related={related} nextReads={nextReads} toc={toc}>
   <Content />
 </BlogPost>
