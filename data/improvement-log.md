@@ -287,3 +287,5 @@
 - 2026-12-29 🔧 点検 `ninshin-eiyou-kihon-basics` — 問題なし
 - 2026-12-29 ➕ 新規 `ninshin-shussan-koufukin-tsukaimichi-ser` (service / okane) — 妊娠中の出産応援交付金どう使う？家事代行への活用は甘えじゃない
 - 2026-12-29 🔧 点検 `ninshin-shussan-koufukin-tsukaimichi-ser` — 問題なし
+- 2026-12-30 ➕ 新規 `age3-pre-shokuji-douseki-fuan-voice` (voice / gohan) — 3歳前でスプーンが使えない焦り SNS比較と幼児食の考え方
+- 2026-12-30 🔧 点検 `age3-pre-shokuji-douseki-fuan-voice` — 問題なし

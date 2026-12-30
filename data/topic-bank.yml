@@ -2317,3 +2317,17 @@
   stage: ninshin
   published_slug: ninshin-shussan-koufukin-tsukaimichi-ser
   published: '2026-12-29'
+- slug: age3-pre-shokuji-douseki-fuan-voice
+  type: voice
+  title_seed: 3歳前でスプーンが使えない焦り SNS比較と幼児食発達ガイドの事実
+  angle: SNSの上手に食べる投稿を見て焦る当事者の声を紹介/厚労省の授乳・離乳の支援ガイド等から道具使用の発達目安を提示/完璧を目指さず手掴み食べも発達プロセスと知る切り口
+  category: gohan
+  official_sources:
+  - https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000134208.html
+  - https://www.cfa.go.jp/policies/boshihoken
+  ref_urls: []
+  status: published
+  generated: true
+  stage: age3_pre
+  published_slug: age3-pre-shokuji-douseki-fuan-voice
+  published: '2026-12-30'
