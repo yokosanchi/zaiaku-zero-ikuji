@@ -2,7 +2,7 @@
 # 直したら `python scripts/rewrite_progress.py` で docs/rewrite-progress.md を作り直す。
 # cutoff: この日までに公開した記事がリライト対象（以降の記事は最初から短い形）
 # ad_added: リライトのときに新しく PR 枠を入れたら true（週の広告本数に数える）
-cutoff: '2026-12-31'
+cutoff: '2026-12-30'
 done:
 - slug: youjishoku-reitou-subsc-service
   batch: 1
