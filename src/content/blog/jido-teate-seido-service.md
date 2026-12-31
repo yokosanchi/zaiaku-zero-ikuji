@@ -18,8 +18,6 @@ ogImage: /images/thumb/jido-teate-seido-service.png
 sources:
 - label: こども家庭庁「児童手当制度のご案内」
   url: https://www.cfa.go.jp/policies/kokoseido/jidouteate/annai
-- label: "こども家庭庁「児童手当制度のご案内」"
-  url: "https://www.cfa.go.jp/policies/kokoseido/jidouteate/annai"
 author: 管理人
 generatedBy: pipeline gemini-3.6-flash / 2026-09-18
 ---
