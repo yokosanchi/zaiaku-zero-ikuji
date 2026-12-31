@@ -51,7 +51,7 @@ const dayLabel = (d: Date) => `${d.getUTCMonth() + 1}月${d.getUTCDate()}日`;
         months.map((m) => (
           <a
             href={`#m-${m.key}`}
-            class="rounded-full border-2 border-ink/5 bg-white px-4 py-2 text-sm font-bold text-ink shadow-pop transition-transform hover:-translate-y-0.5"
+            class="inline-flex min-h-[44px] items-center rounded-full border-2 border-ink/5 bg-white px-4 py-2 text-sm font-bold text-ink shadow-pop transition-transform hover:-translate-y-0.5"
           >
             {m.label}
             <span class="ml-0.5 text-xs font-medium text-ink-soft">{m.posts.length}</span>

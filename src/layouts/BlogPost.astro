@@ -75,7 +75,7 @@ const share = {
     tags,
   }}
 >
-  <article class="mx-auto max-w-2xl px-5" data-pagefind-body>
+  <article class="mx-auto max-w-2xl px-4 sm:px-5" data-pagefind-body>
     <div class="relative">
       <div
         aria-hidden="true"
@@ -111,10 +111,19 @@ const share = {
       }
     </div>
 
+    <h1
+      class="font-heading text-xl font-bold leading-snug text-ink sm:text-3xl"
+    >
+      {title}
+    </h1>
+    <p class="mb-4 mt-2 font-hand text-sm text-ink-soft">
+      {dateLabel} 公開{updatedLabel && ` ・ ${updatedLabel} 更新`} ・ {author}
+    </p>
+
     {
       true && (
-        <p class="mb-3 flex items-center gap-2 rounded-xl bg-cream-deep px-3 py-2 text-base text-ink">
-          <span class="rounded-full bg-ink/10 px-2 py-0.5 font-bold">PR</span>
+        <p class="mb-3 rounded-xl bg-cream-deep px-3 py-2 text-sm leading-relaxed text-ink">
+          <span class="mr-1 rounded-full bg-ink/10 px-2 py-0.5 font-bold">PR</span>
           PR・広告: この記事には広告・アフィリエイトリンクを含む場合があります。運営者は医療・保育の専門家ではなく、内容は一般情報です。個別の診断・判断は小児科医や自治体窓口等にご相談ください。制度・料金等の最新情報は公式サイトでご確認ください。
         </p>
       )
@@ -124,7 +133,7 @@ const share = {
       <a
         href={`/categories/${cat.key}`}
         class:list={[
-          'rounded-full border-2 border-ink/5 px-3 py-1 text-xs font-bold shadow-pop transition-transform hover:-translate-y-0.5',
+          'inline-flex min-h-[44px] items-center rounded-full border-2 border-ink/5 px-3.5 py-1 text-sm font-bold shadow-pop transition-transform hover:-translate-y-0.5',
           ACCENT[cat.accent].softBg,
           ACCENT[cat.accent].text,
         ]}
@@ -134,7 +143,7 @@ const share = {
       <a
         href={`/stages/${stg.key}`}
         class:list={[
-          'rounded-full border-2 border-ink/5 px-3 py-1 text-xs font-bold shadow-pop transition-transform hover:-translate-y-0.5',
+          'inline-flex min-h-[44px] items-center rounded-full border-2 border-ink/5 px-3.5 py-1 text-sm font-bold shadow-pop transition-transform hover:-translate-y-0.5',
           ACCENT[stg.accent].softBg,
           ACCENT[stg.accent].text,
         ]}
@@ -142,7 +151,7 @@ const share = {
         {stg.emoji} {stg.label}
       </a>
       <span
-        class="rounded-full border-2 border-ink/5 bg-white px-3 py-1 text-xs font-bold text-ink-soft shadow-pop"
+        class="inline-flex min-h-[44px] items-center rounded-full border-2 border-ink/5 bg-white px-3.5 py-1 text-sm font-bold text-ink-soft shadow-pop"
       >
         {type.emoji} {type.label}
       </span>
@@ -158,15 +167,6 @@ const share = {
       }
     </div>
 
-    <h1
-      class="mt-4 font-heading text-xl font-bold leading-snug text-ink sm:text-3xl"
-    >
-      {title}
-    </h1>
-    <p class="mt-3 font-hand text-sm text-ink-soft">
-      {dateLabel} 公開{updatedLabel && ` ・ ${updatedLabel} 更新`} ・ {author}
-    </p>
-
     {
       toc.length >= 3 && (
         <nav
@@ -174,12 +174,12 @@ const share = {
           class="mt-6 rounded-2xl border-2 border-ink/5 bg-cream-deep/70 p-5 shadow-pop"
         >
           <p class="font-heading text-sm font-bold text-ink">もくじ</p>
-          <ol class="mt-2 space-y-1.5 text-sm">
+          <ol class="mt-1 text-base">
             {toc.map((h) => (
               <li class={h.depth === 3 ? 'ml-4' : ''}>
                 <a
                   href={`#${h.slug}`}
-                  class="text-ink-soft underline decoration-sun decoration-2 underline-offset-2 hover:text-coral-deep"
+                  class="flex min-h-[44px] items-center leading-snug text-ink-soft underline decoration-sun decoration-2 underline-offset-2 hover:text-coral-deep"
                 >
                   {h.text}
                 </a>
@@ -191,10 +191,10 @@ const share = {
     }
 
     <div
-      class="mt-8 rounded-[2rem] border-2 border-ink/5 bg-white p-6 shadow-pop-lg sm:p-9"
+      class="mt-8 rounded-[2rem] border-2 border-ink/5 bg-white p-4 shadow-pop-lg sm:p-9"
     >
       <div
-        class="prose max-w-none scroll-mt-24 prose-headings:font-heading prose-headings:scroll-mt-24 prose-headings:font-bold prose-h2:mt-10 prose-h2:inline-block prose-h2:rounded-2xl prose-h2:bg-sun-soft prose-h2:px-4 prose-h2:py-1.5 prose-h2:text-xl prose-h2:leading-snug prose-h2:shadow-pop prose-h3:mt-8 prose-h3:text-lg prose-h3:text-coral-deep prose-a:font-bold prose-a:decoration-sun prose-a:decoration-2 prose-a:underline-offset-2 prose-strong:text-ink prose-blockquote:rounded-2xl prose-blockquote:border-0 prose-blockquote:bg-sky-soft prose-blockquote:p-5 prose-blockquote:font-medium prose-blockquote:not-italic prose-blockquote:text-ink prose-blockquote:shadow-pop prose-li:marker:text-coral"
+        class="prose article-body max-w-none scroll-mt-24 prose-headings:font-heading prose-headings:scroll-mt-24 prose-headings:font-bold prose-h2:mt-10 prose-h2:inline-block prose-h2:rounded-2xl prose-h2:bg-sun-soft prose-h2:px-4 prose-h2:py-1.5 prose-h2:text-lg prose-h2:leading-snug sm:prose-h2:text-xl prose-h2:shadow-pop prose-h3:mt-8 prose-h3:text-[17px] prose-h3:text-coral-deep sm:prose-h3:text-lg prose-a:font-bold prose-a:decoration-sun prose-a:decoration-2 prose-a:underline-offset-2 prose-strong:text-ink prose-blockquote:rounded-2xl prose-blockquote:border-0 prose-blockquote:bg-sky-soft prose-blockquote:p-4 sm:prose-blockquote:p-5 prose-blockquote:font-medium prose-blockquote:not-italic prose-blockquote:text-ink prose-blockquote:shadow-pop prose-li:marker:text-coral"
       >
         <slot />
       </div>
@@ -206,7 +206,7 @@ const share = {
           <p class="flex items-center gap-2 font-heading text-sm font-bold text-ink">
             <span>📱</span> 元になったSNSの話題（参考）
           </p>
-          <ul class="mt-2 space-y-1 text-sm text-ink-soft">
+          <ul class="mt-1 text-sm text-ink-soft">
             {snsRefs.map((s) => (
               <li>
                 <span class="font-bold text-ink-soft">{s.platform}</span>：{' '}
@@ -214,7 +214,7 @@ const share = {
                   href={s.url}
                   target="_blank"
                   rel="noopener noreferrer nofollow"
-                  class="font-medium text-sky-deep underline decoration-2 underline-offset-2"
+                  class="inline-flex min-h-[44px] items-center font-medium leading-snug text-sky-deep underline decoration-2 underline-offset-2"
                 >
                   {s.label}
                 </a>
@@ -234,14 +234,14 @@ const share = {
           <p class="flex items-center gap-2 font-heading text-sm font-bold text-ink">
             <span>📊</span> 根拠にした情報
           </p>
-          <ul class="mt-2 space-y-1 text-sm text-ink-soft">
+          <ul class="mt-1 text-sm text-ink-soft">
             {sources.map((s) => (
               <li>
                 <a
                   href={s.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="font-medium text-sky-deep underline decoration-2 underline-offset-2"
+                  class="inline-flex min-h-[44px] items-center font-medium leading-snug text-sky-deep underline decoration-2 underline-offset-2"
                 >
                   {s.label}
                 </a>
@@ -258,12 +258,12 @@ const share = {
       <p class="flex items-center gap-2 font-heading text-base font-bold text-ink">
         <span class="text-xl">💛</span> 最後に、あなたへ
       </p>
-      <p class="mt-2 text-sm leading-relaxed text-ink/80">
+      <p class="mt-2 text-base leading-[1.8] text-ink/80">
         今日ここまで読んでくれた時点で、あなたはもう十分にお子さんのことを考えています。うまくいかない日があっても全然大丈夫。あなたと赤ちゃんの笑顔が、いちばん大切な「正解」です。
       </p>
     </aside>
 
-    <div class="mt-6 rounded-2xl bg-cream-deep/60 p-4 text-xs leading-relaxed text-ink-soft/90">
+    <div class="mt-6 rounded-2xl bg-cream-deep/60 p-4 text-sm leading-relaxed text-ink-soft/90">
       <p class="font-bold text-ink-soft">書き手と、つくり方</p>
       <p class="mt-1">
         書き手：<a href="/about" class="underline">管理人</a>（身体に障害を負い、家族のために「知っておきたかった育児情報」をまとめている運営者）。
@@ -283,7 +283,7 @@ const share = {
           href={share.x}
           target="_blank"
           rel="noopener noreferrer"
-          class="rounded-full border-2 border-ink/5 bg-white px-4 py-1.5 text-xs font-bold text-ink-soft shadow-pop transition-transform hover:-translate-y-0.5"
+          class="rounded-full border-2 border-ink/5 bg-white inline-flex min-h-[44px] items-center px-4 py-1.5 text-sm font-bold text-ink-soft shadow-pop transition-transform hover:-translate-y-0.5"
         >
           𝕏 でシェア
         </a>
@@ -291,7 +291,7 @@ const share = {
           href={share.line}
           target="_blank"
           rel="noopener noreferrer"
-          class="rounded-full border-2 border-ink/5 bg-mint-soft px-4 py-1.5 text-xs font-bold text-mint-deep shadow-pop transition-transform hover:-translate-y-0.5"
+          class="rounded-full border-2 border-ink/5 bg-mint-soft inline-flex min-h-[44px] items-center px-4 py-1.5 text-sm font-bold text-mint-deep shadow-pop transition-transform hover:-translate-y-0.5"
         >
           LINE で送る
         </a>
@@ -299,14 +299,14 @@ const share = {
           href={share.facebook}
           target="_blank"
           rel="noopener noreferrer"
-          class="rounded-full border-2 border-ink/5 bg-sky-soft px-4 py-1.5 text-xs font-bold text-sky-deep shadow-pop transition-transform hover:-translate-y-0.5"
+          class="rounded-full border-2 border-ink/5 bg-sky-soft inline-flex min-h-[44px] items-center px-4 py-1.5 text-sm font-bold text-sky-deep shadow-pop transition-transform hover:-translate-y-0.5"
         >
           Facebook
         </a>
         <button
           type="button"
           data-copy-link={postUrl}
-          class="rounded-full border-2 border-ink/5 bg-white px-4 py-1.5 text-xs font-bold text-ink-soft shadow-pop transition-transform hover:-translate-y-0.5"
+          class="rounded-full border-2 border-ink/5 bg-white inline-flex min-h-[44px] items-center px-4 py-1.5 text-sm font-bold text-ink-soft shadow-pop transition-transform hover:-translate-y-0.5"
         >
           リンクをコピー
         </button>

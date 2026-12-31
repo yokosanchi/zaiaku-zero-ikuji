@@ -1,12 +1,13 @@
 ---
+// スマホでは1段に収めて本文の見える範囲を広く取る（「このサイトについて」「お問い合わせ」はフッターにある）
 import Logo from './Logo.astro';
 ---
 
 <header class="sticky top-0 z-30 border-b-2 border-coral-soft bg-cream/95 backdrop-blur">
   <div
-    class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-5 py-3"
+    class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-2 gap-y-2 px-4 py-2 sm:gap-x-4 sm:px-5 sm:py-3"
   >
-    <a href="/" class="group flex items-center gap-2.5">
+    <a href="/" class="group flex min-h-[44px] items-center gap-2 sm:gap-2.5">
       <Logo
         class="h-10 w-10 shrink-0 drop-shadow-[3px_3px_0_rgba(63,58,74,0.12)] transition-transform group-hover:-rotate-12"
       />
@@ -23,25 +24,26 @@ import Logo from './Logo.astro';
         href="/search"
         aria-label="記事を検索"
         title="記事を検索"
-        class="grid h-9 w-9 shrink-0 place-items-center rounded-full border-2 border-ink/10 bg-white text-base shadow-pop transition-all hover:-translate-y-0.5 hover:bg-sky-soft"
+        class="grid h-11 w-11 shrink-0 place-items-center rounded-full border-2 border-ink/10 bg-white text-base shadow-pop transition-all hover:-translate-y-0.5 hover:bg-sky-soft"
       >
         🔍
       </a>
       <a
         href="/categories"
-        class="whitespace-nowrap rounded-full bg-coral px-4 py-1.5 font-bold text-white shadow-pop transition-all hover:-translate-y-0.5 hover:bg-coral-deep"
+        aria-label="記事をさがす"
+        class="inline-flex min-h-[44px] items-center whitespace-nowrap rounded-full bg-coral px-4 py-1.5 font-bold text-white shadow-pop transition-all hover:-translate-y-0.5 hover:bg-coral-deep"
       >
-        記事をさがす
+        <span class="hidden sm:inline">記事を</span>さがす
       </a>
       <a
         href="/about"
-        class="whitespace-nowrap rounded-full px-3 py-1.5 font-medium text-ink-soft transition-colors hover:bg-sun-soft hover:text-ink"
+        class="hidden min-h-[44px] items-center whitespace-nowrap rounded-full px-3 py-1.5 font-medium sm:inline-flex text-ink-soft transition-colors hover:bg-sun-soft hover:text-ink"
       >
         このサイトについて
       </a>
       <a
         href="/contact"
-        class="whitespace-nowrap rounded-full px-3 py-1.5 font-medium text-ink-soft transition-colors hover:bg-sun-soft hover:text-ink"
+        class="hidden min-h-[44px] items-center whitespace-nowrap rounded-full px-3 py-1.5 font-medium sm:inline-flex text-ink-soft transition-colors hover:bg-sun-soft hover:text-ink"
       >
         お問い合わせ
       </a>

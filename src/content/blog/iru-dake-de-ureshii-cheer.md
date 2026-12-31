@@ -36,7 +36,9 @@ generatedBy: pipeline gemini-3.6-flash / 2026-10-04
 
 ## 自分の子どものころを思い出して、苦しいとき
 
-それも、話していいことです。保健師さんや、[まもろうよ こころ](https://www.mhlw.go.jp/mamorouyokokoro/)の窓口へ。「親のことを思い出して、つらい」で通じます。
+それも、話していいことです。保健師さんや、[まもろうよ こころ](https://www.mhlw.go.jp/mamorouyokokoro/)の窓口へ。
+
+「親のことを思い出して、つらい」で通じます。
 
 ## まとめ
 

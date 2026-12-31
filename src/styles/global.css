@@ -30,6 +30,28 @@
 }
 
 @layer components {
+  /* 記事本文：スマホで読みやすい行間と、1行あたり19字前後の幅（CLAUDE.md「スマホの読みやすさ」） */
+  .article-body {
+    line-height: 1.8;
+  }
+  /* 📊 の枠は、見出し（太字）のあとで改行して本文と分ける */
+  .article-body blockquote p > strong:first-child::after {
+    content: '\A';
+    white-space: pre;
+  }
+  .article-body blockquote > :first-child {
+    margin-top: 0;
+  }
+  .article-body blockquote > :last-child {
+    margin-bottom: 0;
+  }
+  @media (max-width: 639px) {
+    .article-body > ul,
+    .article-body > ol {
+      padding-left: 1.25rem;
+    }
+  }
+
   /* 蛍光ペン風のハイライト（折り返しても途切れない） */
   .marker-sun {
     background-color: transparent;

@@ -26,7 +26,7 @@ const countOf = (key: string) => posts.filter((p) => p.data.stage === key).lengt
         <a
           href={`/stages/${s.key}`}
           class:list={[
-            'rounded-full border-2 border-ink/5 px-3.5 py-1.5 text-sm font-bold shadow-pop transition-transform hover:-translate-y-0.5',
+            'inline-flex min-h-[44px] items-center gap-1 rounded-full border-2 border-ink/5 px-3.5 py-1.5 text-sm font-bold shadow-pop transition-transform hover:-translate-y-0.5',
             ACCENT[s.accent].softBg,
             ACCENT[s.accent].text,
             current === s.key ? 'ring-2 ring-ink/20' : '',
