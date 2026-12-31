@@ -36,6 +36,7 @@ class Ad:
     theme: re.Pattern[str]  # タイトル・ネタ・タグに必要な語
     body: re.Pattern[str]  # さらに本文が実際に触れていること
     weekly_max: int = WEEKLY_MAX  # 直近7日の広告本数がこれ未満のときだけ入れる
+    skip_categories: frozenset[str] = frozenset()
 
 
 # 上から順に判定し、最初に合った1つだけを使う
@@ -66,6 +67,18 @@ ADS = [
             r"連絡手段|連絡(?:が|を)?(?:取れ|とれ|取り合|つく|つか)|居場所|GPS|スマートウォッチ|"
             r"(?:キッズ|子ども用?|子供用?)(?:スマホ|携帯|ケータイ)|スマホを持たせ"
         ),
+    ),
+    Ad(
+        "chachacha",
+        "ChaChaChaPR",
+        frozenset({"age0", "age1_2", "age3_pre"}),  # 対象は0歳〜5歳11ヶ月
+        re.compile(r"おもちゃ|玩具|散らか|片(?:づ|付)け|飽き"),
+        # おもちゃの「選び方・飽き・散らかり・もったいなさ」に同じ文で触れていること
+        re.compile(
+            r"(?:おもちゃ|玩具)[^。！？\n]{0,40}(?:飽き|散らか|増え|買い足|買って|買う|選び|選ぶ|もったいな|レンタル|サブスク)|"
+            r"(?:飽き|散らか|増え|買い足|買って|買う|選び|選ぶ|もったいな)[^。！？\n]{0,40}(?:おもちゃ|玩具)"
+        ),
+        skip_categories=frozenset({"saino"}),  # 早期教育の煽りを検証するカテゴリなので知育玩具は合わない
     ),
     Ad(  # 優先度低：ほかの広告の余地を残し、週の1本目・2本目のときだけ
         "elmo",
@@ -120,7 +133,9 @@ def match(article: dict, topic: dict) -> Ad | None:
         return None
     head = _head(article, topic)
     for ad in ADS:
-        if article["stage"] in ad.stages and ad.theme.search(head) and ad.body.search(body):
+        if article["category"] in ad.skip_categories or article["stage"] not in ad.stages:
+            continue
+        if ad.theme.search(head) and ad.body.search(body):
             return ad
     return None
 
