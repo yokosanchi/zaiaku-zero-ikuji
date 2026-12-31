@@ -68,12 +68,52 @@ done:
   ad: キャリーオン
   ad_added: false
   note: 既存の枠のまま（増やしていない）。紹介文を3文へ。ELMO もテーマは合うが、1記事1枠なので入れない
+- slug: shinmama-hoikuen-yuusen-kouryo
+  batch: 2
+  date: '2026-12-31'
+  before: 1543
+  after: 681
+  ad: ''
+  ad_added: false
+  note: 合う案件がないため入れない
+- slug: wanope-jishin-saigai-basics
+  batch: 2
+  date: '2026-12-31'
+  before: 1663
+  after: 733
+  ad: 子育てアクア
+  ad_added: true
+  note: 水の備蓄の話と自然に合うため、新しく1枠
+- slug: netsuper-hikaku-kokoro
+  batch: 2
+  date: '2026-12-31'
+  before: 1337
+  after: 617
+  ad: 子育てアクア
+  ad_added: true
+  note: 重い水の買い出しの話と自然に合うため、新しく1枠
+- slug: kosodate-okane-nenreibetsu-mokuyasu
+  batch: 2
+  date: '2026-12-31'
+  before: 1379
+  after: 751
+  ad: ''
+  ad_added: false
+  note: 入れない（ガーデンは教育費の記事で検討）
+- slug: ninshin-shussan-koufukin-tsukaimichi-ser
+  batch: 2
+  date: '2026-12-31'
+  before: 2121
+  after: 770
+  ad: ''
+  ad_added: false
+  note: 入れない。制度名が変わったため、タイトルも最小限だけ変更
 hold:
   jouken-tsuki-no-aijou-voice: SEO改善案のPRが確認待ち。取り込むか閉じるかが決まってから
   sns-shougakusei-game-jikan-trend: SEO改善案のPRが確認待ち。取り込むか閉じるかが決まってから
 next:
   gakudo-rusuban-mimamori-service: myFirst（留守番の連絡手段）
   kurashi-kataduke-akirame-basics: Cha Cha Cha（おもちゃの散らかり）。本文に合うか確認してから
-  netsuper-hikaku-kokoro: 子育てアクア（重い水の買い出し）。前の2本と間隔をあける
   shokusenki-wa-amae-janai: なし（合う案件がない）
   rinyushoku-freezing-basics: なし（冷凍ストックが主題）
+  shingaku-juken-okane-junbi-jiki: ガーデン（教育費の準備）。本文に合うか確認してから
