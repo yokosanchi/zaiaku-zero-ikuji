@@ -108,12 +108,50 @@ done:
   ad: ''
   ad_added: false
   note: 入れない。制度名が変わったため、タイトルも最小限だけ変更
+- slug: gakudo-rusuban-mimamori-service
+  batch: 3
+  date: '2026-12-31'
+  before: 1639
+  after: 711
+  ad: myFirst
+  ad_added: true
+  note: 留守番中の連絡手段の話と自然に合うため、新しく1枠
+- slug: kurashi-kataduke-akirame-basics
+  batch: 3
+  date: '2026-12-31'
+  before: 2055
+  after: 648
+  ad: ''
+  ad_added: false
+  note: Cha Cha Cha の候補だが、今週の本数を留守番の記事に回したため見送り
+- slug: shokusenki-wa-amae-janai
+  batch: 3
+  date: '2026-12-31'
+  before: 1483
+  after: 636
+  ad: ''
+  ad_added: false
+  note: 合う案件がないため入れない
+- slug: rinyushoku-freezing-basics
+  batch: 3
+  date: '2026-12-31'
+  before: 819
+  after: 659
+  ad: ''
+  ad_added: false
+  note: 冷凍ストックが主題のため入れない
+- slug: shingaku-juken-okane-junbi-jiki
+  batch: 3
+  date: '2026-12-31'
+  before: 1607
+  after: 657
+  ad: ''
+  ad_added: false
+  note: ガーデンの候補だが、今週の本数を留守番の記事に回したため見送り
 hold:
   jouken-tsuki-no-aijou-voice: SEO改善案のPRが確認待ち。取り込むか閉じるかが決まってから
   sns-shougakusei-game-jikan-trend: SEO改善案のPRが確認待ち。取り込むか閉じるかが決まってから
-next:
-  gakudo-rusuban-mimamori-service: myFirst（留守番の連絡手段）
-  kurashi-kataduke-akirame-basics: Cha Cha Cha（おもちゃの散らかり）。本文に合うか確認してから
-  shokusenki-wa-amae-janai: なし（合う案件がない）
-  rinyushoku-freezing-basics: なし（冷凍ストックが主題）
-  shingaku-juken-okane-junbi-jiki: ガーデン（教育費の準備）。本文に合うか確認してから
+next: {}
+later:
+  kurashi-kataduke-akirame-basics: Cha Cha Cha
+  shingaku-juken-okane-junbi-jiki: ガーデン

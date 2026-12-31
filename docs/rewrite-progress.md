@@ -2,7 +2,7 @@
 
 > このファイルは `python scripts/rewrite_progress.py` が作る。手で直すのは `data/rewrite-progress.yml`。
 
-対象 227本 ／ 済み 13本 ／ 残り 214本（うち保留 2本）
+対象 227本 ／ 済み 18本 ／ 残り 209本（うち保留 2本）
 
 ## 済み
 
@@ -21,16 +21,23 @@
 | 2 | 2026-12-31 | [ネットスーパーを使うのは甘えじゃない！買い出しをやめて心が軽くなる方法](https://zaiaku-zero-ikuji.pages.dev/blog/netsuper-hikaku-kokoro/) | 1337→617 | 子育てアクア（新規） | 重い水の買い出しの話と自然に合うため、新しく1枠 |
 | 2 | 2026-12-31 | [子育てにかかるお金、年齢別の目安まとめ（総額2000万円超の中身）](https://zaiaku-zero-ikuji.pages.dev/blog/kosodate-okane-nenreibetsu-mokuyasu/) | 1379→751 | なし | 入れない（ガーデンは教育費の記事で検討） |
 | 2 | 2026-12-31 | [妊娠中の支援給付（旧・出産応援交付金）どう使う？家事代行への活用は甘えじゃない](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-shussan-koufukin-tsukaimichi-ser/) | 2121→770 | なし | 入れない。制度名が変わったため、タイトルも最小限だけ変更 |
+| 3 | 2026-12-31 | [小学生の留守番・放課後不安はGPSやサービスに頼って大丈夫！親の心を守る選択肢](https://zaiaku-zero-ikuji.pages.dev/blog/gakudo-rusuban-mimamori-service/) | 1639→711 | myFirst（新規） | 留守番中の連絡手段の話と自然に合うため、新しく1枠 |
+| 3 | 2026-12-31 | [「片付かない家」を責めない！子育て期の部屋づくり基本のき](https://zaiaku-zero-ikuji.pages.dev/blog/kurashi-kataduke-akirame-basics/) | 2055→648 | なし | Cha Cha Cha の候補だが、今週の本数を留守番の記事に回したため見送り |
+| 3 | 2026-12-31 | [食洗機は「甘え」じゃない。家事を1つ減らすと、心に何が起きるか](https://zaiaku-zero-ikuji.pages.dev/blog/shokusenki-wa-amae-janai/) | 1483→636 | なし | 合う案件がないため入れない |
+| 3 | 2026-12-31 | [毎食、一から作るのはもう無理。離乳食の作り置き・冷凍ストックの基本](https://zaiaku-zero-ikuji.pages.dev/blog/rinyushoku-freezing-basics/) | 819→659 | なし | 冷凍ストックが主題のため入れない |
+| 3 | 2026-12-31 | [進学や受験のお金はいつから？焦らず整える教育費準備の基本](https://zaiaku-zero-ikuji.pages.dev/blog/shingaku-juken-okane-junbi-jiki/) | 1607→657 | なし | ガーデンの候補だが、今週の本数を留守番の記事に回したため見送り |
 
 ## 次のバッチ候補
 
 | 記事 | 字数 | 広告の候補 |
 |---|---|---|
-| [小学生の留守番・放課後不安はGPSやサービスに頼って大丈夫！親の心を守る選択肢](https://zaiaku-zero-ikuji.pages.dev/blog/gakudo-rusuban-mimamori-service/) | 1639 | myFirst（留守番の連絡手段） |
-| [「片付かない家」を責めない！子育て期の部屋づくり基本のき](https://zaiaku-zero-ikuji.pages.dev/blog/kurashi-kataduke-akirame-basics/) | 2055 | Cha Cha Cha（おもちゃの散らかり）。本文に合うか確認してから |
-| [食洗機は「甘え」じゃない。家事を1つ減らすと、心に何が起きるか](https://zaiaku-zero-ikuji.pages.dev/blog/shokusenki-wa-amae-janai/) | 1483 | なし（合う案件がない） |
-| [毎食、一から作るのはもう無理。離乳食の作り置き・冷凍ストックの基本](https://zaiaku-zero-ikuji.pages.dev/blog/rinyushoku-freezing-basics/) | 819 | なし（冷凍ストックが主題） |
-| [進学や受験のお金はいつから？焦らず整える教育費準備の基本](https://zaiaku-zero-ikuji.pages.dev/blog/shingaku-juken-okane-junbi-jiki/) | 1607 | ガーデン（教育費の準備）。本文に合うか確認してから |
+
+## 広告の順番待ち（週の本数が空いたら、ここから1本ずつ）
+
+| 記事 | 候補 |
+|---|---|
+| [「片付かない家」を責めない！子育て期の部屋づくり基本のき](https://zaiaku-zero-ikuji.pages.dev/blog/kurashi-kataduke-akirame-basics/) | Cha Cha Cha |
+| [進学や受験のお金はいつから？焦らず整える教育費準備の基本](https://zaiaku-zero-ikuji.pages.dev/blog/shingaku-juken-okane-junbi-jiki/) | ガーデン |
 
 ## 保留
 
