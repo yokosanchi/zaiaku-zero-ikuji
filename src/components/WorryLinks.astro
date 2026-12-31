@@ -1,0 +1,58 @@
+---
+// 「いま、しんどいのはどれ？」悩みの言葉から、短い記事1本へ直接つなぐ入口。
+// 分類で探す CategoryNav / StageNav とは役割を分け、数は6つのまま増やさない。
+import { getCollection } from 'astro:content';
+
+const WORRIES = [
+  { emoji: '🌙', label: '夜、何度も起きる', slug: 'yakan-taiou-kotsu-voice', bg: 'bg-grape-soft' },
+  { emoji: '🍚', label: 'ごはんを残される', slug: 'age3-gohan-nokosareta-hi-cheer', bg: 'bg-sun-soft' },
+  { emoji: '🙅', label: 'イヤイヤに疲れた', slug: 'iyaiya-ki-seicho', bg: 'bg-mint-soft' },
+  { emoji: '🎒', label: '登園をしぶる', slug: 'toen-shiburi', bg: 'bg-sky-soft' },
+  { emoji: '💬', label: 'きつく言った', slug: 'jinkaku-hitei-shita-ato-iinaoshi', bg: 'bg-coral-soft' },
+  { emoji: '💧', label: '涙が止まらない', slug: 'sango-namida-ga-tomaranai', bg: 'bg-grape-soft' },
+];
+
+// 記事が消えたり下書きに戻ったりしたら、リンク切れのまま公開せずビルドで気づく
+const published = new Set(
+  (await getCollection('blog', ({ data }) => !data.draft)).map((p) => p.slug as string)
+);
+const missing = WORRIES.filter((w) => !published.has(w.slug));
+if (missing.length > 0) {
+  throw new Error(`WorryLinks のリンク先がありません: ${missing.map((w) => w.slug).join(', ')}`);
+}
+---
+
+<nav aria-labelledby="worry-links-label" class="mx-auto max-w-3xl px-5">
+  <h2
+    id="worry-links-label"
+    class="text-center font-heading text-lg font-bold text-ink sm:text-xl"
+  >
+    いま、しんどいのはどれ？
+  </h2>
+  <ul class="mt-3 grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-3">
+    {
+      WORRIES.map((w) => (
+        <li class="min-w-0">
+          <a
+            href={`/blog/${w.slug}`}
+            class:list={[
+              'flex h-full min-h-[48px] items-center gap-1.5 rounded-2xl border-2 border-ink/5 px-2.5 py-2 text-sm font-bold leading-snug text-ink shadow-pop transition-transform hover:-translate-y-0.5 sm:px-4',
+              w.bg,
+            ]}
+          >
+            <span aria-hidden="true">{w.emoji}</span>
+            <span class="min-w-0 [word-break:auto-phrase]">{w.label}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+  <p class="mt-1 text-center">
+    <a
+      href="/search"
+      class="inline-flex min-h-[44px] items-center font-hand text-sm text-coral-deep hover:underline"
+    >
+      ほかの悩みは、言葉で検索 →
+    </a>
+  </p>
+</nav>

@@ -6,6 +6,7 @@ import ArticleCard from '../components/ArticleCard.astro';
 import CategoryNav from '../components/CategoryNav.astro';
 import StageNav from '../components/StageNav.astro';
 import DailyWord from '../components/DailyWord.astro';
+import WorryLinks from '../components/WorryLinks.astro';
 import { assignEyecatches } from '../lib/eyecatch.mjs';
 
 const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
@@ -153,6 +154,8 @@ const cardBg = {
       </p>
     </div>
   </section>
+
+  <WorryLinks />
 
   {
     latestPosts.length > 0 && (
