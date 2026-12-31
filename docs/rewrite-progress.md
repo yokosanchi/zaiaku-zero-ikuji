@@ -2,7 +2,7 @@
 
 > このファイルは `python scripts/rewrite_progress.py` が作る。手で直すのは `data/rewrite-progress.yml`。
 
-対象 227本 ／ 済み 28本 ／ 残り 199本（うち保留 2本）
+対象 227本 ／ 済み 48本 ／ 残り 179本（うち保留 2本）
 
 ## 済み
 
@@ -36,6 +36,26 @@
 | 5 | 2026-12-31 | [学童の弁当作りに限界を感じたら。宅配や市販品を頼る選択は心と笑顔を守るスマートな選択](https://zaiaku-zero-ikuji.pages.dev/blog/gakudo-chushoku-taikou-service/) | 1631→629 | なし | モグモデリは幼児食のため、学童弁当には合わず入れない |
 | 5 | 2026-12-31 | [妊娠中の料理がつらい日は頼っていい。宅配弁当と自治体支援で心が軽くなる方法](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-toshoku-subsc-service/) | 1629→649 | なし | 妊娠中の体調が主題のため入れない |
 | 5 | 2026-12-31 | [妊娠中の栄養管理の基本｜完璧を目指さない食事のコツ](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-eiyou-kihon-basics/) | 1350→624 | なし | 妊娠中の健康が主題のため入れない |
+| 6 | 2026-12-31 | [イヤイヤ期の一時預かり利用は甘えじゃない！親の心を守る賢い頼り方](https://zaiaku-zero-ikuji.pages.dev/blog/age3-pre-ichiji-azukari-service/) | 1581→648 | なし | 合う案件がないため入れない |
+| 6 | 2026-12-31 | [ワンオペ育児でサービスを使うのは甘えじゃない！心を守るサポートの選び方](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-tasukeru-service/) | 2041→687 | なし | アクアやモグモデリを無理に入れず、公的な預かりを中心にした |
+| 6 | 2026-12-31 | [産後ケアや家事代行は甘えじゃない！限界を迎える前に知っておきたい探し方と使い方](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-homehelp-support-service/) | 1992→685 | なし | 産後の体の話が中心のため入れない |
+| 6 | 2026-12-31 | [ワンオペで体調を崩した日の乗り切り方｜最低限で過ごす育児の基本](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-hasseki-basics/) | 2486→664 | なし | 親の体調不良が主題のため入れない |
+| 6 | 2026-12-31 | [子育て支援の手続き、急ぐのは児童手当だけ！制度に頼るのは甘えじゃない](https://zaiaku-zero-ikuji.pages.dev/blog/jido-teate-seido-service/) | 1773→604 | なし | 制度の記事のため入れない |
+| 7 | 2026-12-31 | [就学援助の申請は甘えじゃない！費用面の不安を軽くして笑顔を増やす方法](https://zaiaku-zero-ikuji.pages.dev/blog/gakudo-shuugaku-enjo-seido-service/) | 2207→673 | なし | 公的な制度の記事のため入れない |
+| 7 | 2026-12-31 | [ロボット掃除機と食洗機で「毎日の判断」を減らして心を軽やかに](https://zaiaku-zero-ikuji.pages.dev/blog/kurashi-robot-souji-service/) | 1605→661 | なし | 合う案件がないため入れない |
+| 7 | 2026-12-31 | [名前付けと提出物に追われる日々から卒業。便利グッズで心が軽くなる方法](https://zaiaku-zero-ikuji.pages.dev/blog/gakuyouhin-namae-tsuke-service/) | 1945→612 | なし | 合う案件がないため入れない |
+| 7 | 2026-12-31 | [3歳児のイヤイヤ期家事は頼ってOK！市販グッズと一時預かりで心が軽くなる方法](https://zaiaku-zero-ikuji.pages.dev/blog/age3-kaji-shien-tetsudai-service/) | 1819→642 | なし | 合う案件がないため入れない |
+| 7 | 2026-12-31 | [妊娠中の家事がつらい時は頼って大丈夫。宅配や時短で心が軽くなる選択](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-kaji-tayori-service/) | 1723→645 | なし | アクアの候補（重い水を運ばない話）。今週は3本に達したため見送り |
+| 8 | 2026-12-31 | [【基本のき】ベビーグッズ選びで見落としがちな「安全」の基本とマークの知識](https://zaiaku-zero-ikuji.pages.dev/blog/guzzu-anzen-kihon/) | 1822→685 | なし | 安全が主題の記事のため入れない |
+| 8 | 2026-12-31 | [小学生の朝の支度が回らない！手放していい「完璧」の基本](https://zaiaku-zero-ikuji.pages.dev/blog/shogakko-asa-junbi-basics/) | 1810→630 | なし | 合う案件がないため入れない |
+| 8 | 2026-12-31 | [「小1の壁」に不安なパパママへ！手放していい完璧と乗り越える基本](https://zaiaku-zero-ikuji.pages.dev/blog/shou1-no-kabe-hazusu-basics/) | 1657→725 | なし | myFirstの候補だが、入学前の準備が主題のため無理に入れない |
+| 8 | 2026-12-31 | [便利グッズに頼る罪悪感を手放すコツ！育児を楽にする選び方の基本のき](https://zaiaku-zero-ikuji.pages.dev/blog/benri-goods-kau-zaiakukan-tebanasu/) | 1517→616 | なし | 特定の商品に寄せない考え方の記事のため入れない |
+| 8 | 2026-12-31 | [妊娠中に備える防災の基本｜母子手帳の携行と最低限の備蓄リスト](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-bousai-junbi-basics/) | 1722→658 | なし | アクアの候補（水の備蓄）。今週は3本に達したため見送り |
+| 9 | 2026-12-31 | [妊娠中から始める赤ちゃん部屋づくりの基本と安全対策](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-heya-zukuri-anzen-basics/) | 1829→657 | なし | 赤ちゃんの寝る場所の安全が主題のため入れない |
+| 9 | 2026-12-31 | [出産準備品は「産んでから」で大丈夫！後悔しない買い方の基本](https://zaiaku-zero-ikuji.pages.dev/blog/shussan-junbi-atode-ii-basics/) | 1893→702 | なし | 出産準備の節約が主題で、合う案件がないため入れない |
+| 9 | 2026-12-31 | [出産準備は「買いすぎない」がいちばんラク。最低限リストと、後回しでいいもの](https://zaiaku-zero-ikuji.pages.dev/blog/shussan-junbi-kaisugi/) | 1494→674 | なし | 出産準備の節約が主題で、合う案件がないため入れない |
+| 9 | 2026-12-31 | [「洗濯物を干す・取り込む」をやめていい。ドラム式洗濯乾燥機で心と時間を守る方法](https://zaiaku-zero-ikuji.pages.dev/blog/kansouki-jikan-wo-kau/) | 1330→620 | なし | 合う案件がないため入れない |
+| 9 | 2026-12-31 | [小1の壁。学童・宿題・生活リズムの変化を、完璧に整えなくていい](https://zaiaku-zero-ikuji.pages.dev/blog/shoichi-no-kabe/) | 1313→766 | なし | myFirstの候補。今週は3本に達したため見送り |
 
 ## 次のバッチ候補
 
@@ -50,6 +70,9 @@
 | [進学や受験のお金はいつから？焦らず整える教育費準備の基本](https://zaiaku-zero-ikuji.pages.dev/blog/shingaku-juken-okane-junbi-jiki/) | ガーデン |
 | [「毎食、手作りじゃなきゃ」を手放す。市販・惣菜・レトルトの上手な使いどころ](https://zaiaku-zero-ikuji.pages.dev/blog/aujiru-torianezu-basics/) | モグモデリ |
 | [3歳からの偏食・小食に悩んだら。完璧を求めない幼児食の「基本のき」](https://zaiaku-zero-ikuji.pages.dev/blog/age3-yojishoku-henshoku-kihon-basics/) | モグモデリ |
+| [妊娠中の家事がつらい時は頼って大丈夫。宅配や時短で心が軽くなる選択](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-kaji-tayori-service/) | アクア |
+| [妊娠中に備える防災の基本｜母子手帳の携行と最低限の備蓄リスト](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-bousai-junbi-basics/) | アクア |
+| [小1の壁。学童・宿題・生活リズムの変化を、完璧に整えなくていい](https://zaiaku-zero-ikuji.pages.dev/blog/shoichi-no-kabe/) | myFirst |
 
 ## 保留
 
@@ -58,21 +81,15 @@
 | [「できたら好き」と言っちゃった…条件つきの愛情に気づいた時の向き合い方](https://zaiaku-zero-ikuji.pages.dev/blog/jouken-tsuki-no-aijou-voice/) | SEO改善案のPRが確認待ち。取り込むか閉じるかが決まってから |
 | [スマホやゲームの時間論争に疲れたら。我が家のペースで心を守る選択](https://zaiaku-zero-ikuji.pages.dev/blog/sns-shougakusei-game-jikan-trend/) | SEO改善案のPRが確認待ち。取り込むか閉じるかが決まってから |
 
-## 未済：先に進める（基本・サービス系、新しい順）（79本）
+## 未済：先に進める（基本・サービス系、新しい順）（59本）
 
 | 公開日 | カテゴリ | タイプ | 記事 | 字数 |
 |---|---|---|---|---|
-| 2026-12-27 | okane | service | [就学援助の申請は甘えじゃない！費用面の不安を軽くして笑顔を増やす方法](https://zaiaku-zero-ikuji.pages.dev/blog/gakudo-shuugaku-enjo-seido-service/) | 2207 |
 | 2026-12-26 | hatsuiku | basics | [学童期の目の健康とタブレット学習の基本](https://zaiaku-zero-ikuji.pages.dev/blog/gakudo-shiryoku-eyecare-kihon-basics/) | 2104 |
-| 2026-12-24 | wanope | service | [イヤイヤ期の一時預かり利用は甘えじゃない！親の心を守る賢い頼り方](https://zaiaku-zero-ikuji.pages.dev/blog/age3-pre-ichiji-azukari-service/) | 1581 |
-| 2026-12-24 | kurashi | basics | [妊娠中に備える防災の基本｜母子手帳の携行と最低限の備蓄リスト](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-bousai-junbi-basics/) | 1722 |
 | 2026-12-15 | nenne | basics | [妊娠中のおやすみ時間の基本／夜眠れない・横になるだけでも大丈夫](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-suimin-shise-basics/) | 1726 |
-| 2026-12-09 | kurashi | service | [3歳児のイヤイヤ期家事は頼ってOK！市販グッズと一時預かりで心が軽くなる方法](https://zaiaku-zero-ikuji.pages.dev/blog/age3-kaji-shien-tetsudai-service/) | 1819 |
-| 2026-12-08 | kurashi | basics | [妊娠中から始める赤ちゃん部屋づくりの基本と安全対策](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-heya-zukuri-anzen-basics/) | 1829 |
 | 2026-11-28 | shinmama | basics | [元パートナーとの面会交流がしんどい時の考え方と心の線引きの基本](https://zaiaku-zero-ikuji.pages.dev/blog/shinmama-mensetsu-kouryu-sen-hiki/) | 1898 |
 | 2026-11-28 | hatsuiku | basics | [3歳児健診の「できない」に悩まない！公的基準と準備の基本](https://zaiaku-zero-ikuji.pages.dev/blog/hatsuiku-sanseiji-kenshin-basics/) | 1613 |
 | 2026-11-25 | saino | basics | [「努力すれば報われる」に縛られない育児の基本｜心を守る考え方](https://zaiaku-zero-ikuji.pages.dev/blog/dilligence-doryoku-shinwa-gokai/) | 1450 |
-| 2026-11-24 | kurashi | basics | [便利グッズに頼る罪悪感を手放すコツ！育児を楽にする選び方の基本のき](https://zaiaku-zero-ikuji.pages.dev/blog/benri-goods-kau-zaiakukan-tebanasu/) | 1517 |
 | 2026-11-22 | kokoro | basics | [「ちゃんとした親」にならなくて大丈夫。理想像を手放す心のあり方の基本](https://zaiaku-zero-ikuji.pages.dev/blog/chanto-shita-oya-no-zou-doko-kara/) | 1633 |
 | 2026-11-22 | kakawari | basics | [子どもの前の喧嘩が気になったら｜面前DVの基本と心を守る相談窓口](https://zaiaku-zero-ikuji.pages.dev/blog/menzen-dv-shinriteki-gyakutai/) | 2005 |
 | 2026-11-20 | kakawari | basics | [「放置しちゃった…」と悩むパパママへ。愛着と公的相談窓口の基本](https://zaiaku-zero-ikuji.pages.dev/blog/neglect-aichaku-kaifuku/) | 1825 |
@@ -82,9 +99,6 @@
 | 2026-11-15 | kakawari | basics | [子どもへの「ダメ！」で落ち込むあなたへ｜人格を傷つけない叱り方の基本](https://zaiaku-zero-ikuji.pages.dev/blog/dame-no-tsutaekata-koudou/) | 1976 |
 | 2026-11-14 | kakawari | basics | [感情に名前をつける関わり方の基本｜疲れた日は「そっか」だけで大丈夫](https://zaiaku-zero-ikuji.pages.dev/blog/kanjou-ni-namae-wo-tsukeru/) | 1652 |
 | 2026-11-09 | kokoro | basics | [つわりで動けない時の乗り切り方！家事も食事も削って乗り切る基本](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-tsuwari-tenuki-basics/) | 1699 |
-| 2026-11-09 | wanope | basics | [ワンオペで体調を崩した日の乗り切り方｜最低限で過ごす育児の基本](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-hasseki-basics/) | 2486 |
-| 2026-11-08 | kurashi | basics | [小学生の朝の支度が回らない！手放していい「完璧」の基本](https://zaiaku-zero-ikuji.pages.dev/blog/shogakko-asa-junbi-basics/) | 1810 |
-| 2026-11-07 | kurashi | basics | [【基本のき】ベビーグッズ選びで見落としがちな「安全」の基本とマークの知識](https://zaiaku-zero-ikuji.pages.dev/blog/guzzu-anzen-kihon/) | 1822 |
 | 2026-11-06 | shinmama | basics | [シンママの働き方どうする？今のままでいいのか迷った時に整理したい基本](https://zaiaku-zero-ikuji.pages.dev/blog/shinmama-hataraki-kata-genjitsuteki/) | 1878 |
 | 2026-11-06 | shinmama | basics | [自分が倒れたら、この子を見る人がいない。その不安への備え方](https://zaiaku-zero-ikuji.pages.dev/blog/shinmama-taichou-fuan-taisaku/) | 858 |
 | 2026-11-05 | okane | basics | [児童手当は何に使うのが正解？貯金と生活費充当の考え方【基本のき】](https://zaiaku-zero-ikuji.pages.dev/blog/jidoulate-tsukaimichi-seikai-nai/) | 1752 |
@@ -105,7 +119,6 @@
 | 2026-10-24 | saino | basics | [「東大に入った子の子育て法」を鵜呑みにしなくていい理由](https://zaiaku-zero-ikuji.pages.dev/blog/todai-kosodate-hon-nomikomi-nai/) | 944 |
 | 2026-10-23 | hatsuiku | service | [赤ちゃんの肌のカサカサ・ポツポツが治らない。スキンケアでラクになる考え方と道具](https://zaiaku-zero-ikuji.pages.dev/blog/hatsuiku-hadare-skincare-service/) | 912 |
 | 2026-10-21 | hatsuiku | basics | [予防接種のスケジュールが崩れてしまった時の、立て直しの基本](https://zaiaku-zero-ikuji.pages.dev/blog/hatsuiku-yobou-sesshu-basics/) | 842 |
-| 2026-10-21 | kurashi | basics | [「小1の壁」に不安なパパママへ！手放していい完璧と乗り越える基本](https://zaiaku-zero-ikuji.pages.dev/blog/shou1-no-kabe-hazusu-basics/) | 1657 |
 | 2026-10-20 | hatsuiku | basics | [1歳を過ぎたのに、まだ歩かない。歩き始めの目安と考え方](https://zaiaku-zero-ikuji.pages.dev/blog/hatsuiku-hokou-osoi-basics/) | 881 |
 | 2026-10-19 | hatsuiku | basics | [成長曲線から外れてきた気がして不安。曲線の見方と、心配の目安](https://zaiaku-zero-ikuji.pages.dev/blog/hatsuiku-shincho-taiju-basics/) | 845 |
 | 2026-10-18 | hatsuiku | basics | [「ことばが遅い気がする」時に知っておきたい基本と、相談先](https://zaiaku-zero-ikuji.pages.dev/blog/hatsuiku-kotoba-osoi-basics/) | 949 |
@@ -117,28 +130,18 @@
 | 2026-10-02 | shinmama | basics | [教育費の不安を吹き飛ばす！知っておきたい奨学金と就学援助の基本](https://zaiaku-zero-ikuji.pages.dev/blog/shinmama-kyouikuhi-shougakukin-fuan/) | 1705 |
 | 2026-09-29 | wanope | basics | [ワンオペ2人育児（上の子＋新生児）を回す、最低ラインの組み方](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-2nin-ikuji-mawashikata/) | 931 |
 | 2026-09-28 | wanope | basics | [ワンオペで子どもが発熱。自分も限界の時の、ケアの回し方](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-hatsunetsu-ji-kea/) | 872 |
-| 2026-09-27 | kurashi | service | [ロボット掃除機と食洗機で「毎日の判断」を減らして心を軽やかに](https://zaiaku-zero-ikuji.pages.dev/blog/kurashi-robot-souji-service/) | 1605 |
-| 2026-09-26 | kurashi | basics | [出産準備品は「産んでから」で大丈夫！後悔しない買い方の基本](https://zaiaku-zero-ikuji.pages.dev/blog/shussan-junbi-atode-ii-basics/) | 1893 |
 | 2026-09-26 | wanope | basics | [ワンオペの夜、寝かしつけたら自分の時間がゼロ。それでも回す考え方](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-yoru-jibun-jikan-zero/) | 900 |
 | 2026-09-24 | wanope | basics | [ワンオペの朝、削れるところを全部削る。登園・出勤前を回す最小ライン](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-asa-routine-kezuru/) | 871 |
 | 2026-09-23 | kakawari | basics | [叩かない・怒鳴らない子育てを、余裕がなくても回す方法](https://zaiaku-zero-ikuji.pages.dev/blog/tatakanai-donaranai-yoyuu-nakutemo/) | 1008 |
 | 2026-09-22 | kakawari | basics | [親が「ごめん」と言える姿が、子どもに残すもの](https://zaiaku-zero-ikuji.pages.dev/blog/oya-ga-gomen-to-ieru/) | 790 |
 | 2026-09-20 | okane | basics | [子どもに「お金がない」と伝える時の基本｜不安にさせない優しい言い換え](https://zaiaku-zero-ikuji.pages.dev/blog/okane-nai-kodomo-tsutaekata/) | 1359 |
-| 2026-09-20 | wanope | service | [産後ケアや家事代行は甘えじゃない！限界を迎える前に知っておきたい探し方と使い方](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-homehelp-support-service/) | 1992 |
 | 2026-09-19 | kakawari | basics | [子どもを傷つけてしまったと気づいた時、まずどこに相談するか](https://zaiaku-zero-ikuji.pages.dev/blog/kizutsuketa-to-kizuitara-soudan/) | 1085 |
-| 2026-09-18 | kurashi | service | [子育て支援や割引の申請は後回しでOK！制度を活用して頼るのは甘えじゃない](https://zaiaku-zero-ikuji.pages.dev/blog/jido-teate-seido-service/) | 1773 |
 | 2026-09-18 | kakawari | basics | [マルトリートメント（不適切な養育）とは何か。「虐待」だけではない](https://zaiaku-zero-ikuji.pages.dev/blog/maltreatment-toha-nanika/) | 1126 |
 | 2026-09-17 | kakawari | basics | [話を最後まで聞く・約束を守る基本｜小さな信頼の積み方](https://zaiaku-zero-ikuji.pages.dev/blog/hanashi-wo-saigo-made-kiku/) | 1561 |
-| 2026-09-16 | kurashi | basics | [小1の壁。学童・宿題・生活リズムの変化を、完璧に整えなくていい](https://zaiaku-zero-ikuji.pages.dev/blog/shoichi-no-kabe/) | 1313 |
-| 2026-09-16 | wanope | service | [ワンオペ育児でサービスを使うのは甘えじゃない！心を守るサポートの選び方](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-tasukeru-service/) | 2041 |
-| 2026-09-14 | kurashi | service | [名前付けと提出物に追われる日々から卒業。便利グッズで心が軽くなる方法](https://zaiaku-zero-ikuji.pages.dev/blog/gakuyouhin-namae-tsuke-service/) | 1945 |
 | 2026-09-14 | okane | basics | [子育て中のふるさと納税・NISAは難しく考えなくて大丈夫！後回しでも問題ない基本の考え方](https://zaiaku-zero-ikuji.pages.dev/blog/nisa_furusato_kosodate_muzukashiku_nai/) | 1375 |
 | 2026-09-14 | hatsuiku | basics | [トイレトレーニングが進まない。「その子のタイミング」を待っていい](https://zaiaku-zero-ikuji.pages.dev/blog/toilet-training-timing/) | 1444 |
 | 2026-09-12 | kokoro | basics | [イヤイヤ期は「成長のサイン」。正面から勝とうとしなくていい](https://zaiaku-zero-ikuji.pages.dev/blog/iyaiya-ki-seicho/) | 1610 |
-| 2026-09-12 | kurashi | service | [妊娠中の家事がつらい時は頼って大丈夫。宅配や時短で心が軽くなる選択](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-kaji-tayori-service/) | 1723 |
 | 2026-09-12 | saino | basics | [習い事は才能次第？周りと比べて焦る気持ちがラクになる基本の考え方](https://zaiaku-zero-ikuji.pages.dev/blog/narai-goto-tokubetsu-na-ko-dake/) | 1384 |
-| 2026-09-11 | kurashi | basics | [出産準備は「買いすぎない」がいちばんラク。最低限リストと、後回しでいいもの](https://zaiaku-zero-ikuji.pages.dev/blog/shussan-junbi-kaisugi/) | 1494 |
-| 2026-09-09 | kurashi | service | [「洗濯物を干す・取り込む」をやめていい。ドラム式洗濯乾燥機で心と時間を守る方法](https://zaiaku-zero-ikuji.pages.dev/blog/kansouki-jikan-wo-kau/) | 1330 |
 | 2026-09-08 | hatsuiku | basics | [赤ちゃんの平熱と「発熱かも？」の見きわめ｜はじめての体温測定の基本](https://zaiaku-zero-ikuji.pages.dev/blog/yakan-ondo-no-kihon/) | 1902 |
 | 2026-09-06 | hatsuiku | basics | [乳幼児健診は「できていること」より「気になること」を話す場です](https://zaiaku-zero-ikuji.pages.dev/blog/kenshin-de-soudan/) | 1786 |
 
