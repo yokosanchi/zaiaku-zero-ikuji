@@ -17,8 +17,8 @@ heroImage: /images/thumb/age3-yada-kokoro-oya-cheer.png
 thumbHook: 何でもイヤ！と拒絶されて心が折れそうな日
 ogImage: /images/thumb/age3-yada-kokoro-oya-cheer.png
 sources:
-- label: こども家庭庁ウェブサイト
-  url: https://www.cfa.go.jp/
+- label: "こども家庭庁「体罰等によらない子育てのために」"
+  url: "https://www.cfa.go.jp/policies/jidougyakutai/taibatsu"
 - label: 厚生労働省「まもろうよ こころ」
   url: https://www.mhlw.go.jp/mamorouyokokoro/
 author: 管理人

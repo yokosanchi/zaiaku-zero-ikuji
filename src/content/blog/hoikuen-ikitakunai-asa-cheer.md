@@ -16,8 +16,8 @@ heroImage: /images/thumb/hoikuen-ikitakunai-asa-cheer.png
 thumbHook: 行きたくない！と大泣きされた朝の帰り道
 ogImage: /images/thumb/hoikuen-ikitakunai-asa-cheer.png
 sources:
-- label: こども家庭庁「トップページ」
-  url: https://www.cfa.go.jp/
+- label: "こども家庭庁「保育」"
+  url: "https://www.cfa.go.jp/policies/hoiku"
 author: 管理人
 generatedBy: pipeline gemini-3.6-flash / 2026-10-29
 ---

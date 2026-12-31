@@ -16,8 +16,8 @@ heroImage: /images/thumb/age3-odekake-dekinai-hi-cheer.png
 thumbHook: 靴履かない！で出かけられなかった今日
 ogImage: /images/thumb/age3-odekake-dekinai-hi-cheer.png
 sources:
-- label: こども家庭庁ウェブサイト
-  url: https://www.cfa.go.jp/
+- label: "こども家庭庁「母子保健」"
+  url: "https://www.cfa.go.jp/policies/boshihoken"
 - label: 厚生労働省「まもろうよ こころ」
   url: https://www.mhlw.go.jp/mamorouyokokoro/
 author: 管理人

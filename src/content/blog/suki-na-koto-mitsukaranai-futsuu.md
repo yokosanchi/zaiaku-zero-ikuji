@@ -16,8 +16,8 @@ emoji: 🌱
 heroImage: /images/thumb/suki-na-koto-mitsukaranai-futsuu.png
 ogImage: /images/thumb/suki-na-koto-mitsukaranai-futsuu.png
 sources:
-- label: 文部科学省「トップページ」
-  url: https://www.mext.go.jp/
+- label: "文部科学省「幼稚園教育要領」"
+  url: "https://www.mext.go.jp/content/1384661_3_2.pdf"
 author: 管理人
 generatedBy: pipeline gemini-3.6-flash / 2026-09-15
 ---

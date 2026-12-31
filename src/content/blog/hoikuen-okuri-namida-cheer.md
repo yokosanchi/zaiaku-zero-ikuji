@@ -17,8 +17,8 @@ heroImage: /images/thumb/hoikuen-okuri-namida-cheer.png
 thumbHook: 毎朝泣く我が子を預けるのがつらい
 ogImage: /images/thumb/hoikuen-okuri-namida-cheer.png
 sources:
-- label: こども家庭庁「トップページ」
-  url: https://www.cfa.go.jp/
+- label: "こども家庭庁「保育」"
+  url: "https://www.cfa.go.jp/policies/hoiku"
 author: 管理人
 generatedBy: pipeline gemini-3.6-flash / 2026-11-07
 ---

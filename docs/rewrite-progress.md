@@ -2,7 +2,7 @@
 
 > このファイルは `python scripts/rewrite_progress.py` が作る。手で直すのは `data/rewrite-progress.yml`。
 
-対象 227本 ／ 済み 214本 ／ 残り 13本（うち保留 2本）
+対象 227本 ／ 済み 225本 ／ 残り 2本（うち保留 2本）
 
 ## 済み
 
@@ -222,6 +222,17 @@
 | 43 | 2026-12-31 | [登校しぶり・行き渋りが始まったら。無理に行かせない選択と親の心を守る考え方](https://zaiaku-zero-ikuji.pages.dev/blog/toukou-shiburi-hajimattara-voice/) | 1671→725 | なし | 不登校と相談先が主題のため入れない |
 | 43 | 2026-12-31 | [つわりで一日中横になっている自分を責めているあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/tsuwari-nete-bakari-cheer/) | 1531→514 | なし | つわり（体調）が主題のため入れない |
 | 43 | 2026-12-31 | [「うちはうち」と思えない日があってもいい。心を守る比べない練習](https://zaiaku-zero-ikuji.pages.dev/blog/uchi-wa-uchi-karada-de-omoeru-made/) | 1781→515 | なし | 応援の記事のため入れない |
+| 44 | 2026-12-31 | [「消えてしまいたい」と思ってしまう夜に、読んでほしいこと](https://zaiaku-zero-ikuji.pages.dev/blog/kienaku-naritai-yoru/) | 981→826 | なし | 産後うつのため入れない（広告なし） |
+| 44 | 2026-12-31 | [わが子を「かわいい」と思えない。その自分を、責めなくていい](https://zaiaku-zero-ikuji.pages.dev/blog/kawaii-to-omoenai/) | 1025→707 | なし | 産後うつのため入れない（広告なし） |
+| 44 | 2026-12-31 | [産後、涙が止まらない・眠れない。それは甘えではなく、相談していいサインです](https://zaiaku-zero-ikuji.pages.dev/blog/sango-namida-ga-tomaranai/) | 1914→751 | なし | 産後うつのため入れない（広告なし） |
+| 44 | 2026-12-31 | [産後うつの「サイン」と、どこに相談すればいいかの地図](https://zaiaku-zero-ikuji.pages.dev/blog/sango-utsu-sain-soudan/) | 1323→717 | なし | 産後うつのため入れない（広告なし） |
+| 44 | 2026-12-31 | [パートナーが産後うつかもしれない。そばにいる人ができること](https://zaiaku-zero-ikuji.pages.dev/blog/partner-ga-sango-utsu/) | 1062→755 | なし | 産後うつのため入れない（広告なし） |
+| 45 | 2026-12-31 | [産後ケア事業ってどう使う？妊娠中から知りたい公的支援の基本](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-sango-care-basics/) | 1764→766 | なし | 産後ケア（公的支援）が主題のため入れない（広告なし） |
+| 45 | 2026-12-31 | [「産後うつ、こうやって抜けた」——体験談のリアルと、受診までの流れ](https://zaiaku-zero-ikuji.pages.dev/blog/sango-kaifuku-taikendan/) | 1123→715 | なし | 産後うつのため入れない（広告なし） |
+| 45 | 2026-12-31 | [産後うつは、産後すぐとは限らない。半年後・1年後の落ち込みも](https://zaiaku-zero-ikuji.pages.dev/blog/sango-utsu-atokara/) | 941→683 | なし | 産後うつのため入れない（広告なし） |
+| 45 | 2026-12-31 | [産後ケア事業・家事支援で、心の余白をつくる。使い方の基本](https://zaiaku-zero-ikuji.pages.dev/blog/sango-yohaku-service/) | 1102→731 | なし | 産後うつのため入れない（広告なし。公的支援の案内のみ） |
+| 46 | 2026-12-31 | [産婦健診とEPDS（産後の質問票）は、点数を競うものではない](https://zaiaku-zero-ikuji.pages.dev/blog/sanpu-kenshin-epds/) | 1000→713 | なし | 産後うつのため入れない（広告なし） |
+| 46 | 2026-12-31 | [SNSの「産後うつ」投稿との、ちょうどいい距離のとり方](https://zaiaku-zero-ikuji.pages.dev/blog/sns-sango-utsu-kyori/) | 917→722 | なし | 産後うつのため入れない（広告なし） |
 
 ## 次のバッチ候補
 
@@ -262,18 +273,7 @@
 | 公開日 | カテゴリ | タイプ | 記事 | 字数 |
 |---|---|---|---|---|
 
-## 未済：最後に1本ずつ慎重に（産後うつ。広告は入れない）（11本）
+## 未済：最後に1本ずつ慎重に（産後うつ。広告は入れない）（0本）
 
 | 公開日 | カテゴリ | タイプ | 記事 | 字数 |
 |---|---|---|---|---|
-| 2026-12-04 | sango | basics | [産後ケア事業ってどう使う？妊娠中から知りたい公的支援の基本](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-sango-care-basics/) | 1764 |
-| 2026-09-17 | sango | basics | [産後うつは、産後すぐとは限らない。半年後・1年後の落ち込みも](https://zaiaku-zero-ikuji.pages.dev/blog/sango-utsu-atokara/) | 941 |
-| 2026-09-16 | sango | trend | [SNSの「産後うつ」投稿との、ちょうどいい距離のとり方](https://zaiaku-zero-ikuji.pages.dev/blog/sns-sango-utsu-kyori/) | 917 |
-| 2026-09-15 | sango | service | [産後ケア事業・家事支援で、心の余白をつくる。使い方の基本](https://zaiaku-zero-ikuji.pages.dev/blog/sango-yohaku-service/) | 1102 |
-| 2026-09-14 | sango | voice | [パートナーが産後うつかもしれない。そばにいる人ができること](https://zaiaku-zero-ikuji.pages.dev/blog/partner-ga-sango-utsu/) | 1062 |
-| 2026-09-13 | sango | voice | [「産後うつ、こうやって抜けた」——体験談のリアルと、受診までの流れ](https://zaiaku-zero-ikuji.pages.dev/blog/sango-kaifuku-taikendan/) | 1123 |
-| 2026-09-12 | sango | basics | [産婦健診とEPDS（産後の質問票）は、点数を競うものではない](https://zaiaku-zero-ikuji.pages.dev/blog/sanpu-kenshin-epds/) | 1000 |
-| 2026-09-11 | sango | cheer | [「消えてしまいたい」と思ってしまう夜に、読んでほしいこと](https://zaiaku-zero-ikuji.pages.dev/blog/kienaku-naritai-yoru/) | 981 |
-| 2026-09-10 | sango | cheer | [わが子を「かわいい」と思えない。その自分を、責めなくていい](https://zaiaku-zero-ikuji.pages.dev/blog/kawaii-to-omoenai/) | 1025 |
-| 2026-09-09 | sango | voice | [産後、涙が止まらない・眠れない。それは甘えではなく、相談していいサインです](https://zaiaku-zero-ikuji.pages.dev/blog/sango-namida-ga-tomaranai/) | 1914 |
-| 2026-09-09 | sango | basics | [産後うつの「サイン」と、どこに相談すればいいかの地図](https://zaiaku-zero-ikuji.pages.dev/blog/sango-utsu-sain-soudan/) | 1323 |

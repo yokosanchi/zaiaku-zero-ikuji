@@ -16,8 +16,8 @@ heroImage: /images/thumb/uchi-no-ko-sainou-nai-tachidomaru.png
 thumbHook: うちの子、何か才能あるのかな…
 ogImage: /images/thumb/uchi-no-ko-sainou-nai-tachidomaru.png
 sources:
-- label: 文部科学省ウェブサイト
-  url: https://www.mext.go.jp/
+- label: "文部科学省「幼稚園教育要領」"
+  url: "https://www.mext.go.jp/content/1384661_3_2.pdf"
 author: 管理人
 generatedBy: pipeline gemini-3.6-flash / 2026-11-26
 ---
