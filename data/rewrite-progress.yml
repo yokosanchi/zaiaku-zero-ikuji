@@ -148,6 +148,86 @@ done:
   ad: ''
   ad_added: false
   note: ガーデンの候補だが、今週の本数を留守番の記事に回したため見送り
+- slug: rinyushoku-hajimekata-kihon
+  batch: 4
+  date: '2026-12-31'
+  before: 1719
+  after: 656
+  ad: ''
+  ad_added: false
+  note: 健康・安全が主題に近いため入れない
+- slug: babyfood-100points
+  batch: 4
+  date: '2026-12-31'
+  before: 1928
+  after: 660
+  ad: ''
+  ad_added: false
+  note: 離乳食の栄養が主題のため入れない
+- slug: aujiru-torianezu-basics
+  batch: 4
+  date: '2026-12-31'
+  before: 757
+  after: 629
+  ad: ''
+  ad_added: false
+  note: モグモデリの候補。今週は3本に達したため見送り
+- slug: tezukami-tabe-gucha
+  batch: 4
+  date: '2026-12-31'
+  before: 1263
+  after: 642
+  ad: ''
+  ad_added: false
+  note: 広告枠より片付けの工夫が主役の記事のため入れない
+- slug: henshoku-yougo-basics
+  batch: 4
+  date: '2026-12-31'
+  before: 846
+  after: 647
+  ad: ''
+  ad_added: false
+  note: 偏食の相談先・健康面が主題のため入れない
+- slug: age3-yojishoku-henshoku-kihon-basics
+  batch: 5
+  date: '2026-12-31'
+  before: 1736
+  after: 661
+  ad: ''
+  ad_added: false
+  note: モグモデリの候補。今週は3本に達したため見送り
+- slug: obento-shogaku-tenuki-service
+  batch: 5
+  date: '2026-12-31'
+  before: 731
+  after: 607
+  ad: ''
+  ad_added: false
+  note: モグモデリは幼児食のため、小学生の昼食には合わず入れない
+- slug: gakudo-chushoku-taikou-service
+  batch: 5
+  date: '2026-12-31'
+  before: 1631
+  after: 629
+  ad: ''
+  ad_added: false
+  note: モグモデリは幼児食のため、学童弁当には合わず入れない
+- slug: ninshin-toshoku-subsc-service
+  batch: 5
+  date: '2026-12-31'
+  before: 1629
+  after: 649
+  ad: ''
+  ad_added: false
+  note: 妊娠中の体調が主題のため入れない
+- slug: ninshin-eiyou-kihon-basics
+  batch: 5
+  date: '2026-12-31'
+  before: 1350
+  after: 624
+  ad: ''
+  ad_added: false
+  note: 妊娠中の健康が主題のため入れない
 hold:
   jouken-tsuki-no-aijou-voice: SEO改善案のPRが確認待ち。取り込むか閉じるかが決まってから
   sns-shougakusei-game-jikan-trend: SEO改善案のPRが確認待ち。取り込むか閉じるかが決まってから
@@ -155,3 +235,5 @@ next: {}
 later:
   kurashi-kataduke-akirame-basics: Cha Cha Cha
   shingaku-juken-okane-junbi-jiki: ガーデン
+  aujiru-torianezu-basics: モグモデリ
+  age3-yojishoku-henshoku-kihon-basics: モグモデリ
