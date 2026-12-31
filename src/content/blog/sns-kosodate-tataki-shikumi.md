@@ -18,7 +18,7 @@ thumbHook: SNSの子育て批判、見て凹む…
 ogImage: /images/thumb/sns-kosodate-tataki-shikumi.png
 sources:
 - label: こども家庭庁「こどもまんなかアクション」
-  url: https://www.cfa.go.jp/
+  url: https://www.cfa.go.jp/policies/kodomo-mannaka
 author: 管理人
 generatedBy: pipeline gemini-3.6-flash / 2026-11-04
 ---
