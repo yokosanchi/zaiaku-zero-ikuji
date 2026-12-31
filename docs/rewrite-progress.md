@@ -2,7 +2,7 @@
 
 > このファイルは `python scripts/rewrite_progress.py` が作る。手で直すのは `data/rewrite-progress.yml`。
 
-対象 227本 ／ 済み 142本 ／ 残り 85本（うち保留 2本）
+対象 227本 ／ 済み 161本 ／ 残り 66本（うち保留 2本）
 
 ## 済み
 
@@ -150,6 +150,25 @@
 | 28 | 2026-12-31 | [マルトリートメント（不適切な養育）とは何か。「虐待」だけではない](https://zaiaku-zero-ikuji.pages.dev/blog/maltreatment-toha-nanika/) | 1126→697 | なし | 虐待が主題のため入れない |
 | 28 | 2026-12-31 | [親から愛された実感がないまま、親になった人へ](https://zaiaku-zero-ikuji.pages.dev/blog/oya-kara-aisareta-jikkan-nai/) | 1058→587 | なし | こころの記事のため入れない |
 | 28 | 2026-12-31 | [「されて嫌だったこと」を繰り返しそうになる——世代間連鎖と、その断ち切り方](https://zaiaku-zero-ikuji.pages.dev/blog/sedaikan-rensa-tachikiru/) | 1085→650 | なし | こころ・虐待が主題のため入れない |
+| 29 | 2026-12-31 | [3歳前の「うちの子遅い？」に焦る夜。SNS比較から心を守る考え方](https://zaiaku-zero-ikuji.pages.dev/blog/age3-pre-sainou-hikaku-data-voice/) | 1779→570 | なし | 発達不安が主題のため入れない |
+| 29 | 2026-12-31 | [「努力すれば報われる」に縛られない育児の基本｜心を守る考え方](https://zaiaku-zero-ikuji.pages.dev/blog/dilligence-doryoku-shinwa-gokai/) | 1450→635 | なし | 考え方の記事のため入れない |
+| 29 | 2026-12-31 | [「非認知能力」ってなに？親ができる範囲で無理なく育む基本のき](https://zaiaku-zero-ikuji.pages.dev/blog/hininchi-nouryoku-toha/) | 2107→584 | なし | 教材の広告になじまないため入れない |
+| 29 | 2026-12-31 | [保育園と幼稚園、結局どう選べばいいのか（認定こども園も含めて）](https://zaiaku-zero-ikuji.pages.dev/blog/hoikuen-youchien-erabikata/) | 1352→626 | なし | 園選びの記事で、合う案件がないため入れない |
+| 29 | 2026-12-31 | [きょうだいの「できる・できない」を比べて落ち込む夜に。それぞれのペースを愛おしむ考え方](https://zaiaku-zero-ikuji.pages.dev/blog/kyoudai-sainou-sa-kanjiru/) | 1490→608 | なし | きょうだいの気持ちの記事のため入れない |
+| 30 | 2026-12-31 | [習い事は才能次第？周りと比べて焦る気持ちがラクになる基本の考え方](https://zaiaku-zero-ikuji.pages.dev/blog/narai-goto-tokubetsu-na-ko-dake/) | 1384→571 | なし | 習い事の考え方の記事。特定の教室をすすめる形になるため入れない |
+| 30 | 2026-12-31 | [早期教育はお金をかけるほど有利？習い事に悩むパパママへ贈る考え方の基本](https://zaiaku-zero-ikuji.pages.dev/blog/okane-kakeru-hodo-yuuri-gokai/) | 1842→527 | なし | 教育費をかけなくてよいという記事のため入れない |
+| 30 | 2026-12-31 | [「成功者の子育て論」に焦らなくて大丈夫。インタビューを読むときの心が軽くなる視点](https://zaiaku-zero-ikuji.pages.dev/blog/seikousha-interview-goudoku/) | 1661→618 | なし | 情報との付き合い方の記事のため入れない |
+| 30 | 2026-12-31 | [早期教育「やらなきゃ手遅れ」論の実際](https://zaiaku-zero-ikuji.pages.dev/blog/souki-kyouiku-yaranakya-ate/) | 871→592 | なし | 早期教育の広告と逆の内容のため入れない |
+| 30 | 2026-12-31 | [好きなことに没頭できた子に共通するのは、特別な英才教育じゃない](https://zaiaku-zero-ikuji.pages.dev/blog/suki-koto-bocchuu-dekita-ko/) | 852→617 | なし | 習い事を増やさなくてよいという記事のため入れない |
+| 31 | 2026-12-31 | [「好きなことが見つからない」と焦るあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/suki-na-koto-mitsukaranai-futsuu/) | 1869→474 | なし | 応援の記事のため入れない |
+| 31 | 2026-12-31 | [「東大に入った子の子育て法」を鵜呑みにしなくていい理由](https://zaiaku-zero-ikuji.pages.dev/blog/todai-kosodate-hon-nomikomi-nai/) | 944→593 | なし | 早期教育の広告と逆の内容のため入れない |
+| 31 | 2026-12-31 | [「うちの子には才能がない」と感じたときに立ち止まりたい考え方](https://zaiaku-zero-ikuji.pages.dev/blog/uchi-no-ko-sainou-nai-tachidomaru/) | 1842→475 | なし | 応援の記事のため入れない |
+| 31 | 2026-12-31 | [作っても残されたご飯を捨てる夜。胸が痛むあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/age3-gohan-nokosareta-hi-cheer/) | 1496→512 | なし | 応援の記事。モグモデリは合うが、枠が空いてから検討 |
+| 31 | 2026-12-31 | [3歳前でスプーンが使えない焦り SNS比較と幼児食の考え方](https://zaiaku-zero-ikuji.pages.dev/blog/age3-pre-shokuji-douseki-fuan-voice/) | 1528→611 | なし | 食べ方の発達が主題のため入れない |
+| 32 | 2026-12-31 | [「完璧な朝ごはん」じゃなくて大丈夫。毎朝の食事の悩みと現実的な乗り切り方](https://zaiaku-zero-ikuji.pages.dev/blog/gakudo-asagohan-monosashi-data-voice/) | 1401→555 | なし | アクア等は合わず、朝食の見直しが主役のため入れない |
+| 32 | 2026-12-31 | [今日のごはんが「適当」だったと落ち込んでいる人へ](https://zaiaku-zero-ikuji.pages.dev/blog/gohan-tekitou-datta-hi-cheer/) | 783→417 | なし | 応援の記事。モグモデリは合うが、枠が空いてから検討 |
+| 32 | 2026-12-31 | [SNSの「豪華すぎる園弁当」を見て、うちのが恥ずかしいと思ってしまう人へ](https://zaiaku-zero-ikuji.pages.dev/blog/sns-mrs-lunch-plate-trend/) | 805→553 | なし | お弁当の記事で、合う案件がないため入れない |
+| 32 | 2026-12-31 | [「離乳食を食べない」の投稿に、うなずくばかりの毎日。実際どうする？](https://zaiaku-zero-ikuji.pages.dev/blog/sns-tabenai-daikyoukan-trend/) | 785→584 | なし | 離乳食の悩みと相談の目安が主題のため入れない |
 
 ## 次のバッチ候補
 
@@ -169,6 +188,8 @@
 | [小1の壁。学童・宿題・生活リズムの変化を、完璧に整えなくていい](https://zaiaku-zero-ikuji.pages.dev/blog/shoichi-no-kabe/) | myFirst |
 | [児童手当は何に使うのが正解？貯金と生活費充当の考え方【基本のき】](https://zaiaku-zero-ikuji.pages.dev/blog/jidoulate-tsukaimichi-seikai-nai/) | ガーデン |
 | [学童と習い事のワンオペ乗り切り術！送迎の限界と罪悪感を手放すヒント](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-shogaku-kaeriuchi-voice/) | NovaKid |
+| [作っても残されたご飯を捨てる夜。胸が痛むあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/age3-gohan-nokosareta-hi-cheer/) | モグモデリ |
+| [今日のごはんが「適当」だったと落ち込んでいる人へ](https://zaiaku-zero-ikuji.pages.dev/blog/gohan-tekitou-datta-hi-cheer/) | モグモデリ |
 
 ## 保留
 
@@ -177,42 +198,29 @@
 | [「できたら好き」と言っちゃった…条件つきの愛情に気づいた時の向き合い方](https://zaiaku-zero-ikuji.pages.dev/blog/jouken-tsuki-no-aijou-voice/) | SEO改善案のPRが確認待ち。取り込むか閉じるかが決まってから |
 | [スマホやゲームの時間論争に疲れたら。我が家のペースで心を守る選択](https://zaiaku-zero-ikuji.pages.dev/blog/sns-shougakusei-game-jikan-trend/) | SEO改善案のPRが確認待ち。取り込むか閉じるかが決まってから |
 
-## 未済：先に進める（基本・サービス系、新しい順）（11本）
+## 未済：先に進める（基本・サービス系、新しい順）（3本）
 
 | 公開日 | カテゴリ | タイプ | 記事 | 字数 |
 |---|---|---|---|---|
-| 2026-11-25 | saino | basics | [「努力すれば報われる」に縛られない育児の基本｜心を守る考え方](https://zaiaku-zero-ikuji.pages.dev/blog/dilligence-doryoku-shinwa-gokai/) | 1450 |
 | 2026-11-22 | kokoro | basics | [「ちゃんとした親」にならなくて大丈夫。理想像を手放す心のあり方の基本](https://zaiaku-zero-ikuji.pages.dev/blog/chanto-shita-oya-no-zou-doko-kara/) | 1633 |
 | 2026-11-09 | kokoro | basics | [つわりで動けない時の乗り切り方！家事も食事も削って乗り切る基本](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-tsuwari-tenuki-basics/) | 1699 |
-| 2026-11-03 | saino | basics | [「非認知能力」ってなに？親ができる範囲で無理なく育む基本のき](https://zaiaku-zero-ikuji.pages.dev/blog/hininchi-nouryoku-toha/) | 2107 |
-| 2026-10-27 | saino | basics | [保育園と幼稚園、結局どう選べばいいのか（認定こども園も含めて）](https://zaiaku-zero-ikuji.pages.dev/blog/hoikuen-youchien-erabikata/) | 1352 |
-| 2026-10-26 | saino | basics | [好きなことに没頭できた子に共通するのは、特別な英才教育じゃない](https://zaiaku-zero-ikuji.pages.dev/blog/suki-koto-bocchuu-dekita-ko/) | 852 |
-| 2026-10-25 | saino | basics | [早期教育「やらなきゃ手遅れ」論の実際](https://zaiaku-zero-ikuji.pages.dev/blog/souki-kyouiku-yaranakya-ate/) | 871 |
-| 2026-10-24 | saino | basics | [「東大に入った子の子育て法」を鵜呑みにしなくていい理由](https://zaiaku-zero-ikuji.pages.dev/blog/todai-kosodate-hon-nomikomi-nai/) | 944 |
-| 2026-10-11 | saino | basics | [早期教育はお金をかけるほど有利？習い事に悩むパパママへ贈る考え方の基本](https://zaiaku-zero-ikuji.pages.dev/blog/okane-kakeru-hodo-yuuri-gokai/) | 1842 |
 | 2026-09-12 | kokoro | basics | [イヤイヤ期は「成長のサイン」。正面から勝とうとしなくていい](https://zaiaku-zero-ikuji.pages.dev/blog/iyaiya-ki-seicho/) | 1610 |
-| 2026-09-12 | saino | basics | [習い事は才能次第？周りと比べて焦る気持ちがラクになる基本の考え方](https://zaiaku-zero-ikuji.pages.dev/blog/narai-goto-tokubetsu-na-ko-dake/) | 1384 |
 
-## 未済：そのあと（61本）
+## 未済：そのあと（50本）
 
 | 公開日 | カテゴリ | タイプ | 記事 | 字数 |
 |---|---|---|---|---|
-| 2026-12-30 | gohan | voice | [3歳前でスプーンが使えない焦り SNS比較と幼児食の考え方](https://zaiaku-zero-ikuji.pages.dev/blog/age3-pre-shokuji-douseki-fuan-voice/) | 1528 |
 | 2026-12-28 | kokoro | cheer | [家でダラダラ過ごした休日に自分を責めてしまうあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/gakudo-kyoujitsu-nani-mo-dekinakatta-che/) | 1684 |
 | 2026-12-28 | kokoro | trend | [性別発表やSNS演出に焦らなくて大丈夫。自分たちのペースで迎える出産](https://zaiaku-zero-ikuji.pages.dev/blog/sns-ninshin-gender-reveal-stress/) | 1813 |
-| 2026-12-27 | saino | voice | [3歳前の「うちの子遅い？」に焦る夜。SNS比較から心を守る考え方](https://zaiaku-zero-ikuji.pages.dev/blog/age3-pre-sainou-hikaku-data-voice/) | 1779 |
 | 2026-12-26 | sns | trend | [SNSの「入園前の準備リスト」に焦らなくて全然大丈夫な理由](https://zaiaku-zero-ikuji.pages.dev/blog/sns-age3-pre-nyuen-junbi-trend/) | 1586 |
 | 2026-12-25 | kokoro | cheer | [横になってばかりの妊娠期、何もできない自分を許したいあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-yoko-ni-naru-bakari-cheer/) | 1598 |
 | 2026-12-21 | kokoro | voice | [SNSのキラキラ妊婦生活と比べて落ち込む夜へ。つらい気持ちをやわらげる考え方](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-fuan-sns-hikaku-voice/) | 1440 |
 | 2026-12-17 | kokoro | trend | [学童から帰るとイライラ＆癇癪…SNSで話題の「学童荒れ」に寄り添う省エネ対処法](https://zaiaku-zero-ikuji.pages.dev/blog/sns-gakudo-are-kokoro-trend/) | 1556 |
-| 2026-12-16 | gohan | voice | [「完璧な朝ごはん」じゃなくて大丈夫。毎朝の食事の悩みと現実的な乗り切り方](https://zaiaku-zero-ikuji.pages.dev/blog/gakudo-asagohan-monosashi-data-voice/) | 1401 |
 | 2026-12-16 | kokoro | cheer | [「何でもイヤ！」に傷ついた今日を過ごしたあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/age3-yada-kokoro-oya-cheer/) | 1662 |
 | 2026-12-08 | sns | trend | [SNSで完璧なマタニティライフを見て落ち込む夜に。理想と現実のギャップを手放す考え方](https://zaiaku-zero-ikuji.pages.dev/blog/sns-maternity-life-hikaku-trend/) | 1804 |
-| 2026-12-06 | gohan | cheer | [作っても残されたご飯を捨てる夜。胸が痛むあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/age3-gohan-nokosareta-hi-cheer/) | 1496 |
 | 2026-12-05 | kokoro | voice | [妊娠中の体重管理がつらいあなたへ。自分を責めずに母子の健康を守る考え方](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-taijuu-kanri-stress-voice/) | 1492 |
 | 2026-12-03 | sns | trend | [小学生のGPS・スマホ解禁に焦らなくて大丈夫！周りと比べず「我が家サイズ」で選ぶヒント](https://zaiaku-zero-ikuji.pages.dev/blog/sns-gakudo-gps-smartphone-trend/) | 1664 |
 | 2026-12-02 | kokoro | cheer | [「靴履かない」で出かけられなかった今日、自分を責めなくて大丈夫](https://zaiaku-zero-ikuji.pages.dev/blog/age3-odekake-dekinai-hi-cheer/) | 1259 |
-| 2026-11-26 | saino | cheer | [「うちの子には才能がない」と感じたときに立ち止まりたい考え方](https://zaiaku-zero-ikuji.pages.dev/blog/uchi-no-ko-sainou-nai-tachidomaru/) | 1842 |
 | 2026-11-24 | kokoro | cheer | [「うちはうち」と思えない日があってもいい。心を守る比べない練習](https://zaiaku-zero-ikuji.pages.dev/blog/uchi-wa-uchi-karada-de-omoeru-made/) | 1781 |
 | 2026-11-24 | kokoro | cheer | [育児の孤独を「自分の弱さ」だと思っているあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/ikuji-no-kodoku-yowasa-to-yobanai/) | 1848 |
 | 2026-11-23 | kokoro | cheer | [「完璧な親」をちょっとお休み。家族の笑顔が増えるスマートな選択](https://zaiaku-zero-ikuji.pages.dev/blog/kanpeki-akirameta-hi-kara/) | 1885 |
@@ -231,10 +239,7 @@
 | 2026-10-28 | kokoro | voice | [「人に頼る」のが苦手なパパ・ママへ。周りを頼るのは自分と赤ちゃんを守る大切な選択](https://zaiaku-zero-ikuji.pages.dev/blog/tayoru-wo-oboeru-jikan-ga-kakatta/) | 1420 |
 | 2026-10-26 | sns | trend | [「スマホ育児は悪」に落ち込まないで。親の心を守るスマートな付き合い方](https://zaiaku-zero-ikuji.pages.dev/blog/sns-smartphone-ikuji-trend/) | 1311 |
 | 2026-10-24 | kokoro | cheer | [「何度言っても伝わらない」と消耗しているあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/nando-ittemo-tsutawaranai-cheer/) | 1693 |
-| 2026-10-12 | gohan | trend | [SNSの「豪華すぎる園弁当」を見て、うちのが恥ずかしいと思ってしまう人へ](https://zaiaku-zero-ikuji.pages.dev/blog/sns-mrs-lunch-plate-trend/) | 805 |
-| 2026-10-11 | gohan | trend | [「離乳食を食べない」の投稿に、うなずくばかりの毎日。実際どうする？](https://zaiaku-zero-ikuji.pages.dev/blog/sns-tabenai-daikyoukan-trend/) | 785 |
 | 2026-10-10 | sns | trend | [「ネントレ賛成・反対」の論争に疲れたら。SNSの情報に振り回されない心の保ち方](https://zaiaku-zero-ikuji.pages.dev/blog/sns-suimin-training-genron-trend/) | 1874 |
-| 2026-10-10 | gohan | cheer | [今日のごはんが「適当」だったと落ち込んでいる人へ](https://zaiaku-zero-ikuji.pages.dev/blog/gohan-tekitou-datta-hi-cheer/) | 783 |
 | 2026-10-03 | kokoro | voice | [慣らし保育で毎日大泣き…「私のせい？」と責めてしまうあなたへ伝えたいこと](https://zaiaku-zero-ikuji.pages.dev/blog/hoikuen-narashi-voice/) | 1609 |
 | 2026-09-30 | sns | trend | [「毎日お風呂に入れないなんて」SNSの議論に傷ついたあなたへ伝える大切なこと](https://zaiaku-zero-ikuji.pages.dev/blog/sns-mokuyoku-ittai-trend/) | 1096 |
 | 2026-09-28 | kokoro | cheer | [音読や宿題チェックがしんどい夜のあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/ondoku-shukudai-tsurai-cheer/) | 1003 |
@@ -245,15 +250,12 @@
 | 2026-09-21 | sns | trend | [Instagramの「彩り離乳食プレート」に落ち込む必要が、まったくない理由](https://zaiaku-zero-ikuji.pages.dev/blog/sns-irodori-plate/) | 1171 |
 | 2026-09-20 | sns | trend | [TikTokの「これで寝た！」寝かしつけ神アイテム、買う前に知っておきたいこと](https://zaiaku-zero-ikuji.pages.dev/blog/sns-nekashitsuke-item/) | 1415 |
 | 2026-09-19 | kokoro | cheer | [「出産が怖い」「うまく産めるか不安」と思っているあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/shussan-kowai-fuan-cheer/) | 1364 |
-| 2026-09-19 | saino | trend | [「成功者の子育て論」に焦らなくて大丈夫。インタビューを読むときの心が軽くなる視点](https://zaiaku-zero-ikuji.pages.dev/blog/seikousha-interview-goudoku/) | 1661 |
 | 2026-09-19 | sns | trend | [深夜のXに「#ワンオペ限界」があふれる夜、そこから抜け出す現実的な道](https://zaiaku-zero-ikuji.pages.dev/blog/sns-wanope-genkai/) | 1581 |
 | 2026-09-18 | sns | trend | [「離乳食、全然食べない」の投稿がバズるたびに泣きそうになる人へ](https://zaiaku-zero-ikuji.pages.dev/blog/sns-tabenai-daikyoukan/) | 1671 |
 | 2026-09-17 | sns | trend | [SNSで見る園行事と比べて落ち込む夜に。他人の切り取りと比べなくて大丈夫](https://zaiaku-zero-ikuji.pages.dev/blog/sns-happyoukai-dekinai-trend/) | 1767 |
 | 2026-09-17 | kokoro | cheer | [宿題を見てあげられない日があっても、親失格じゃない](https://zaiaku-zero-ikuji.pages.dev/blog/shukudai-mirenai-hi/) | 1126 |
 | 2026-09-16 | kokoro | voice | [登校しぶり・行き渋りが始まったら。無理に行かせない選択と親の心を守る考え方](https://zaiaku-zero-ikuji.pages.dev/blog/toukou-shiburi-hajimattara-voice/) | 1671 |
-| 2026-09-15 | saino | cheer | [「好きなことが見つからない」と焦るあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/suki-na-koto-mitsukaranai-futsuu/) | 1869 |
 | 2026-09-15 | kokoro | voice | [登園しぶりで毎朝バトル。「行きたくない日」があっても大丈夫](https://zaiaku-zero-ikuji.pages.dev/blog/toen-shiburi/) | 1432 |
-| 2026-09-13 | saino | voice | [きょうだいの「できる・できない」を比べて落ち込む夜に。それぞれのペースを愛おしむ考え方](https://zaiaku-zero-ikuji.pages.dev/blog/kyoudai-sainou-sa-kanjiru/) | 1490 |
 | 2026-09-10 | kokoro | voice | [里帰りする？しない？どちらを選んでも大丈夫｜夫婦で選ぶ安心の準備](https://zaiaku-zero-ikuji.pages.dev/blog/satogaeri-suru-shinai-voice/) | 1627 |
 | 2026-09-10 | kokoro | cheer | [つわりで一日中横になっている自分を責めているあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/tsuwari-nete-bakari-cheer/) | 1531 |
 | 2026-09-08 | kokoro | cheer | [よその子と比べて落ち込んでしまった今日、あなたに伝えたいこと](https://zaiaku-zero-ikuji.pages.dev/blog/hikakutte-shimau-hi-cheer/) | 1540 |
