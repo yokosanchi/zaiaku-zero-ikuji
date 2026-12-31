@@ -5,13 +5,15 @@
  * `link`  : クリック先（A8 の px.a8.net リンク）
  * `pixel` : インプレッション計測用の 1x1 gif（A8 が広告リンクとセットで渡すもの）。無ければ空文字
  * `label` : ボタンの既定文言（記事側で上書き可）
- * `note`  : 記事に添える一言（任意）
+ * `note`  : 紹介文。「①今の疲れ → ②何か → ③どう楽になるか」の3文だけ（CLAUDE.md §7「紹介文の型」）
+ * `caution`: ボタンの下に小さく出す条件・注意（任意。先頭の ※ は自動で付く）
  */
 export interface Affiliate {
   link: string;
   pixel?: string;
   label: string;
   note?: string;
+  caution?: string;
 }
 
 export const AFFILIATES: Record<string, Affiliate> = {
@@ -25,13 +27,15 @@ export const AFFILIATES: Record<string, Affiliate> = {
     link: 'https://px.a8.net/svt/ejp?a8mat=4BC4QV+FRZKNU+4KYW+65U41',
     pixel: 'https://www11.a8.net/0.gif?a8mat=4BC4QV+FRZKNU+4KYW+65U41',
     label: 'NovaKid の無料お試しレッスンを見てみる',
-    note: '4〜12歳向けのオンライン英会話。自宅から、都合のいい時間に。まずは無料で1回試せます。',
+    note: '「英語、そろそろ？」と気になっても、送迎や付き添いまで考えると、それだけで疲れてしまいますよね。NovaKidは、4〜12歳向けのオンライン英会話です。家で受けられるので送迎がいらず、まずは無料で1回、合うかどうかだけ試せます。',
+    caution: '対象年齢・料金・無料体験の条件は変わることがあります。公式ページでご確認ください。',
   },
   magicalsherry: {
     link: 'https://px.a8.net/svt/ejp?a8mat=4BC6AW+218CYI+43OO+15P77L',
     pixel: 'https://www16.a8.net/0.gif?a8mat=4BC6AW+218CYI+43OO+15P77L',
     label: 'マジカルシェリーを見てみる',
-    note: '産後・子育て世代向けの着圧インナー（骨盤まわりをサポートするタイプ）。医療器具ではなく、体の負担をやわらげる道具のひとつです。',
+    note: '抱っこや授乳が続くと、腰や骨盤まわりがずっしり重く感じる日もありますよね。マジカルシェリーは、骨盤まわりをサポートするタイプの、産後・子育て世代向け着圧インナーです。着替えのついでに身につけられるので、自分のケアに時間を取れない日でも取り入れやすくなっています。',
+    caution: '医療器具ではなく、着用感には個人差があります。産後すぐの時期や痛みがあるときは、使う前に医師へ相談しておくと安心です。',
   },
   hariti: {
     link: 'https://px.a8.net/svt/ejp?a8mat=4BC6AW+1ZG256+5EV0+5ZEMP',
