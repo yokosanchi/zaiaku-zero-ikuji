@@ -2,7 +2,7 @@
 
 > このファイルは `python scripts/rewrite_progress.py` が作る。手で直すのは `data/rewrite-progress.yml`。
 
-対象 227本 ／ 済み 79本 ／ 残り 148本（うち保留 2本）
+対象 227本 ／ 済み 94本 ／ 残り 133本（うち保留 2本）
 
 ## 済み
 
@@ -87,6 +87,21 @@
 | 15 | 2026-12-31 | [ワンオペでも頼れる、無料の子育て支援施設まとめ（年齢別）](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-muryou-shien-shisetsu-nenreibetsu/) | 943→647 | なし | 無料の施設を紹介する記事のため入れない |
 | 15 | 2026-12-31 | [ワンオペの1日を乗り切る「最低ライン」の決め方](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-saitei-line/) | 1482→663 | なし | 合う案件を無理に入れず、公的な支援を中心にした |
 | 15 | 2026-12-31 | [学童の長期休みが怖い…昼ご飯と預け先をワンオペで乗り切る割り切り思考](https://zaiaku-zero-ikuji.pages.dev/blog/gakudo-houkago-mawashikata-voice/) | 890→622 | なし | 合う案件がないため入れない |
+| 16 | 2026-12-31 | [ワンオペの夜、寝かしつけたら自分の時間がゼロ。それでも回す考え方](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-yoru-jibun-jikan-zero/) | 900→630 | なし | 合う案件がないため入れない |
+| 16 | 2026-12-31 | [パートナーの単身赴任・長期出張。期間限定ワンオペを乗り切る準備と割り切り](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-tanshin-funin-shucchou/) | 897→609 | なし | アクアの候補（重い買い物を減らす話）だが、無理に入れず見送り |
+| 16 | 2026-12-31 | [子連れワンオペの外食・外出、みんなどうしてる？ 期待値を下げて出かける](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-gaishoku-gaisyutsu-genjitsu/) | 831→618 | なし | 合う案件がないため入れない |
+| 16 | 2026-12-31 | [「見えない家事」の偏りに悩んだら？罪悪感を捨てて夫婦で共有する工夫](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-fufu-bungyo-voice/) | 1557→653 | なし | 合う案件がないため入れない |
+| 16 | 2026-12-31 | [学童と習い事のワンオペ乗り切り術！送迎の限界と罪悪感を手放すヒント](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-shogaku-kaeriuchi-voice/) | 1734→606 | なし | NovaKidの候補（送迎のない習い事）。今週は3本に達したため見送り |
+| 17 | 2026-12-31 | [大人と一日中話さない。ワンオペの「孤独」について](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-kodoku-otona-to-hanasanai/) | 1085→585 | なし | こころの記事のため入れない |
+| 17 | 2026-12-31 | [ワンオペの「頼る」を、罪悪感なくカレンダーに入れる](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-tayoru-yotei-ni-ireru/) | 812→510 | なし | 公的な預かりが中心の記事のため入れない |
+| 17 | 2026-12-31 | [自分の時間がゼロの毎日に限界を感じているあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-doronko-cheer/) | 1440→581 | なし | 応援の記事のため入れない |
+| 17 | 2026-12-31 | [「ワンオペ限界」に共感が集まる理由。一人で抱え込まずに乗り切る現実的なアイデア](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-genkai-trend/) | 2065→662 | なし | 公的な支援が中心の記事のため入れない |
+| 17 | 2026-12-31 | [なぜ「ワンオペ限界」はバズるのか？SNSの深掘りと心の守り方](https://zaiaku-zero-ikuji.pages.dev/blog/sns-wanope-genkai-naze-bazuru/) | 1913→642 | なし | SNSとの付き合い方の記事のため入れない |
+| 18 | 2026-12-31 | [SNSのワンオペ密着動画を見て落ち込む人へ。完璧と比べなくて大丈夫な理由](https://zaiaku-zero-ikuji.pages.dev/blog/sns-wanope-timeline/) | 1529→609 | なし | SNSとの付き合い方の記事のため入れない |
+| 18 | 2026-12-31 | [「子が寝てる間に家事」ができなくても大丈夫！寝落ちが正解と言える理由](https://zaiaku-zero-ikuji.pages.dev/blog/sns-neteru-aida-ni-kaji/) | 2182→641 | なし | 合う案件がないため入れない |
+| 18 | 2026-12-31 | [小学生になっても添い寝が必要な夜。迷うあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/gakudo-nenne-soine-zaiakukan-cheer/) | 1243→478 | なし | 応援の記事のため入れない |
+| 18 | 2026-12-31 | [昼寝しなくなって夕方がしんどい。昼寝卒業のサインと、親がラクになる考え方](https://zaiaku-zero-ikuji.pages.dev/blog/nenne-hirune-ikou-basics/) | 761→632 | なし | 発達と睡眠が主題のため入れない |
+| 18 | 2026-12-31 | [入園したら生活リズムが崩壊した。立て直しを助けるグッズと段取り](https://zaiaku-zero-ikuji.pages.dev/blog/nenne-hoikuen-seikatsu-service/) | 854→631 | なし | 生活リズムの記事で、合う案件がないため入れない |
 
 ## 次のバッチ候補
 
@@ -105,6 +120,7 @@
 | [妊娠中に備える防災の基本｜母子手帳の携行と最低限の備蓄リスト](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-bousai-junbi-basics/) | アクア |
 | [小1の壁。学童・宿題・生活リズムの変化を、完璧に整えなくていい](https://zaiaku-zero-ikuji.pages.dev/blog/shoichi-no-kabe/) | myFirst |
 | [児童手当は何に使うのが正解？貯金と生活費充当の考え方【基本のき】](https://zaiaku-zero-ikuji.pages.dev/blog/jidoulate-tsukaimichi-seikai-nai/) | ガーデン |
+| [学童と習い事のワンオペ乗り切り術！送迎の限界と罪悪感を手放すヒント](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-shogaku-kaeriuchi-voice/) | NovaKid |
 
 ## 保留
 
@@ -113,7 +129,7 @@
 | [「できたら好き」と言っちゃった…条件つきの愛情に気づいた時の向き合い方](https://zaiaku-zero-ikuji.pages.dev/blog/jouken-tsuki-no-aijou-voice/) | SEO改善案のPRが確認待ち。取り込むか閉じるかが決まってから |
 | [スマホやゲームの時間論争に疲れたら。我が家のペースで心を守る選択](https://zaiaku-zero-ikuji.pages.dev/blog/sns-shougakusei-game-jikan-trend/) | SEO改善案のPRが確認待ち。取り込むか閉じるかが決まってから |
 
-## 未済：先に進める（基本・サービス系、新しい順）（43本）
+## 未済：先に進める（基本・サービス系、新しい順）（40本）
 
 | 公開日 | カテゴリ | タイプ | 記事 | 字数 |
 |---|---|---|---|---|
@@ -145,11 +161,8 @@
 | 2026-10-19 | hatsuiku | basics | [成長曲線から外れてきた気がして不安。曲線の見方と、心配の目安](https://zaiaku-zero-ikuji.pages.dev/blog/hatsuiku-shincho-taiju-basics/) | 845 |
 | 2026-10-18 | hatsuiku | basics | [「ことばが遅い気がする」時に知っておきたい基本と、相談先](https://zaiaku-zero-ikuji.pages.dev/blog/hatsuiku-kotoba-osoi-basics/) | 949 |
 | 2026-10-11 | saino | basics | [早期教育はお金をかけるほど有利？習い事に悩むパパママへ贈る考え方の基本](https://zaiaku-zero-ikuji.pages.dev/blog/okane-kakeru-hodo-yuuri-gokai/) | 1842 |
-| 2026-10-08 | nenne | service | [入園したら生活リズムが崩壊した。立て直しを助けるグッズと段取り](https://zaiaku-zero-ikuji.pages.dev/blog/nenne-hoikuen-seikatsu-service/) | 854 |
 | 2026-10-06 | nenne | basics | [添い寝じゃないと寝ない、腰も限界。寝かしつけの安全と省エネの基本](https://zaiaku-zero-ikuji.pages.dev/blog/nenne-soine-anzen-basics/) | 929 |
-| 2026-10-05 | nenne | basics | [昼寝しなくなって夕方がしんどい。昼寝卒業のサインと、親がラクになる考え方](https://zaiaku-zero-ikuji.pages.dev/blog/nenne-hirune-ikou-basics/) | 761 |
 | 2026-10-04 | nenne | basics | [生活リズムが乱れた・夜更かしに戻ってしまった時の、立て直しの基本](https://zaiaku-zero-ikuji.pages.dev/blog/nenne-yofukashi-modori-basics/) | 763 |
-| 2026-09-26 | wanope | basics | [ワンオペの夜、寝かしつけたら自分の時間がゼロ。それでも回す考え方](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-yoru-jibun-jikan-zero/) | 900 |
 | 2026-09-23 | kakawari | basics | [叩かない・怒鳴らない子育てを、余裕がなくても回す方法](https://zaiaku-zero-ikuji.pages.dev/blog/tatakanai-donaranai-yoyuu-nakutemo/) | 1008 |
 | 2026-09-22 | kakawari | basics | [親が「ごめん」と言える姿が、子どもに残すもの](https://zaiaku-zero-ikuji.pages.dev/blog/oya-ga-gomen-to-ieru/) | 790 |
 | 2026-09-19 | kakawari | basics | [子どもを傷つけてしまったと気づいた時、まずどこに相談するか](https://zaiaku-zero-ikuji.pages.dev/blog/kizutsuketa-to-kizuitara-soudan/) | 1085 |
@@ -161,7 +174,7 @@
 | 2026-09-08 | hatsuiku | basics | [赤ちゃんの平熱と「発熱かも？」の見きわめ｜はじめての体温測定の基本](https://zaiaku-zero-ikuji.pages.dev/blog/yakan-ondo-no-kihon/) | 1902 |
 | 2026-09-06 | hatsuiku | basics | [乳幼児健診は「できていること」より「気になること」を話す場です](https://zaiaku-zero-ikuji.pages.dev/blog/kenshin-de-soudan/) | 1786 |
 
-## 未済：そのあと（92本）
+## 未済：そのあと（80本）
 
 | 公開日 | カテゴリ | タイプ | 記事 | 字数 |
 |---|---|---|---|---|
@@ -173,7 +186,6 @@
 | 2026-12-25 | nenne | voice | [妊娠中に眠れない夜の焦り…「横になるだけでOK」と自分を許す睡眠の考え方](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-fumin-honne-data-voice/) | 1960 |
 | 2026-12-25 | kokoro | cheer | [横になってばかりの妊娠期、何もできない自分を許したいあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-yoko-ni-naru-bakari-cheer/) | 1598 |
 | 2026-12-23 | kakawari | trend | [プレ保育でうちの子だけウロウロ？SNSと比較して焦る親への処方箋](https://zaiaku-zero-ikuji.pages.dev/blog/sns-age3-pre-shudankoudou-trend/) | 1549 |
-| 2026-12-23 | nenne | cheer | [小学生になっても添い寝が必要な夜。迷うあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/gakudo-nenne-soine-zaiakukan-cheer/) | 1243 |
 | 2026-12-21 | kokoro | voice | [SNSのキラキラ妊婦生活と比べて落ち込む夜へ。つらい気持ちをやわらげる考え方](https://zaiaku-zero-ikuji.pages.dev/blog/ninshin-fuan-sns-hikaku-voice/) | 1440 |
 | 2026-12-17 | kokoro | trend | [学童から帰るとイライラ＆癇癪…SNSで話題の「学童荒れ」に寄り添う省エネ対処法](https://zaiaku-zero-ikuji.pages.dev/blog/sns-gakudo-are-kokoro-trend/) | 1556 |
 | 2026-12-16 | gohan | voice | [「完璧な朝ごはん」じゃなくて大丈夫。毎朝の食事の悩みと現実的な乗り切り方](https://zaiaku-zero-ikuji.pages.dev/blog/gakudo-asagohan-monosashi-data-voice/) | 1401 |
@@ -197,24 +209,19 @@
 | 2026-11-16 | kakawari | cheer | [今日、子どもに怒りすぎて落ち込んでいるあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/kyou-okorisugita-nakaonori-cheer/) | 1473 |
 | 2026-11-15 | sns | trend | [SNSで人と比較して落ち込む夜へ。不安のループを断ち切る3つの工夫](https://zaiaku-zero-ikuji.pages.dev/blog/sns-hikaku-no-rensa-tachikata/) | 1730 |
 | 2026-11-14 | kakawari | cheer | [今日子どもに向き合えなかったと落ち込んでいるあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/kyou-dekinakatta-kakawari-cheer/) | 1518 |
-| 2026-11-11 | wanope | cheer | [自分の時間がゼロの毎日に限界を感じているあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-doronko-cheer/) | 1440 |
 | 2026-11-11 | sns | trend | [SNSの「完璧なワンオペ育児」に落ち込む必要がない理由](https://zaiaku-zero-ikuji.pages.dev/blog/sns-kanpeki-na-ichinichi-uragawa/) | 1561 |
 | 2026-11-08 | sns | trend | [SNSで話題の育児ハックがうまくいかなくても大丈夫。「我が家専用」で選ぶヒント](https://zaiaku-zero-ikuji.pages.dev/blog/sns-lifehack-sono-katei-dakara/) | 1962 |
 | 2026-11-07 | kokoro | cheer | [登園で泣く我が子に罪悪感を持つあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/hoikuen-okuri-namida-cheer/) | 1134 |
 | 2026-11-04 | sns | trend | [「子育て叩き」に傷つかなくて大丈夫！SNSの炎上と上手に距離を置くコツ](https://zaiaku-zero-ikuji.pages.dev/blog/sns-kosodate-tataki-shikumi/) | 1716 |
 | 2026-11-03 | kokoro | cheer | [きょうだいゲンカの仲裁で疲れ果てた夜のあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/kyodai-wanpaku-cheer/) | 1267 |
-| 2026-11-01 | sns | trend | [なぜ「ワンオペ限界」はバズるのか？SNSの深掘りと心の守り方](https://zaiaku-zero-ikuji.pages.dev/blog/sns-wanope-genkai-naze-bazuru/) | 1913 |
 | 2026-10-31 | kokoro | voice | [パートナーに期待するのをやめてもいい？夫婦のモヤモヤを減らす「仕組み化」の考え方](https://zaiaku-zero-ikuji.pages.dev/blog/partner-ni-kitai-yameta-hanashi/) | 1447 |
 | 2026-10-30 | sns | trend | [SNSの豪華な誕生日会を見て落ち込むあなたへ。子どもが本当に喜ぶお祝いの形](https://zaiaku-zero-ikuji.pages.dev/blog/sns-birthday-enshutsu-trend/) | 1818 |
 | 2026-10-29 | kokoro | cheer | [「行きたくない」と泣かれた朝に後ろ髪を引かれるあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/hoikuen-ikitakunai-asa-cheer/) | 1457 |
 | 2026-10-28 | kokoro | voice | [「人に頼る」のが苦手なパパ・ママへ。周りを頼るのは自分と赤ちゃんを守る大切な選択](https://zaiaku-zero-ikuji.pages.dev/blog/tayoru-wo-oboeru-jikan-ga-kakatta/) | 1420 |
 | 2026-10-26 | sns | trend | [「スマホ育児は悪」に落ち込まないで。親の心を守るスマートな付き合い方](https://zaiaku-zero-ikuji.pages.dev/blog/sns-smartphone-ikuji-trend/) | 1311 |
 | 2026-10-24 | kokoro | cheer | [「何度言っても伝わらない」と消耗しているあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/nando-ittemo-tsutawaranai-cheer/) | 1693 |
-| 2026-10-24 | wanope | voice | [学童と習い事のワンオペ乗り切り術！送迎の限界と罪悪感を手放すヒント](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-shogaku-kaeriuchi-voice/) | 1734 |
 | 2026-10-22 | hatsuiku | voice | [この熱、受診したほうがいい？ 迷った時にみんなが見ているサイン](https://zaiaku-zero-ikuji.pages.dev/blog/hatsuiku-hatsunetsu-taiou-voice/) | 894 |
-| 2026-10-18 | wanope | trend | [「ワンオペ限界」に共感が集まる理由。一人で抱え込まずに乗り切る現実的なアイデア](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-genkai-trend/) | 2065 |
 | 2026-10-17 | hatsuiku | trend | [「2歳でトイトレ完了」の投稿に焦らされているあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/sns-toilet-training-trend/) | 817 |
-| 2026-10-16 | wanope | voice | [「見えない家事」の偏りに悩んだら？罪悪感を捨てて夫婦で共有する工夫](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-fufu-bungyo-voice/) | 1557 |
 | 2026-10-12 | gohan | trend | [SNSの「豪華すぎる園弁当」を見て、うちのが恥ずかしいと思ってしまう人へ](https://zaiaku-zero-ikuji.pages.dev/blog/sns-mrs-lunch-plate-trend/) | 805 |
 | 2026-10-11 | gohan | trend | [「離乳食を食べない」の投稿に、うなずくばかりの毎日。実際どうする？](https://zaiaku-zero-ikuji.pages.dev/blog/sns-tabenai-daikyoukan-trend/) | 785 |
 | 2026-10-10 | sns | trend | [「ネントレ賛成・反対」の論争に疲れたら。SNSの情報に振り回されない心の保ち方](https://zaiaku-zero-ikuji.pages.dev/blog/sns-suimin-training-genron-trend/) | 1874 |
@@ -225,13 +232,9 @@
 | 2026-10-03 | nenne | voice | [夜中に何度も起こされる時期、みんなどう乗り切ったか](https://zaiaku-zero-ikuji.pages.dev/blog/yakan-taiou-kotsu-voice/) | 821 |
 | 2026-10-03 | kokoro | voice | [慣らし保育で毎日大泣き…「私のせい？」と責めてしまうあなたへ伝えたいこと](https://zaiaku-zero-ikuji.pages.dev/blog/hoikuen-narashi-voice/) | 1609 |
 | 2026-10-02 | nenne | trend | [「新生児の理想スケジュール」投稿どおりにいかなくて当然な理由](https://zaiaku-zero-ikuji.pages.dev/blog/sns-newborn-routine-trend/) | 818 |
-| 2026-10-01 | wanope | voice | [子連れワンオペの外食・外出、みんなどうしてる？ 期待値を下げて出かける](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-gaishoku-gaisyutsu-genjitsu/) | 831 |
 | 2026-09-30 | sns | trend | [「毎日お風呂に入れないなんて」SNSの議論に傷ついたあなたへ伝える大切なこと](https://zaiaku-zero-ikuji.pages.dev/blog/sns-mokuyoku-ittai-trend/) | 1096 |
-| 2026-09-30 | wanope | cheer | [ワンオペの「頼る」を、罪悪感なくカレンダーに入れる](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-tayoru-yotei-ni-ireru/) | 812 |
 | 2026-09-28 | kokoro | cheer | [音読や宿題チェックがしんどい夜のあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/ondoku-shukudai-tsurai-cheer/) | 1003 |
-| 2026-09-27 | wanope | voice | [パートナーの単身赴任・長期出張。期間限定ワンオペを乗り切る準備と割り切り](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-tanshin-funin-shucchou/) | 897 |
 | 2026-09-27 | kokoro | voice | [友だちを叩く・かみつく時どうする？自分を責めずに乗り越える安心ステップ](https://zaiaku-zero-ikuji.pages.dev/blog/tomodachi-tataku-kamitsuku-voice/) | 1798 |
-| 2026-09-25 | wanope | cheer | [大人と一日中話さない。ワンオペの「孤独」について](https://zaiaku-zero-ikuji.pages.dev/blog/wanope-kodoku-otona-to-hanasanai/) | 1085 |
 | 2026-09-23 | sns | trend | [「イヤイヤ期の乗り切り方」バズ投稿を全部試して、全部ダメだった人へ](https://zaiaku-zero-ikuji.pages.dev/blog/sns-iyaiya-zenbu-dame/) | 1432 |
 | 2026-09-22 | kokoro | voice | [登園しぶりで毎朝バトル…罪悪感を手放し抜け出すための心の整え方](https://zaiaku-zero-ikuji.pages.dev/blog/toen-shiburi-nukedashi-voice/) | 1892 |
 | 2026-09-22 | sns | trend | [「3歳児神話」がXで議論になるたび、モヤモヤする人へ](https://zaiaku-zero-ikuji.pages.dev/blog/sns-3sai-shinwa/) | 1226 |
@@ -251,10 +254,8 @@
 | 2026-09-13 | saino | voice | [きょうだいの「できる・できない」を比べて落ち込む夜に。それぞれのペースを愛おしむ考え方](https://zaiaku-zero-ikuji.pages.dev/blog/kyoudai-sainou-sa-kanjiru/) | 1490 |
 | 2026-09-10 | kokoro | voice | [里帰りする？しない？どちらを選んでも大丈夫｜夫婦で選ぶ安心の準備](https://zaiaku-zero-ikuji.pages.dev/blog/satogaeri-suru-shinai-voice/) | 1627 |
 | 2026-09-10 | kokoro | cheer | [つわりで一日中横になっている自分を責めているあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/tsuwari-nete-bakari-cheer/) | 1531 |
-| 2026-09-08 | kokoro | trend | [「子が寝てる間に家事」ができなくても大丈夫！寝落ちが正解と言える理由](https://zaiaku-zero-ikuji.pages.dev/blog/sns-neteru-aida-ni-kaji/) | 2182 |
 | 2026-09-08 | kokoro | cheer | [よその子と比べて落ち込んでしまった今日、あなたに伝えたいこと](https://zaiaku-zero-ikuji.pages.dev/blog/hikakutte-shimau-hi-cheer/) | 1540 |
 | 2026-09-08 | nenne | voice | [夜間断乳のブログ体験談に焦らないで！リアルな声と我が家のペースで守る睡眠](https://zaiaku-zero-ikuji.pages.dev/blog/yakan-dannyu-yattemita-voice/) | 1545 |
-| 2026-09-08 | kokoro | trend | [SNSのワンオペ密着動画を見て落ち込む人へ。完璧と比べなくて大丈夫な理由](https://zaiaku-zero-ikuji.pages.dev/blog/sns-wanope-timeline/) | 1529 |
 | 2026-09-07 | kokoro | cheer | [今日、何もできなかったと思っている人へ](https://zaiaku-zero-ikuji.pages.dev/blog/nanimo-dekinakatta-hi/) | 1176 |
 | 2026-09-05 | nenne | voice | [夜泣きがつらい。でも「ネントレしない」という選択も、正解のひとつです](https://zaiaku-zero-ikuji.pages.dev/blog/nentore-shinai/) | 1800 |
 
