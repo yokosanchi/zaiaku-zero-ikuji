@@ -9,6 +9,15 @@
 from __future__ import annotations
 
 import re
+import unicodedata
+
+# スマホで2行以内に収まるタイトルの長さ（全角換算。半角英数は0.5字）。書くときの目安は28字以内
+TITLE_MAX = 30
+
+
+def title_length(title: str) -> float:
+    return sum(1 if unicodedata.east_asian_width(c) in "WFA" else 0.5 for c in title)
+
 
 BANNED_PATTERNS: list[tuple[str, str]] = [
     (r"す?べき(?:です|だ|でしょう|だろう|)", "〜すべき"),

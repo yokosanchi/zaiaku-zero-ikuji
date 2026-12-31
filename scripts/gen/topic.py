@@ -98,7 +98,7 @@ def _llm_topic(wanted: str, bank: list[dict]) -> dict:
         "既存記事と重複しないこと。既存slug: " + ", ".join(sorted({e.get("slug", "") for e in bank})) + "\n\n"
         "次のJSONだけを返す（前置き不要）:\n"
         '{"slug": "半角英数とハイフンのみ・8〜40字・内容を表す", '
-        '"title_seed": "記事タイトルの種になる日本語20〜36字", '
+        '"title_seed": "記事タイトルの種になる日本語18〜28字", '
         '"angle": "切り口を日本語で40〜80字。/ 区切りで2〜3点", '
         f'"category": "次から1つ: {", ".join(thin_cats)}", '
         f'"stage": "次から1つ: {", ".join(STAGES)}"}}'

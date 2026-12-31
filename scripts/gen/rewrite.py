@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import re
 
-from .guardrails import check_banned, check_ymyl
+from .guardrails import TITLE_MAX, check_banned, check_ymyl, title_length
 from .llm import LLMRateLimited, generate, generate_json
 from .util import log, read_prompt
 
@@ -20,6 +20,31 @@ class YMYLBlocked(Exception):
     def __init__(self, labels: list[str]):
         super().__init__("YMYL hazard: " + ", ".join(labels))
         self.labels = labels
+
+
+def _shorten_title(title: str) -> str:
+    """スマホで2行に収まるまで最大2回短くする。途中で切らず、だめなら短いほうを使って記録に残す。"""
+    for _ in range(2):
+        if title_length(title) <= TITLE_MAX:
+            return title
+        log(f"  rewrite: タイトルが長い（{title_length(title):g}字）→ 短縮")
+        try:
+            out = generate(
+                "次の記事タイトルを、スマホで2行に収まるよう全角28字以内に短くしてください。"
+                "検索されそうな言葉（悩み・対象・テーマ）は残し、意味は変えず、煽らないこと。"
+                "タイトル1行だけを返してください。\n\n" + title
+            ).strip()
+        except LLMRateLimited:
+            raise
+        except Exception as e:  # noqa: BLE001
+            log(f"  rewrite: タイトルの短縮に失敗（{e}）")
+            break
+        new = out.splitlines()[0].lstrip("# ").strip() if out else ""
+        if new and title_length(new) < title_length(title):
+            title = new
+    if title_length(title) > TITLE_MAX:
+        log(f"  rewrite: タイトルが2行を超える可能性（{title_length(title):g}字）: {title}")
+    return title
 
 
 def concept_rewrite(draft: dict, topic: dict) -> dict:
@@ -46,6 +71,8 @@ def concept_rewrite(draft: dict, topic: dict) -> dict:
 
     # 0) 長すぎたら1回だけ短くする（短くできなければ元のまま進む）
     art["body_md"] = _shorten(art["body_md"], _MAX_CHARS.get(art.get("articleType", ""), _MAX_CHARS_DEFAULT))
+
+    art["title"] = _shorten_title(art["title"])
 
     # 1) 禁止語の除去（最大2回の言い換えパス）
     #    タイトルと本文は別々に直す（本文だけ直してもタイトルの禁止語は消えないため）

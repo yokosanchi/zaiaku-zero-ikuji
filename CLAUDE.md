@@ -92,7 +92,7 @@ public/images/              # 写真素材（Unsplash・帰属不要）。CREDIT
 ### 記事の front matter スキーマ（`src/content/config.ts`）
 
 ```yaml
-title: string            # 必須。H1 / OGP
+title: string            # 必須。H1 / OGP。全角28字以内（スマホで2行）
 description: string       # 必須。メタディスクリプション（120〜160字目安）
 pubDate: YYYY-MM-DD       # 必須
 updatedDate: YYYY-MM-DD   # 任意
@@ -131,6 +131,8 @@ draft: boolean            # true はビルド除外
 
 **読む人は疲れていて「これなんとかならないかな」と思っている。長い文章は読まない。** スマホで読む前提で短くする。
 
+- **タイトルはスマホで2行以内**（2026-12-31 決定）。全角28字以内を目安に、長くても30字。検索される言葉は残し、「〜する方法」「心が軽くなる」などの飾りから削る。URL は変えない。
+  長さの基準は `scripts/gen/guardrails.py` の `TITLE_MAX`。生成時は `rewrite.py` の `_shorten_title` が短くし、公開済みは `python scripts/rewrite_progress.py` が長いものを表示する。
 - 本文は **600〜900字**（`cheer` は400〜600字）。1段落は1〜2文、改行多め。
 - 順番は「結論 → 楽になる手 → 根拠」。詳しい説明は後ろに回すか削る。
 
@@ -261,7 +263,7 @@ pick_topic → research → draft → concept_rewrite → thumbnail → publish 
 **既存記事のリライト（2026-12-31 決定）**：これまでの記事も §4 の短い形へ、数本ずつ順番に直す。
 
 - 記録は `data/rewrite-progress.yml`、一覧は `docs/rewrite-progress.md`（`python scripts/rewrite_progress.py` で作り直す）。
-- URL は変えない。タイトルは原則そのまま。公的根拠・安全の注意・冒頭の PR 表記は残す。`sango` は最後に1本ずつ。
+- URL は変えない。タイトルは2行を超えるものだけ短くする（§4）。公的根拠・安全の注意・冒頭の PR 表記は残す。`sango` は最後に1本ずつ。
 - 案件は、テーマが自然に合う記事にだけ少しずつ。新規記事と合わせて週3本まで。入れた／入れなかった判断も記録する。すでに枠がある記事には足さない。
 - リライト対象の記事は、毎日の点検（`improve.py`）では本文を書き換えず、毎週のSEO改善（`auto_refine.py`）では節を足さない。
 

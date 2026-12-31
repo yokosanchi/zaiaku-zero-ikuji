@@ -36,7 +36,7 @@ description: {{DESCRIPTION}}
 
 次の JSON だけを返す:
 {
-  "title": "整えたタイトル（変えすぎない）",
+  "title": "整えたタイトル（全角28字以内・スマホで2行。変えすぎない）",
   "description": "120〜160字に調整",
   "body_md": "リライト後の本文（Markdown, ##/### のみ）"
 }

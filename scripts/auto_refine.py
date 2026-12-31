@@ -30,7 +30,7 @@ _HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(_HERE))
 sys.path.insert(0, str(_HERE.parent))
 
-from gen.guardrails import check_banned, check_ymyl  # noqa: E402
+from gen.guardrails import TITLE_MAX, check_banned, check_ymyl, title_length  # noqa: E402
 from gen.improve import _set_updated_date  # noqa: E402
 from gen.llm import generate, is_mock  # noqa: E402
 from gen.rewrite_plan import is_target  # noqa: E402
@@ -61,6 +61,7 @@ _PROMPT = """\
 # やってほしいこと
 1. タイトル改善案: 上記の検索クエリの検索意図により合致するよう、現在のタイトルを改善する。
    煽り・誇張はしない。サイトのトーンを保つ。変える必要がなければ現在のタイトルをそのまま返してよい。
+   スマホで2行に収まるよう、必ず全角28字以内にする。
 2. メタディスクリプション改善案: 120〜160字程度。検索結果でクリックしたくなる、かつ内容を正確に表す説明文。
 3. {section_instruction}
 
@@ -170,6 +171,8 @@ def refine_one(article: dict, *, apply: bool) -> dict:
         return {"slug": slug, "verdict": "rejected", "reason": "LLM応答のJSON解析に失敗", "raw": raw[:500]}
 
     new_title = str(parsed.get("title") or title).strip()
+    if title_length(new_title) > TITLE_MAX:
+        new_title = title  # スマホで2行を超える案は使わず、今のタイトルのまま
     new_description = str(parsed.get("description") or description).strip()
     new_section = parsed.get("additional_section_markdown")
     new_section = str(new_section).strip() if new_section and allow_section else ""

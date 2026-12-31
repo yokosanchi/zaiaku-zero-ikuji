@@ -9,6 +9,7 @@ import sys
 import yaml
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from gen.guardrails import TITLE_MAX, title_length  # noqa: E402
 from gen.rewrite_plan import is_target, load  # noqa: E402
 from gen.util import BLOG, ROOT  # noqa: E402
 
@@ -62,6 +63,9 @@ def main() -> None:
     (ROOT / "docs").mkdir(exist_ok=True)
     (ROOT / "docs" / "rewrite-progress.md").write_text("\n".join(out) + "\n", encoding="utf-8")
     print(out[4])
+    for s, p in posts.items():
+        if title_length(p[3]) > TITLE_MAX:
+            print(f"タイトルが長い（{title_length(p[3]):g}字、スマホで2行まで）: {s} {p[3]}")
 
 
 if __name__ == "__main__":
