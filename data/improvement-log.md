@@ -291,3 +291,5 @@
 - 2026-12-30 🔧 点検 `age3-pre-shokuji-douseki-fuan-voice` — 問題なし
 - 2026-12-31 ➕ 新規（手書き） `koekake-iikae-bamenbetsu-basics` (basics / kakawari) — 叱る・褒める・受け止める。場面別『声かけの言い換え』5つと、うまくいきやすい工夫
 - 2026-12-31 ➕ 新規（手書き） `fuufu-kyoutsuu-ninshiki-kakawari-basics` (basics / kakawari) — 7歳と3歳、子どもとの向き合い方を夫婦でそろえる
+- 2026-12-31 ➕ 新規 `gakudo-houkago-yuttari-tsukare-cheer` (cheer / kokoro) — 帰宅後に動けなくても大丈夫。夕方にゴロゴロして心を守る
+- 2026-12-31 🔧 点検 `fuufu-kyoutsuu-ninshiki-kakawari-basics` — 問題なし
