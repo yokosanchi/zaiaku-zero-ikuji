@@ -45,6 +45,9 @@ def main() -> None:
             f"{'（新規）' if d.get('ad_added') else ''} | {d.get('note', '')} |" for d in done]
     out += ["", "## 次のバッチ候補", "", "| 記事 | 字数 | 広告の候補 |", "|---|---|---|"]
     out += [f"| {link(s)} | {posts[s][4]} | {v} |" for s, v in nxt.items() if s not in slugs]
+    if plan.get("later"):
+        out += ["", "## 広告の順番待ち（週の本数が空いたら、ここから1本ずつ）", "", "| 記事 | 候補 |", "|---|---|"]
+        out += [f"| {link(s)} | {v} |" for s, v in plan["later"].items()]
     out += ["", "## 保留", "", "| 記事 | 理由 |", "|---|---|"] + [f"| {link(s)} | {v} |" for s, v in hold.items()]
 
     def table(title: str, items: list[str]) -> list[str]:
