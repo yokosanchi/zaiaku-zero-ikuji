@@ -13,7 +13,7 @@ pick_topic → research → draft → concept_rewrite → thumbnail → publish 
 | draft | `gen/draft.py` + `prompts/draft_<type>.md` | タイプ別プロンプトで下書き（本文は事実メモ根拠の完全オリジナル） |
 | concept_rewrite | `gen/rewrite.py` + `prompts/concept_rewrite.md` | サイトの声へリライト＋**禁止語を機械的に除去**＋**YMYL 危険表現を検出したら公開中止** |
 | thumbnail | `gen/thumbnail.py` | 記事に合わせた 1200×630 の OGP 画像を生成（カテゴリ色・見出し・絵文字）。`public/images/thumb/<slug>.png` |
-| publish | `gen/publish.py` | `src/content/blog/<slug>.md` を書き出し、`topic-bank` と `state.json` を更新、ログ追記 |
+| publish | `gen/publish.py` | `src/content/blog/<slug>.md` を書き出し、`topic-bank` と `state.json` を更新、ログ追記。広告は1記事1枠まで。水に自然につながる記事だけアクアクララの PR 枠を自動で入れる（`fits_aquaclara`、条件は CLAUDE.md §7） |
 | improve | `gen/improve.py` | 既存記事を1本、点検（リンク・画像切れ）＋**軽いリライト**（導入をペインに寄せて締める・`updatedDate` 更新）。`IMPROVE_MODE=links` で点検のみに |
 
 ガードレールは `gen/guardrails.py`（禁止語＝CLAUDE.md準拠、YMYL＝はちみつ/うつ伏せ寝/断薬 等）。
