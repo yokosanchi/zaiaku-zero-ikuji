@@ -19,8 +19,8 @@ ogImage: /images/thumb/gakudo-shiryoku-eyecare-kihon-basics.png
 author: 管理人
 generatedBy: pipeline gemini-3.6-flash / 2026-12-26
 sources:
-  - label: "文部科学省「端末利用に当たっての児童生徒の健康への配慮」"
-    url: "https://www.mext.go.jp/a_menu/shotou/zyouhou/index.htm"
+  - label: "文部科学省「家庭と連携した児童生徒の健康への配慮」"
+    url: "https://www.mext.go.jp/studxstyle/skillup/18.html"
 ---
 
 宿題もタブレット、遊びもゲーム。「目が悪くなるよ」と言い続けて、言うほうも疲れますよね。
