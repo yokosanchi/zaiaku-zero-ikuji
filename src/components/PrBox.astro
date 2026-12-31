@@ -1,0 +1,24 @@
+---
+// 記事のまとめ直前に置く PR 枠の共通の見た目。1記事1枠まで。
+// 広告コード（adCode）は ASP の発行どおり、整形されないよう文字列のまま出力する。
+interface Props {
+  /** 見出し。冒頭の「PR｜」は自動で付く */
+  heading: string;
+  /** リンクの前に置く文言（矢印は自動で付く） */
+  linkLead: string;
+  adCode: string;
+  /** 注意書き（必須。先頭の ※ は自動で付く） */
+  note: string;
+}
+const { heading, linkLead, adCode, note } = Astro.props;
+---
+
+<aside
+  aria-label="PR"
+  class="not-prose my-8 break-words rounded-[1.75rem] border-2 border-ink/5 bg-coral-soft/50 p-5 text-sm leading-relaxed text-ink shadow-pop sm:p-6"
+>
+  <p class="font-heading text-base font-bold leading-snug">PR｜{heading}</p>
+  <div class="mt-3 space-y-2"><slot /></div>
+  <p class="mt-3 font-bold [&_a]:text-coral-deep [&_a]:underline [&_a]:decoration-sun [&_a]:decoration-2 [&_a]:underline-offset-2 [&_img]:inline">{linkLead} → <Fragment set:html={adCode} /></p>
+  <p class="mt-3 text-xs text-ink/80">※ {note}</p>
+</aside>
