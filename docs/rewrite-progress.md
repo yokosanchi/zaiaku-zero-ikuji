@@ -2,7 +2,7 @@
 
 > このファイルは `python scripts/rewrite_progress.py` が作る。手で直すのは `data/rewrite-progress.yml`。
 
-対象 227本 ／ 済み 225本 ／ 残り 2本（うち保留 2本）
+対象 227本 ／ 済み 227本 ／ 残り 0本（うち保留 0本）
 
 ## 済み
 
@@ -233,6 +233,8 @@
 | 45 | 2026-12-31 | [産後ケア事業・家事支援で、心の余白をつくる。使い方の基本](https://zaiaku-zero-ikuji.pages.dev/blog/sango-yohaku-service/) | 1102→731 | なし | 産後うつのため入れない（広告なし。公的支援の案内のみ） |
 | 46 | 2026-12-31 | [産婦健診とEPDS（産後の質問票）は、点数を競うものではない](https://zaiaku-zero-ikuji.pages.dev/blog/sanpu-kenshin-epds/) | 1000→713 | なし | 産後うつのため入れない（広告なし） |
 | 46 | 2026-12-31 | [SNSの「産後うつ」投稿との、ちょうどいい距離のとり方](https://zaiaku-zero-ikuji.pages.dev/blog/sns-sango-utsu-kyori/) | 917→722 | なし | 産後うつのため入れない（広告なし） |
+| 47 | 2026-12-31 | [「できたら好き」と言ってしまった日のあなたへ](https://zaiaku-zero-ikuji.pages.dev/blog/jouken-tsuki-no-aijou-voice/) | 1672→699 | なし | 入れない。愛情とこころの話が主題のため |
+| 47 | 2026-12-31 | [小学生のゲーム・スマホ時間、守れない日の考え方](https://zaiaku-zero-ikuji.pages.dev/blog/sns-shougakusei-game-jikan-trend/) | 1450→757 | なし | 今回は入れない。ゲームとの付き合い方が主題で、合う案件がない |
 
 ## 次のバッチ候補
 
@@ -260,8 +262,6 @@
 
 | 記事 | 理由 |
 |---|---|
-| [「できたら好き」と言っちゃった…条件つきの愛情に気づいた時の向き合い方](https://zaiaku-zero-ikuji.pages.dev/blog/jouken-tsuki-no-aijou-voice/) | SEO改善案のPRが確認待ち。取り込むか閉じるかが決まってから |
-| [スマホやゲームの時間論争に疲れたら。我が家のペースで心を守る選択](https://zaiaku-zero-ikuji.pages.dev/blog/sns-shougakusei-game-jikan-trend/) | SEO改善案のPRが確認待ち。取り込むか閉じるかが決まってから |
 
 ## 未済：先に進める（基本・サービス系、新しい順）（0本）
 

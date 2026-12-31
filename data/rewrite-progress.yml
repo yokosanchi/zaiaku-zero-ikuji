@@ -1804,9 +1804,23 @@ done:
   ad: ''
   ad_added: false
   note: 産後うつのため入れない（広告なし）
-hold:
-  jouken-tsuki-no-aijou-voice: SEO改善案のPRが確認待ち。取り込むか閉じるかが決まってから
-  sns-shougakusei-game-jikan-trend: SEO改善案のPRが確認待ち。取り込むか閉じるかが決まってから
+- slug: jouken-tsuki-no-aijou-voice
+  batch: 47
+  date: '2026-12-31'
+  before: 1672
+  after: 699
+  ad: ''
+  ad_added: false
+  note: 入れない。愛情とこころの話が主題のため
+- slug: sns-shougakusei-game-jikan-trend
+  batch: 47
+  date: '2026-12-31'
+  before: 1450
+  after: 757
+  ad: ''
+  ad_added: false
+  note: 今回は入れない。ゲームとの付き合い方が主題で、合う案件がない
+hold: {}
 next: {}
 later:
   kurashi-kataduke-akirame-basics: Cha Cha Cha
