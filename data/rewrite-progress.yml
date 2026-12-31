@@ -1,0 +1,79 @@
+# 既存記事を短い形へ書き直す作業の記録（方針は CLAUDE.md §7「既存記事のリライト」）。
+# 直したら `python scripts/rewrite_progress.py` で docs/rewrite-progress.md を作り直す。
+# cutoff: この日までに公開した記事がリライト対象（以降の記事は最初から短い形）
+# ad_added: リライトのときに新しく PR 枠を入れたら true（週の広告本数に数える）
+cutoff: '2026-12-31'
+done:
+- slug: youjishoku-reitou-subsc-service
+  batch: 1
+  date: '2026-12-31'
+  before: 2227
+  after: 663
+  ad: モグモデリ
+  ad_added: false
+  note: 既存の枠のまま（増やしていない）
+- slug: gakushi-hoken-hitsuyou-ka
+  batch: 1
+  date: '2026-12-31'
+  before: 903
+  after: 676
+  ad: ガーデン
+  ad_added: false
+  note: 既存の枠のまま（増やしていない）
+- slug: eigo-soro-soro-mayottara
+  batch: 1
+  date: '2026-12-31'
+  before: 1307
+  after: 620
+  ad: NovaKid
+  ad_added: false
+  note: 既存の枠のまま（増やしていない）
+- slug: dakko-koshi-tsurai-chakuatsu-service
+  batch: 1
+  date: '2026-12-31'
+  before: 1894
+  after: 694
+  ad: マジカルシェリー
+  ad_added: false
+  note: 既存の枠のまま（増やしていない）
+- slug: chairbelt-gaishoku-raku-service
+  batch: 1
+  date: '2026-12-31'
+  before: 1821
+  after: 722
+  ad: Hariti
+  ad_added: false
+  note: 既存の枠のまま（増やしていない）。紹介文を記事に合う3文へ
+- slug: takai-babygoods-rental-service
+  batch: 1
+  date: '2026-12-31'
+  before: 1638
+  after: 769
+  ad: Hariti
+  ad_added: false
+  note: 既存の枠のまま（増やしていない）。紹介文を記事に合う3文へ。Cha Cha Cha はおもちゃの記事ではないので入れない
+- slug: online-eikaiwa-erabikata-service
+  batch: 1
+  date: '2026-12-31'
+  before: 1634
+  after: 607
+  ad: ワールドアイキッズ
+  ad_added: false
+  note: 既存の枠のまま（増やしていない）。紹介文を3文へ
+- slug: kodomofuku-kaitashi-yameru
+  batch: 1
+  date: '2026-12-31'
+  before: 1574
+  after: 604
+  ad: キャリーオン
+  ad_added: false
+  note: 既存の枠のまま（増やしていない）。紹介文を3文へ。ELMO もテーマは合うが、1記事1枠なので入れない
+hold:
+  jouken-tsuki-no-aijou-voice: SEO改善案のPRが確認待ち。取り込むか閉じるかが決まってから
+  sns-shougakusei-game-jikan-trend: SEO改善案のPRが確認待ち。取り込むか閉じるかが決まってから
+next:
+  gakudo-rusuban-mimamori-service: myFirst（留守番の連絡手段）
+  kurashi-kataduke-akirame-basics: Cha Cha Cha（おもちゃの散らかり）。本文に合うか確認してから
+  netsuper-hikaku-kokoro: 子育てアクア（重い水の買い出し）。前の2本と間隔をあける
+  shokusenki-wa-amae-janai: なし（合う案件がない）
+  rinyushoku-freezing-basics: なし（冷凍ストックが主題）

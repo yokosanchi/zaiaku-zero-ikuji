@@ -33,6 +33,7 @@ sys.path.insert(0, str(_HERE.parent))
 from gen.guardrails import check_banned, check_ymyl  # noqa: E402
 from gen.improve import _set_updated_date  # noqa: E402
 from gen.llm import generate, is_mock  # noqa: E402
+from gen.rewrite_plan import is_target  # noqa: E402
 from gen.util import BLOG, DATA, append_log, log, today  # noqa: E402
 
 SEO_DIR = DATA / "seo"
@@ -92,7 +93,8 @@ def _latest_flagged_file() -> pathlib.Path | None:
     return files[-1] if files else None
 
 
-def _build_prompt(article: dict, title: str, description: str, category: str, headings: list[str]) -> str:
+def _build_prompt(article: dict, title: str, description: str, category: str, headings: list[str],
+                  *, allow_section: bool = True) -> str:
     flags = article["flags"]
     queries_table = "\n".join(
         f"  - 「{q['query']}」 表示{q['impressions']} / クリック{q['clicks']} / "
@@ -100,7 +102,7 @@ def _build_prompt(article: dict, title: str, description: str, category: str, he
         for q in article.get("top_queries", [])
     ) or "  （データなし）"
 
-    if "B_near_top10" in flags:
+    if "B_near_top10" in flags and allow_section:
         section_instruction = (
             "追記セクション: 上記クエリが示す「まだ本文でカバーしきれていない疑問・悩み」を1つ選び、"
             "## 見出し + 本文（400〜700字程度）の新しいセクションを作る。"
@@ -155,7 +157,9 @@ def refine_one(article: dict, *, apply: bool) -> dict:
     if is_mock():
         return {"slug": slug, "verdict": "skipped", "reason": "PIPELINE_MOCK中はLLM呼び出しをしない"}
 
-    prompt = _build_prompt(article, title, description, category, headings)
+    # 短い形へのリライト対象には節を足さない（せっかく短くした記事が長く戻るため）
+    allow_section = not is_target(text)
+    prompt = _build_prompt(article, title, description, category, headings, allow_section=allow_section)
     try:
         raw = generate(prompt, json_mode=True, temperature=0.5)
     except Exception as e:  # noqa: BLE001
@@ -168,7 +172,7 @@ def refine_one(article: dict, *, apply: bool) -> dict:
     new_title = str(parsed.get("title") or title).strip()
     new_description = str(parsed.get("description") or description).strip()
     new_section = parsed.get("additional_section_markdown")
-    new_section = str(new_section).strip() if new_section else ""
+    new_section = str(new_section).strip() if new_section and allow_section else ""
 
     check_text = new_title + "\n" + new_description + "\n" + new_section
     if check_banned(check_text) or check_ymyl(check_text):

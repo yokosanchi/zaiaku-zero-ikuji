@@ -14,6 +14,7 @@ import re
 
 from .guardrails import check_banned, check_ymyl
 from .llm import generate, is_mock
+from .rewrite_plan import is_target
 from .util import BLOG, CATEGORIES, DATA, ROOT, append_log, load_json, log, save_json, today, write_review
 
 
@@ -106,7 +107,9 @@ def daily_improve(mode: str = "full") -> dict:
     # YMYL 最重要カテゴリ（産後うつ）は LLM リライトの対象外。リンク点検のみ。
     fm = text.split("---", 2)[1] if text.startswith("---") else ""
     ymyl_locked = bool(re.search(r'^category:\s*"?sango"?\s*$', fm, re.M))
-    if mode == "full" and not issues and not ymyl_locked:
+    # 既存記事は短い形へ順番に書き直している途中（docs/rewrite-progress.md）。二重に書き換えない。
+    in_plan = is_target(text)
+    if mode == "full" and not issues and not ymyl_locked and not in_plan:
         edited = _editor_pass(text)
         if edited and edited != text:
             target.write_text(edited, encoding="utf-8")

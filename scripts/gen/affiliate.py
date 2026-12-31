@@ -1,7 +1,7 @@
 """新規記事に PR 枠を入れるか決める（方針は CLAUDE.md §7「PR 枠のルール」）。
 
 毎日は入れない。テーマが自然に合う記事だけ、直近7日で3本・1日1本まで、1記事1枠。
-迷うものは入れない側に倒す。公開済みの記事には触らない。
+迷うものは入れない側に倒す。公開済みの記事には触らない（リライトで入れた枠は本数に数える）。
 """
 
 from __future__ import annotations
@@ -10,6 +10,7 @@ import datetime
 import re
 from dataclasses import dataclass
 
+from .rewrite_plan import ad_added_dates
 from .util import BLOG, log, today
 
 WEEKLY_MAX = 3
@@ -112,18 +113,16 @@ def excluded(article: dict, topic: dict) -> bool:
 
 
 def _recent_counts() -> tuple[int, int]:
-    """(直近7日, 今日) に公開した記事のうち PR 枠つきの本数。"""
+    """(直近7日, 今日) の PR 枠の本数。新規記事と、リライトで新しく入れた枠の合計。"""
     now = datetime.date.fromisoformat(today())
-    week = day = 0
+    ages = [(now - d).days for d in ad_added_dates()]
     for p in BLOG.glob("*.mdx"):  # PR 枠つきは必ず .mdx
         text = p.read_text(encoding="utf-8")
         m = re.search(r"^pubDate:\s*['\"]?(\d{4}-\d{2}-\d{2})", text, re.M)
         if not m or not _AD_TAG.search(text):
             continue
-        age = (now - datetime.date.fromisoformat(m.group(1))).days
-        week += 0 <= age < 7
-        day += age == 0
-    return week, day
+        ages.append((now - datetime.date.fromisoformat(m.group(1))).days)
+    return sum(0 <= a < 7 for a in ages), ages.count(0)
 
 
 def match(article: dict, topic: dict) -> Ad | None:
