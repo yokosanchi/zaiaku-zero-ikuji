@@ -1,7 +1,6 @@
 from __future__ import annotations
 
-import re
-
+from . import affiliate as affiliate_mod
 from .util import (
     BLOG,
     DATA,
@@ -18,37 +17,6 @@ from .util import (
 )
 
 
-# 専用の PR 枠コンポーネントを持つ提携先（それ以外は AffiliateCTA を使う）
-_PR_COMPONENTS = {"aquaclara": "AquaclaraPR"}
-
-# アクアクララ枠を自動で入れてよいテーマ。タイトル・ネタ・タグで判定する
-_WATER_THEME = re.compile(
-    r"ミルク(?:作り|づくり|育児)|調乳|離乳食|備蓄|防災|災害|断水|ローリングストック|"
-    r"(?:夜中|夜間|深夜)の?(?:授乳|ミルク)|家事(?:の)?(?:負担|分担)|買い出し|ネットスーパー"
-)
-# さらに本文が実際に水・調乳の話に触れていること（テーマ語だけでは入れない）
-_WATER_BODY = re.compile(
-    r"飲料水|飲み水|ペットボトル|ウォーターサーバー|湯冷まし|調乳|お湯|ミルク(?:作り|づくり|を作)|"
-    r"水(?:や|・|、|の)(?:オムツ|おむつ|食料|食品|備蓄|ストック)|重い水"
-)
-# 体調・安全の話題では、水で良くなるような誤解を招くので入れない
-_WATER_NG = re.compile(
-    r"アレルギー|発熱|高熱|下痢|嘔吐|吐き戻|脱水|便秘|湿疹|熱中症|けいれん|救急|受診|溺れ|やけど|誤飲|窒息"
-)
-
-
-def fits_aquaclara(article: dict, topic: dict) -> bool:
-    """水に自然につながる記事だけ True。迷うものは入れない側に倒す。"""
-    # 産後うつ記事には広告を足さない。お試しの対象は未就学児までなので小学生の記事も外す
-    if article["category"] == "sango" or article["stage"] == "gakudo":
-        return False
-    head = " ".join([article["title"], topic.get("title_seed") or "", *article.get("tags", [])])
-    body = article["body_md"]
-    if "\n## まとめ" not in body or re.search(r"[<{]", body):  # .mdx として壊れうる本文も見送る
-        return False
-    return bool(_WATER_THEME.search(head) and _WATER_BODY.search(body) and not _WATER_NG.search(head))
-
-
 def publish(article: dict, topic: dict, og_image: str, *, model_label: str) -> str:
     base = (
         topic.get("slug")
@@ -57,9 +25,7 @@ def publish(article: dict, topic: dict, og_image: str, *, model_label: str) -> s
     )
     slug = unique_slug(base)
 
-    affiliate = (topic.get("affiliate") or "").strip()
-    if not affiliate and fits_aquaclara(article, topic):  # 指定の広告が優先（1記事1枠）
-        affiliate = "aquaclara"
+    affiliate = affiliate_mod.choose(article, topic)
 
     meta = {
         "title": article["title"],
@@ -92,10 +58,7 @@ def publish(article: dict, topic: dict, og_image: str, *, model_label: str) -> s
     if affiliate:
         # .mdx で書き出し、CTA コンポーネントを本文へ差し込む（まとめの直前 / 無ければ末尾）
         ext = "mdx"
-        comp = _PR_COMPONENTS.get(affiliate)
-        cta = f"<{comp} />" if comp else f'<AffiliateCTA name="{affiliate}" />'
-        comp = comp or "AffiliateCTA"
-        imp = f"import {comp} from '../../components/{comp}.astro';"
+        imp, cta = affiliate_mod.snippet(affiliate)
         marker = "\n## まとめ"
         if marker in body:
             body = body.replace(marker, f"\n{cta}\n{marker}", 1)
