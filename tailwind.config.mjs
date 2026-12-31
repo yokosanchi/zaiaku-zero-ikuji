@@ -10,7 +10,7 @@ export default {
         cream: '#FFF9F0',
         paper: '#FFFFFF',
         ink: '#3F3A4A',
-        'ink-soft': '#7E7994',
+        'ink-soft': '#6B6680',
         coral: { DEFAULT: '#FF7E6B', deep: '#F2624D', soft: '#FFE1DB' },
         sun: { DEFAULT: '#FFC24B', deep: '#F0A81F', soft: '#FFEFC9' },
         sky: { DEFAULT: '#5CC8E8', deep: '#2FA7CC', soft: '#D6F1FA' },
