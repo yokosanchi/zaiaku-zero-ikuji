@@ -289,3 +289,4 @@
 - 2026-12-29 🔧 点検 `ninshin-shussan-koufukin-tsukaimichi-ser` — 問題なし
 - 2026-12-30 ➕ 新規 `age3-pre-shokuji-douseki-fuan-voice` (voice / gohan) — 3歳前でスプーンが使えない焦り SNS比較と幼児食の考え方
 - 2026-12-30 🔧 点検 `age3-pre-shokuji-douseki-fuan-voice` — 問題なし
+- 2026-12-31 ➕ 新規（手書き） `koekake-iikae-bamenbetsu-basics` (basics / kakawari) — 叱る・褒める・受け止める。場面別『声かけの言い換え』5つと、うまくいきやすい工夫
