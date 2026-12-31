@@ -3,8 +3,17 @@ from __future__ import annotations
 import re
 
 from .guardrails import check_banned, check_ymyl
-from .llm import generate, generate_json
+from .llm import LLMRateLimited, generate, generate_json
 from .util import log, read_prompt
+
+
+# 疲れた人がスマホで読む前提の長さ（空白・記号を除いた目安。プロンプトの指示より少し余裕を持たせる）
+_MAX_CHARS = {"cheer": 700}
+_MAX_CHARS_DEFAULT = 1000
+
+
+def body_length(md: str) -> int:
+    return len(re.sub(r"[\s#*>`\-|]", "", md))
 
 
 class YMYLBlocked(Exception):
@@ -17,7 +26,7 @@ def concept_rewrite(draft: dict, topic: dict) -> dict:
     """2nd pass: サイトの声に「コンセプトリライト」。
 
     - 徹底的な共感・肯定のトーンへ
-    - 決まった構成（共感→ファクト→考え方→工夫→まとめ→肯定）へ整える
+    - 短い構成（結論と責めなくていい理由→楽になる手→根拠と注意→まとめ）へ整える
     - 禁止語を deterministic に除去
     - 医療・安全の危険断定があれば公開を止める（YMYLBlocked）
     """
@@ -34,6 +43,9 @@ def concept_rewrite(draft: dict, topic: dict) -> dict:
     for k in ("title", "description", "body_md"):
         if out.get(k):
             art[k] = out[k].strip()
+
+    # 0) 長すぎたら1回だけ短くする（短くできなければ元のまま進む）
+    art["body_md"] = _shorten(art["body_md"], _MAX_CHARS.get(art.get("articleType", ""), _MAX_CHARS_DEFAULT))
 
     # 1) 禁止語の除去（最大2回の言い換えパス）
     #    タイトルと本文は別々に直す（本文だけ直してもタイトルの禁止語は消えないため）
@@ -70,6 +82,36 @@ def concept_rewrite(draft: dict, topic: dict) -> dict:
     # 3) レイアウトが自動で付ける締めブロックと重複したら削る
     art["body_md"] = _strip_dupe_closing(art["body_md"])
     return art
+
+
+def _shorten(md: str, limit: int) -> str:
+    before = body_length(md)
+    if before <= limit:
+        return md
+    try:
+        out = generate(
+            f"次の記事本文を、疲れた親がスマホで読む前提で、{limit - 100}字以内に短くしてください。\n"
+            "- くり返し・背景説明・言い換えを削る。新しい情報は足さない\n"
+            "- 冒頭の結論と「責めなくていい理由」、最初の見出しの「具体的に楽になる手」は残す\n"
+            "- `> 📊` の引用ブロック（出典名を含む）、相談先、安全・体調の注意は、短くしても必ず残す\n"
+            "- 1段落は1〜2文。見出しは ## と ### のみ。`## まとめ` は残す\n"
+            "- 本文のマークダウンだけを返す（前置き・説明は書かない）\n\n" + md,
+            temperature=0.3,
+        ).strip()
+    except LLMRateLimited:
+        raise
+    except Exception as e:  # noqa: BLE001
+        log(f"  rewrite: 短縮に失敗（{e}）→ 元の長さのまま")
+        return md
+    out = re.sub(r"^```[a-zA-Z]*\n?|\n?```$", "", out).strip()
+    # 必要なものが消えていたら採用しない（相談先・注意・出典・まとめ）
+    kept = all(w in out for w in ("## まとめ", "📊", "相談", "アレルギー", "誤飲") if w in md)
+    after = body_length(out)
+    if not kept or not limit * 0.4 <= after < before:
+        log(f"  rewrite: 短縮結果を不採用（{before}→{after}字）→ 元の長さのまま")
+        return md
+    log(f"  rewrite: 本文を短縮 {before}→{after}字")
+    return out
 
 
 def _strip_dupe_closing(md: str) -> str:

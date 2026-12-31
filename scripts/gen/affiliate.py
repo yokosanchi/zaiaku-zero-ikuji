@@ -163,3 +163,15 @@ def snippet(key: str) -> tuple[str, str]:
     tag = f"<{comp} />" if comp else f'<AffiliateCTA name="{key}" />'
     comp = comp or "AffiliateCTA"
     return f"import {comp} from '../../components/{comp}.astro';", tag
+
+
+def insert(body: str, tag: str) -> str:
+    """最初の見出し（具体的に楽になる手）の節の直後に枠を置く。
+
+    疲れた読者は最後まで読まないので、まとめまで待たない。見出しが1つならその前、無ければ末尾。
+    """
+    heads = [m.start() for m in re.finditer(r"^## ", body, re.M)]
+    if not heads:
+        return f"{body}\n\n{tag}"
+    at = heads[1] if len(heads) > 1 else heads[0]
+    return f"{body[:at].rstrip()}\n\n{tag}\n\n{body[at:]}"

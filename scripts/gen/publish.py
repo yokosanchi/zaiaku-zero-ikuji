@@ -56,14 +56,10 @@ def publish(article: dict, topic: dict, og_image: str, *, model_label: str) -> s
 
     body = article["body_md"].strip()
     if affiliate:
-        # .mdx で書き出し、CTA コンポーネントを本文へ差し込む（まとめの直前 / 無ければ末尾）
+        # .mdx で書き出し、PR 枠を本文へ差し込む
         ext = "mdx"
         imp, cta = affiliate_mod.snippet(affiliate)
-        marker = "\n## まとめ"
-        if marker in body:
-            body = body.replace(marker, f"\n{cta}\n{marker}", 1)
-        else:
-            body = f"{body}\n\n{cta}"
+        body = affiliate_mod.insert(body, cta)
         body = f"{imp}\n\n{body}"
     else:
         ext = "md"

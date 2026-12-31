@@ -11,7 +11,7 @@ pick_topic → research → draft → concept_rewrite → thumbnail → publish 
 | pick_topic | `gen/topic.py` | ローテーション（trend→basics→service→voice→cheer）でタイプを決め、その中から**記事が不足しているカテゴリ／ステージを優先**して1件選ぶ。バンクが尽きたら不足枠を狙って LLM が起案 |
 | research | `gen/research.py` | `official_sources` を取得して「事実メモ」に要約。`ref_urls`(競合)は**見出し構成だけ**取得（本文は取らない） |
 | draft | `gen/draft.py` + `prompts/draft_<type>.md` | タイプ別プロンプトで下書き（本文は事実メモ根拠の完全オリジナル） |
-| concept_rewrite | `gen/rewrite.py` + `prompts/concept_rewrite.md` | サイトの声へリライト＋**禁止語を機械的に除去**＋**YMYL 危険表現を検出したら公開中止** |
+| concept_rewrite | `gen/rewrite.py` + `prompts/concept_rewrite.md` | サイトの声へリライト＋**600〜900字に短縮**（長すぎれば1回だけ自動で縮める）＋**禁止語を機械的に除去**＋**YMYL 危険表現を検出したら公開中止** |
 | thumbnail | `gen/thumbnail.py` | 記事に合わせた 1200×630 の OGP 画像を生成（カテゴリ色・見出し・絵文字）。`public/images/thumb/<slug>.png` |
 | publish | `gen/publish.py` | `src/content/blog/<slug>.md` を書き出し、`topic-bank` と `state.json` を更新、ログ追記。広告は `gen/affiliate.py` が判定（テーマが自然に合う記事だけ・直近7日で3本／1日1本まで・1記事1枠。方針は CLAUDE.md §7） |
 | improve | `gen/improve.py` | 既存記事を1本、点検（リンク・画像切れ）＋**軽いリライト**（導入をペインに寄せて締める・`updatedDate` 更新）。`IMPROVE_MODE=links` で点検のみに |
