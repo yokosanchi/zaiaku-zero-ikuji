@@ -12,7 +12,7 @@ ogImage: "/images/thumb/tatakanai-donaranai-yoyuu-nakutemo.png"
 author: "管理人"
 sources:
   - label: "こども家庭庁「体罰等によらない子育て」"
-    url: "https://www.cfa.go.jp/policies/taibatsu"
+    url: "https://www.cfa.go.jp/policies/jidougyakutai/taibatsu"
   - label: "こども家庭庁「児童虐待防止対策」"
     url: "https://www.cfa.go.jp/policies/jidougyakutai"
 ---

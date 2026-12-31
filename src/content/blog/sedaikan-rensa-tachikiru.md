@@ -12,7 +12,7 @@ ogImage: "/images/thumb/sedaikan-rensa-tachikiru.png"
 author: "管理人"
 sources:
   - label: "こども家庭庁「体罰等によらない子育て」"
-    url: "https://www.cfa.go.jp/policies/taibatsu"
+    url: "https://www.cfa.go.jp/policies/jidougyakutai/taibatsu"
   - label: "厚生労働省「まもろうよ こころ」"
     url: "https://www.mhlw.go.jp/mamorouyokokoro/"
 ---

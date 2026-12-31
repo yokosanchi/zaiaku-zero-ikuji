@@ -16,8 +16,8 @@ heroImage: /images/thumb/koekake-iikae-bamenbetsu-basics.png
 thumbHook: 「早くして！」今日も何回言ったかな
 ogImage: /images/thumb/koekake-iikae-bamenbetsu-basics.png
 sources:
-- label: 厚生労働省「体罰等によらない子育てのために」（こども家庭庁「体罰等によらない子育て」）
-  url: https://www.cfa.go.jp/policies/taibatsu
+- label: こども家庭庁「体罰等によらない子育てのために」（厚生労働省 検討会とりまとめ）
+  url: https://www.cfa.go.jp/policies/jidougyakutai/taibatsu
 author: 管理人
 ---
 

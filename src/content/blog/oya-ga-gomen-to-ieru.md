@@ -12,7 +12,7 @@ ogImage: "/images/thumb/oya-ga-gomen-to-ieru.png"
 author: "管理人"
 sources:
   - label: "こども家庭庁「体罰等によらない子育て」"
-    url: "https://www.cfa.go.jp/policies/taibatsu"
+    url: "https://www.cfa.go.jp/policies/jidougyakutai/taibatsu"
 ---
 
 余裕がなくて、きつく言いすぎた。あとで「言い方、よくなかったな」と思う。でも、いったん叱った手前、引っ込みがつかない気がして、そのままにしてしまう——。

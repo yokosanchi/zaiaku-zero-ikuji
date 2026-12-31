@@ -14,7 +14,7 @@ sources:
   - label: "厚生労働省「まもろうよ こころ」"
     url: "https://www.mhlw.go.jp/mamorouyokokoro/"
   - label: "こども家庭庁「体罰等によらない子育て」"
-    url: "https://www.cfa.go.jp/policies/taibatsu"
+    url: "https://www.cfa.go.jp/policies/jidougyakutai/taibatsu"
 ---
 
 > この記事は、自分の育てられ方に苦しさを感じている人に向けたものです。読んでいてつらくなったら、そこで閉じてください。話したいときは **よりそいホットライン 0120-279-338（24時間・無料）**。
