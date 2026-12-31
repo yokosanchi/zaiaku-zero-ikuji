@@ -2331,3 +2331,15 @@
   stage: age3_pre
   published_slug: age3-pre-shokuji-douseki-fuan-voice
   published: '2026-12-30'
+- slug: gakudo-houkago-yuttari-tsukare-cheer
+  type: cheer
+  title_seed: ただいまのあとに立ち上がれない夕方へ
+  angle: SNSの充実した放課後過ごし方と比べ不安になる親へ。/ 宿題や習い事に追われず親子で休む時間を否定せずそっと肯定するエッセイ。
+  category: kokoro
+  official_sources:
+  - https://www.cfa.go.jp/
+  - https://www.mhlw.go.jp/kokoro/
+  ref_urls: []
+  status: queued
+  generated: true
+  stage: gakudo
