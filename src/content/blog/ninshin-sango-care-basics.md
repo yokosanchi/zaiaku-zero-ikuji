@@ -15,8 +15,8 @@ heroImage: /images/thumb/ninshin-sango-care-basics.png
 thumbHook: 産後、一人で乗り切れるか不安になってない？
 ogImage: /images/thumb/ninshin-sango-care-basics.png
 sources:
-- label: 厚生労働省「みんなのメンタルヘルス総合サイト」
-  url: https://www.mhlw.go.jp/kokoro/
+- label: 厚生労働省「まもろうよ こころ」
+  url: https://www.mhlw.go.jp/mamorouyokokoro/
 - label: こども家庭庁「母子保健・不妊症・不育症など」
   url: https://www.cfa.go.jp/policies/boshihoken
 author: 管理人
