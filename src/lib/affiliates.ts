@@ -21,7 +21,8 @@ export const AFFILIATES: Record<string, Affiliate> = {
     link: 'https://px.a8.net/svt/ejp?a8mat=4BC4QV+FEW1CQ+3OGM+5YJRM',
     pixel: 'https://www19.a8.net/0.gif?a8mat=4BC4QV+FEW1CQ+3OGM+5YJRM',
     label: 'キャリーオンで子供服を見てみる',
-    note: '子供服のUSED通販。新規会員登録で300ポイント、3,900円以上で送料無料。',
+    note: 'ついこの前そろえた服がもう小さくて、また買いに行くのかと思うと、それだけで疲れますよね。キャリーオンは、子供服のUSED（古着）をネットで買えるお店です。サイズや季節でしぼって選べるので、売り場を回ったり、一点ずつ探したりする手間を減らせます。',
+    caution: '商品の状態・価格・送料・返品の条件は変わることがあります。公式ページでご確認ください。',
   },
   novakid: {
     link: 'https://px.a8.net/svt/ejp?a8mat=4BC4QV+FRZKNU+4KYW+65U41',
@@ -41,12 +42,14 @@ export const AFFILIATES: Record<string, Affiliate> = {
     link: 'https://px.a8.net/svt/ejp?a8mat=4BC6AW+1ZG256+5EV0+5ZEMP',
     pixel: 'https://www18.a8.net/0.gif?a8mat=4BC6AW+1ZG256+5EV0+5ZEMP',
     label: 'Hariti でベビーグッズを見てみる',
-    note: '子どもの安全グッズや親の負担を減らすアイテムのショップ。高価な育児用品はレンタルでも試せます。2週間返品保証あり（利用すると成果対象外）。',
+    note: '育児グッズは種類が多くて、選ぶだけで疲れてしまいますよね。Haritiは、子どもの安全グッズや、親の負担を減らすアイテムを扱うネットショップです。家で見比べられるので、お店を回って探す手間を減らせます。',
+    caution: '取り扱い商品・価格・レンタルや返品の条件は変わることがあります。公式ページでご確認ください。',
   },
   worldeyekids: {
     link: 'https://px.a8.net/svt/ejp?a8mat=4BC736+9TNIVU+4MZ4+5YZ77',
     label: 'ワールドアイキッズの無料体験を見てみる',
-    note: '「楽しさ」を重視した子ども向けオンライン英会話。自宅から、無料で体験できます。',
+    note: '周りが英語を始めたと聞いても、夕方の送迎を思うと気が重くなりますよね。ワールドアイキッズは、子ども向けのオンライン英会話です。家で受けられるので送迎がいらず、まずは無料体験で、合うかどうかだけ試せます。',
+    caution: '対象年齢・料金・無料体験の条件は変わることがあります。公式ページでご確認ください。',
   },
   // elmo: { link: '', pixel: '', label: 'ELMO for Family を見てみる' },
 };

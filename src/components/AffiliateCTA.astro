@@ -6,9 +6,11 @@ interface Props {
   name: keyof typeof AFFILIATES | string;
   /** ボタン文言の上書き（任意） */
   label?: string;
+  /** 紹介文の上書き（任意）。同じ提携先でも記事によって「今の疲れ」が違うとき用。3文の型は守る */
+  note?: string;
 }
 
-const { name, label } = Astro.props;
+const { name, label, note } = Astro.props;
 const a = AFFILIATES[name as string];
 // クリック計測用（/api/aff-click）。記事URLから slug を拾う。
 const slug = Astro.url.pathname.replace(/^\/blog\//, '').replace(/\/$/, '');
@@ -20,8 +22,8 @@ const slug = Astro.url.pathname.replace(/^\/blog\//, '').replace(/\/$/, '');
       <span class="mb-2 inline-block rounded-full bg-white/80 px-2.5 py-0.5 text-sm font-bold tracking-wide text-ink">
         広告 / PR
       </span>
-      {a.note && (
-        <p class="mb-3 text-sm leading-relaxed text-ink-soft">{a.note}</p>
+      {(note ?? a.note) && (
+        <p class="mb-3 text-sm leading-relaxed text-ink-soft">{note ?? a.note}</p>
       )}
       <a
         href={a.link}
