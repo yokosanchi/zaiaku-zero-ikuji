@@ -22,8 +22,15 @@ const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
 
 const related = pickRelated(post, posts);
 // 「つぎに読む」：同じカテゴリの新しい順に最大2本（posts は draft 除外済み）
+// すぐ下の「近い悩みの記事」に出る記事は除き、候補が足りなければその分だけ減らす
+const relatedSlugs = new Set(related.map((p) => p.slug));
 const nextReads = posts
-  .filter((p) => p.slug !== post.slug && p.data.category === post.data.category)
+  .filter(
+    (p) =>
+      p.slug !== post.slug &&
+      p.data.category === post.data.category &&
+      !relatedSlugs.has(p.slug)
+  )
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
   .slice(0, 2);
 ---
