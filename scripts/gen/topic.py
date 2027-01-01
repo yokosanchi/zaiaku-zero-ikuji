@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import collections
+import datetime
 import re
 
 from .util import BLOG, CATEGORIES, DATA, ROTATION, STAGES, dump_yaml, load_json, load_yaml, log
@@ -141,7 +142,14 @@ def pick(force_type: str | None = None) -> dict:
     idx = int(state.get("rotation_index", 0))
     wanted = force_type or ROTATION[idx % len(ROTATION)]
 
-    open_entries = [e for e in bank if e.get("status", "queued") in ("queued", "candidate")]
+    # not_before（YYYY-MM-DD）付きのネタは、その日になるまで選ばない（シリーズを1日1本ずつ出すため）
+    today_s = datetime.date.today().isoformat()
+    open_entries = [
+        e
+        for e in bank
+        if e.get("status", "queued") in ("queued", "candidate")
+        and str(e.get("not_before") or "") <= today_s
+    ]
     if not open_entries:
         return _llm_topic(wanted, bank)
 

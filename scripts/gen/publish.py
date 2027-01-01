@@ -17,6 +17,15 @@ from .util import (
 )
 
 
+def _tags(article: dict, topic: dict) -> list:
+    """タグは5つまで。topic-bank の series（例: 理想形シリーズ）があれば先頭に付ける。"""
+    tags = [t for t in article.get("tags", []) if t]
+    series = (topic.get("series") or "").strip()
+    if series:
+        tags = [series] + [t for t in tags if t != series]
+    return tags[:5]
+
+
 def publish(article: dict, topic: dict, og_image: str, *, model_label: str) -> str:
     base = (
         topic.get("slug")
@@ -34,7 +43,7 @@ def publish(article: dict, topic: dict, og_image: str, *, model_label: str) -> s
         "category": article["category"],
         "stage": article["stage"],
         "articleType": article["articleType"],
-        "tags": article.get("tags", [])[:5],
+        "tags": _tags(article, topic),
         "emoji": article.get("emoji", "") or "",
         "heroImage": article.get("heroImage") or "",
         "thumbHook": article.get("thumbHook") or "",

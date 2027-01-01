@@ -296,3 +296,7 @@
 - 2027-01-01 ➕ 新規 `sns-ninshin-matatabi-todo-trend` (trend / sns) — SNSの出産準備リストに焦らなくて大丈夫
 - 2027-01-01 🔧 点検 `gakudo-houkago-yuttari-tsukare-cheer` — 問題なし
 - 2027-01-01 🗑️ 削除 `fuufu-kyoutsuu-ninshiki-kakawari-basics` — 管理人の判断で取り下げ
+- 2027-01-01 ➕ 新規（手書き） `risou-iq-takaku-naru-ie-basics` (basics / saino) — 「IQが高くなる子」の家で、本当に効くこと（理想形シリーズ）
+- 2027-01-01 ➕ 新規（手書き） `risou-undou-shinkei-ie-basics` (basics / saino) — 「運動神経がいい子」の家がしている遊び方（理想形シリーズ）
+- 2027-01-01 ➕ 新規（手書き） `risou-jiko-koutei-kan-ie-basics` (basics / kakawari) — 「自己肯定感が高い子」の家にあるもの（理想形シリーズ）
+- 2027-01-01 🗂️ ネタ追加 理想形シリーズ6本を topic-bank に queued（not_before で1/2〜1/7に1日1本）。家庭環境の影響回を2本含む
