@@ -30,9 +30,9 @@ const year = new Date().getFullYear();
 
       <nav class="flex flex-wrap gap-x-5 font-medium">
         <a href="/" class="inline-flex min-h-[44px] items-center hover:text-coral-deep">ホーム</a>
-        <a href="/blog" class="inline-flex min-h-[44px] items-center hover:text-coral-deep">記事一覧</a>
-        <a href="/about" class="inline-flex min-h-[44px] items-center hover:text-coral-deep">このサイトについて</a>
-        <a href="/contact" class="inline-flex min-h-[44px] items-center hover:text-coral-deep">お問い合わせ</a>
+        <a href="/blog/" class="inline-flex min-h-[44px] items-center hover:text-coral-deep">記事一覧</a>
+        <a href="/about/" class="inline-flex min-h-[44px] items-center hover:text-coral-deep">このサイトについて</a>
+        <a href="/contact/" class="inline-flex min-h-[44px] items-center hover:text-coral-deep">お問い合わせ</a>
       </nav>
 
       <div class="space-y-1.5">
@@ -40,7 +40,7 @@ const year = new Date().getFullYear();
         <nav class="flex flex-wrap gap-x-5">
           {
             CATEGORIES.map((c) => (
-              <a href={`/categories/${c.key}`} class="inline-flex min-h-[44px] items-center hover:text-coral-deep">
+              <a href={`/categories/${c.key}/`} class="inline-flex min-h-[44px] items-center hover:text-coral-deep">
                 {c.emoji} {c.short}
               </a>
             ))
@@ -50,7 +50,7 @@ const year = new Date().getFullYear();
         <nav class="flex flex-wrap gap-x-5">
           {
             STAGES.map((s) => (
-              <a href={`/stages/${s.key}`} class="inline-flex min-h-[44px] items-center hover:text-coral-deep">
+              <a href={`/stages/${s.key}/`} class="inline-flex min-h-[44px] items-center hover:text-coral-deep">
                 {s.emoji} {s.short}
               </a>
             ))

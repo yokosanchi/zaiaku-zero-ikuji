@@ -52,7 +52,7 @@ const updatedLabel = updatedDate?.toLocaleDateString('ja-JP', {
   day: 'numeric',
 });
 
-const postUrl = new URL(`/blog/${post.slug}`, Astro.site ?? 'https://zaiaku-zero-ikuji.pages.dev').href;
+const postUrl = new URL(`/blog/${post.slug}/`, Astro.site ?? 'https://zaiaku-zero-ikuji.pages.dev').href;
 const shareText = `${title}｜罪悪感ゼロ育児`;
 const share = {
   x: `https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(postUrl)}`,
@@ -131,7 +131,7 @@ const share = {
 
     <div class="flex flex-wrap items-center gap-2">
       <a
-        href={`/categories/${cat.key}`}
+        href={`/categories/${cat.key}/`}
         class:list={[
           'inline-flex min-h-[44px] items-center rounded-full border-2 border-ink/5 px-3.5 py-1 text-sm font-bold shadow-pop transition-transform hover:-translate-y-0.5',
           ACCENT[cat.accent].softBg,
@@ -141,7 +141,7 @@ const share = {
         {cat.emoji} {cat.label}
       </a>
       <a
-        href={`/stages/${stg.key}`}
+        href={`/stages/${stg.key}/`}
         class:list={[
           'inline-flex min-h-[44px] items-center rounded-full border-2 border-ink/5 px-3.5 py-1 text-sm font-bold shadow-pop transition-transform hover:-translate-y-0.5',
           ACCENT[stg.accent].softBg,
@@ -266,9 +266,9 @@ const share = {
     <div class="mt-6 rounded-2xl bg-cream-deep/60 p-4 text-sm leading-relaxed text-ink-soft/90">
       <p class="font-bold text-ink-soft">書き手と、つくり方</p>
       <p class="mt-1">
-        書き手：<a href="/about" class="underline">管理人</a>（身体に障害を負い、家族のために「知っておきたかった育児情報」をまとめている運営者）。
+        書き手：<a href="/about/" class="underline">管理人</a>（身体に障害を負い、家族のために「知っておきたかった育児情報」をまとめている運営者）。
         記事はこども家庭庁・厚生労働省・日本小児科学会などの公的情報と、当事者のリアルな声をもとに作成し、公開前に
-        <a href="/about" class="underline">禁止表現・医療/安全リスク・ガバナンス方針</a>のチェックを通しています。
+        <a href="/about/" class="underline">禁止表現・医療/安全リスク・ガバナンス方針</a>のチェックを通しています。
         更新頻度を保つため作成の一部を自動化していますが、方針とチェック基準は管理人が決めています{generatedBy && <span>（{generatedBy}）</span>}。
       </p>
       <p class="mt-2">
@@ -320,7 +320,7 @@ const share = {
           <div class="grid gap-4 sm:grid-cols-2">
             {nextReads.map((n) => (
               <a
-                href={`/blog/${n.slug}`}
+                href={`/blog/${n.slug}/`}
                 class="group flex min-w-0 flex-col gap-2 rounded-2xl border-2 border-ink/5 bg-white p-4 shadow-pop transition-transform hover:-translate-y-0.5"
               >
                 <span class="break-words font-heading text-sm font-bold leading-snug text-ink transition-colors group-hover:text-coral-deep">
@@ -352,7 +352,7 @@ const share = {
 
     <div class="mt-12">
       <a
-        href="/blog"
+        href="/blog/"
         class="inline-block rounded-full border-2 border-ink/10 bg-white px-5 py-2.5 text-sm font-bold text-ink shadow-pop transition-transform hover:-translate-y-0.5"
       >
         ← 記事一覧にもどる

@@ -24,7 +24,7 @@ const count = (key: string) => posts.filter((p) => p.data.stage === key).length;
         STAGES.map((s, i) => (
           <li>
             <a
-              href={`/stages/${s.key}`}
+              href={`/stages/${s.key}/`}
               class:list={[
                 'group flex items-start gap-4 rounded-[1.75rem] border-2 border-ink/5 p-6 shadow-pop transition-transform hover:-translate-y-1 hover:rotate-1',
                 ACCENT[s.accent].softBg,

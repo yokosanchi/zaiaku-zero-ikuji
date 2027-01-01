@@ -36,11 +36,11 @@ const dayLabel = (d: Date) => `${d.getUTCMonth() + 1}月${d.getUTCDate()}日`;
     <p class="mt-2 text-sm leading-relaxed text-ink-soft">
       これまでの{posts.length}記事を、新しい順にならべています。
       <a
-        href="/categories"
+        href="/categories/"
         class="font-bold text-coral-deep underline decoration-2 underline-offset-2 hover:text-coral"
         >カテゴリ</a
       >や<a
-        href="/stages"
+        href="/stages/"
         class="font-bold text-coral-deep underline decoration-2 underline-offset-2 hover:text-coral"
         >月齢・年齢</a
       >からもさがせます。
@@ -82,7 +82,7 @@ const dayLabel = (d: Date) => `${d.getUTCMonth() + 1}月${d.getUTCDate()}日`;
               return (
                 <li>
                   <a
-                    href={`/blog/${post.slug}`}
+                    href={`/blog/${post.slug}/`}
                     class="group flex flex-wrap items-center gap-x-3 gap-y-1.5 px-5 py-3.5 transition-colors hover:bg-sun-soft/50 sm:flex-nowrap sm:gap-x-4"
                   >
                     <time

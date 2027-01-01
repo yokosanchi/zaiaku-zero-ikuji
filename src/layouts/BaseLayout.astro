@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import BaseHead from '../components/BaseHead.astro';
 import Analytics from '../components/Analytics.astro';
+import CfWebAnalytics from '../components/CfWebAnalytics.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 
@@ -32,6 +33,7 @@ const { title, description, image, ogImage, article } = Astro.props;
       article={article}
     />
     <Analytics />
+    <CfWebAnalytics />
   </head>
   <body class="flex min-h-screen flex-col overflow-x-hidden">
     <Header />

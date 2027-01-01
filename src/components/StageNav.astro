@@ -24,7 +24,7 @@ const countOf = (key: string) => posts.filter((p) => p.data.stage === key).lengt
       <>
         {i > 0 && <span aria-hidden="true" class="text-ink-soft/40">›</span>}
         <a
-          href={`/stages/${s.key}`}
+          href={`/stages/${s.key}/`}
           class:list={[
             'inline-flex min-h-[44px] items-center gap-1 rounded-full border-2 border-ink/5 px-3.5 py-1.5 text-sm font-bold shadow-pop transition-transform hover:-translate-y-0.5',
             ACCENT[s.accent].softBg,

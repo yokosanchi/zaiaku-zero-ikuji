@@ -24,7 +24,7 @@ const count = (key: string) =>
       {
         CATEGORIES.map((c) => (
           <a
-            href={`/categories/${c.key}`}
+            href={`/categories/${c.key}/`}
             class:list={[
               'group flex items-start gap-4 rounded-[1.75rem] border-2 border-ink/5 p-6 shadow-pop transition-transform hover:-translate-y-1 hover:rotate-1',
               ACCENT[c.accent].softBg,

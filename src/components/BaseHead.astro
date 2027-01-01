@@ -52,8 +52,18 @@ if (article) {
     ...(article.dateModified ? { dateModified: article.dateModified } : {}),
     ...(article.section ? { articleSection: article.section } : {}),
     ...(article.tags?.length ? { keywords: article.tags.join(', ') } : {}),
-    author: { '@type': 'Person', name: '管理人', url: `${origin}/about` },
+    author: { '@type': 'Person', name: '管理人', url: `${origin}/about/` },
     publisher,
+  });
+  // パンくず（ホーム → 記事一覧 → 記事）。検索結果にサイト内の位置が出やすくなる。
+  jsonLd.push({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'ホーム', item: `${origin}/` },
+      { '@type': 'ListItem', position: 2, name: '記事一覧', item: `${origin}/blog/` },
+      { '@type': 'ListItem', position: 3, name: title, item: canonicalURL.href },
+    ],
   });
 }
 ---
@@ -70,7 +80,7 @@ if (article) {
 <title>{fullTitle}</title>
 <meta name="description" content={description} />
 
-<meta property="og:type" content="website" />
+<meta property="og:type" content={article ? 'article' : 'website'} />
 <meta property="og:site_name" content={siteName} />
 <meta property="og:title" content={fullTitle} />
 <meta property="og:description" content={description} />

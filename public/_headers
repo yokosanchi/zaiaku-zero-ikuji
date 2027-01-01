@@ -1,0 +1,8 @@
+# プレビュー用のURL（xxxx.zaiaku-zero-ikuji.pages.dev）が検索に載って
+# 本番と重複しないようにする。本番（zaiaku-zero-ikuji.pages.dev）には付かない。
+https://:version.zaiaku-zero-ikuji.pages.dev/*
+  X-Robots-Tag: noindex
+
+# ビルドで名前にハッシュが付くファイルは長くキャッシュして表示を速くする。
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
