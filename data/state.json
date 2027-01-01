@@ -1,6 +1,6 @@
 {
-  "rotation_index": 145,
-  "last_run": "2026-12-31",
+  "rotation_index": 146,
+  "last_run": "2027-01-01",
   "published": [
     {
       "slug": "sns-neteru-aida-ni-kaji",
@@ -871,6 +871,12 @@
       "type": "cheer",
       "category": "kokoro",
       "date": "2026-12-31"
+    },
+    {
+      "slug": "sns-ninshin-matatabi-todo-trend",
+      "type": "trend",
+      "category": "sns",
+      "date": "2027-01-01"
     }
   ],
   "improve": {
@@ -1018,6 +1024,7 @@
     "ninshin-eiyou-kihon-basics": "2026-12-29",
     "ninshin-shussan-koufukin-tsukaimichi-ser": "2026-12-29",
     "age3-pre-shokuji-douseki-fuan-voice": "2026-12-30",
-    "fuufu-kyoutsuu-ninshiki-kakawari-basics": "2026-12-31"
+    "fuufu-kyoutsuu-ninshiki-kakawari-basics": "2026-12-31",
+    "gakudo-houkago-yuttari-tsukare-cheer": "2027-01-01"
   }
 }

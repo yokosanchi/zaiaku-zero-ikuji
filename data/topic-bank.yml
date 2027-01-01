@@ -2345,3 +2345,16 @@
   stage: gakudo
   published_slug: gakudo-houkago-yuttari-tsukare-cheer
   published: '2026-12-31'
+- slug: sns-ninshin-matatabi-todo-trend
+  type: trend
+  title_seed: 「出産前にやるべき」SNS投稿に焦る妊婦さんへ
+  angle: SNSで流れるプレママのやりたいことリストやマタ旅比較のモヤモヤを紐解く/体調優先で過ごすことの肯定/公的機関の注意点と不安の手放し方
+  category: sns
+  official_sources:
+  - https://www.cfa.go.jp/
+  ref_urls: []
+  status: published
+  generated: true
+  stage: ninshin
+  published_slug: sns-ninshin-matatabi-todo-trend
+  published: '2027-01-01'

@@ -293,3 +293,5 @@
 - 2026-12-31 ➕ 新規（手書き） `fuufu-kyoutsuu-ninshiki-kakawari-basics` (basics / kakawari) — 7歳と3歳、子どもとの向き合い方を夫婦でそろえる
 - 2026-12-31 ➕ 新規 `gakudo-houkago-yuttari-tsukare-cheer` (cheer / kokoro) — 帰宅後に動けなくても大丈夫。夕方にゴロゴロして心を守る
 - 2026-12-31 🔧 点検 `fuufu-kyoutsuu-ninshiki-kakawari-basics` — 問題なし
+- 2027-01-01 ➕ 新規 `sns-ninshin-matatabi-todo-trend` (trend / sns) — SNSの出産準備リストに焦らなくて大丈夫
+- 2027-01-01 🔧 点検 `gakudo-houkago-yuttari-tsukare-cheer` — 問題なし
