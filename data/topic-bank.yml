@@ -2387,7 +2387,8 @@
   series: 理想形シリーズ
   not_before: '2027-01-04'
   title_seed: 失敗しても挑戦できる子の家は「失敗」への反応がちがう
-  angle: 親が「失敗は学びのチャンス」と受け止めるか「悪いこと」と受け止めるかが、子どもの「能力は伸びる」という考え方と関係していた研究（Haimovitz & Dweck 2016、小学4・5年と親73組）を紹介。親が「能力は伸びる」と思っているだけでは子に伝わらず、失敗への反応が伝わる/テストで悪い点のときの声かけ例/「なぜそうなる？（ロジック）」の節を必ず立てる/小規模研究で言い切れないと書く/読む親を責めない
+  angle: 親が「失敗は学びのチャンス」と受け止めるか「悪いこと」と受け止めるかが、子どもの「能力は伸びる」という考え方と関係していた研究（Haimovitz
+    & Dweck 2016、小学4・5年と親73組）を紹介。親が「能力は伸びる」と思っているだけでは子に伝わらず、失敗への反応が伝わる/テストで悪い点のときの声かけ例/「なぜそうなる？（ロジック）」の節を必ず立てる/小規模研究で言い切れないと書く/読む親を責めない
   category: kakawari
   stage: gakudo
   official_sources:
@@ -2540,3 +2541,17 @@
   - https://www.cfa.go.jp/policies/jidougyakutai/taibatsu
   ref_urls: []
   status: queued
+- slug: age3-pre-hamigaki-kihon-basics
+  type: basics
+  title_seed: プレ3歳の仕上げ磨き基本：嫌がる時の無理ない対応とポイント
+  angle: 嫌がる子供に悩む親の罪悪感を減らす切り口 / 小児歯科指針に基づく基本手順と安全対策 / 泣いた日は無理せず切り上げる手抜きのOKライン
+  category: hatsuiku
+  official_sources:
+  - https://www.cfa.go.jp/policies/boshihoken
+  - https://www.jpeds.or.jp/
+  ref_urls: []
+  status: published
+  generated: true
+  stage: age3_pre
+  published_slug: age3-pre-hamigaki-kihon-basics
+  published: '2027-01-01'

@@ -1,5 +1,5 @@
 {
-  "rotation_index": 146,
+  "rotation_index": 147,
   "last_run": "2027-01-01",
   "published": [
     {
@@ -877,6 +877,12 @@
       "type": "trend",
       "category": "sns",
       "date": "2027-01-01"
+    },
+    {
+      "slug": "age3-pre-hamigaki-kihon-basics",
+      "type": "basics",
+      "category": "hatsuiku",
+      "date": "2027-01-01"
     }
   ],
   "improve": {
@@ -1024,6 +1030,7 @@
     "ninshin-eiyou-kihon-basics": "2026-12-29",
     "ninshin-shussan-koufukin-tsukaimichi-ser": "2026-12-29",
     "age3-pre-shokuji-douseki-fuan-voice": "2026-12-30",
-    "gakudo-houkago-yuttari-tsukare-cheer": "2027-01-01"
+    "gakudo-houkago-yuttari-tsukare-cheer": "2027-01-01",
+    "age3-pre-hamigaki-kihon-basics": "2027-01-01"
   }
 }
