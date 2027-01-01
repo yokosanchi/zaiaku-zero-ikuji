@@ -295,3 +295,4 @@
 - 2026-12-31 🔧 点検 `fuufu-kyoutsuu-ninshiki-kakawari-basics` — 問題なし
 - 2027-01-01 ➕ 新規 `sns-ninshin-matatabi-todo-trend` (trend / sns) — SNSの出産準備リストに焦らなくて大丈夫
 - 2027-01-01 🔧 点検 `gakudo-houkago-yuttari-tsukare-cheer` — 問題なし
+- 2027-01-01 🗑️ 削除 `fuufu-kyoutsuu-ninshiki-kakawari-basics` — 管理人の判断で取り下げ
