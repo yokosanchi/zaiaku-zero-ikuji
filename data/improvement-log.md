@@ -300,3 +300,4 @@
 - 2027-01-01 ➕ 新規（手書き） `risou-undou-shinkei-ie-basics` (basics / saino) — 「運動神経がいい子」の家がしている遊び方（理想形シリーズ）
 - 2027-01-01 ➕ 新規（手書き） `risou-jiko-koutei-kan-ie-basics` (basics / kakawari) — 「自己肯定感が高い子」の家にあるもの（理想形シリーズ）
 - 2027-01-01 🗂️ ネタ追加 理想形シリーズ6本を topic-bank に queued（not_before で1/2〜1/7に1日1本）。家庭環境の影響回を2本含む
+- 2027-01-01 🗂️ ネタ追加 おすすめ度シリーズ5本を topic-bank に queued（1/2〜1/10に1日おき）。毎日できる行動1つの効果と★5段階のオススメ度

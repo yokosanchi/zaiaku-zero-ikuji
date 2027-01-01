@@ -2431,3 +2431,65 @@
   - https://www.j-flec.go.jp/
   ref_urls: []
   status: queued
+- slug: oshi-do-yomikikase-basics
+  type: basics
+  series: おすすめ度シリーズ
+  not_before: '2027-01-02'
+  title_seed: 読み聞かせの効果とオススメ度。1日数ページでいい
+  angle: 問いかけながら読むと4歳ごろまでの子で知能検査の点が上がった研究まとめ（Protzkoら2013）、幼いころの読み聞かせが不利な環境でも学力が高い子に多かった国の学力調査の分析、子どものころの読書量と大人の非認知能力の関係（国立青少年教育振興機構、相関）/冒頭の結論のすぐ後に「オススメ度：★★★★★」形式で1行（5段階。根拠の強さ・手間・続けやすさで決め、理由を1文添える）/「やること（1日何分・どんなふうに）」→「期待できる効果」→「なぜそうなる？（ロジック）」→「根拠の強さ（相関か実験か、どこまで言えるか）」の順/できない日があっても責めない/数字は出典どおりにし作らない
+  category: saino
+  stage: age1_2
+  official_sources:
+  - https://www.psychologicalscience.org/news/releases/diet-parental-behavior-and-preschool-can-boost-childrens-iq.html
+  - https://www.niye.go.jp/kenkyu_houkoku/contents/detail/i/155/
+  - https://www.mext.go.jp/content/20230531-mxt_chousa02-000030189_04.pdf
+  ref_urls: []
+  status: queued
+- slug: oshi-do-issho-ni-gohan-basics
+  type: basics
+  series: おすすめ度シリーズ
+  not_before: '2027-01-04'
+  title_seed: 家族で一緒にごはんの効果とオススメ度。毎日じゃなくていい
+  angle: 共食が多い子は朝食欠食が少ない・バランスよく食べる・生活リズムが整っているなどの関連（農林水産省「食育の推進に役立つエビデンス」、相関であり因果は言い切れない）/1日1回・週末だけ・品数は少なくていい/惣菜やレトルトでも一緒に食べれば十分（栄養を足す一工夫も併記）/冒頭の結論のすぐ後に「オススメ度：★★★★★」形式で1行（5段階。根拠の強さ・手間・続けやすさで決め、理由を1文添える）/「やること（1日何分・どんなふうに）」→「期待できる効果」→「なぜそうなる？（ロジック）」→「根拠の強さ（相関か実験か、どこまで言えるか）」の順/できない日があっても責めない/数字は出典どおりにし作らない
+  category: gohan
+  stage: age3_pre
+  official_sources:
+  - https://www.maff.go.jp/j/syokuiku/evidence/togo/html/part4-1.html
+  ref_urls: []
+  status: queued
+- slug: oshi-do-hayane-suimin-basics
+  type: basics
+  series: おすすめ度シリーズ
+  not_before: '2027-01-06'
+  title_seed: 早く寝かせることの効果とオススメ度。30分早めるだけ
+  angle: 厚生労働省「健康づくりのための睡眠ガイド2023」の年齢別の推奨睡眠時間（1〜2歳11〜14時間、3〜5歳10〜13時間、小学生9〜12時間）/寝る前の画面を減らす・寝る時刻を少しずつ前に/眠りの悩みが続くときは小児科へ/冒頭の結論のすぐ後に「オススメ度：★★★★★」形式で1行（5段階。根拠の強さ・手間・続けやすさで決め、理由を1文添える）/「やること（1日何分・どんなふうに）」→「期待できる効果」→「なぜそうなる？（ロジック）」→「根拠の強さ（相関か実験か、どこまで言えるか）」の順/できない日があっても責めない/数字は出典どおりにし作らない
+  category: nenne
+  stage: gakudo
+  official_sources:
+  - https://www.mhlw.go.jp/content/001305530.pdf
+  ref_urls: []
+  status: queued
+- slug: oshi-do-screen-jikan-kimeru-basics
+  type: basics
+  series: おすすめ度シリーズ
+  not_before: '2027-01-08'
+  title_seed: 動画の時間を決めることの効果とオススメ度。ゼロにしなくていい
+  angle: WHOの5歳未満向けガイドライン（1歳は座って画面を見る時間は勧めない、2〜4歳は1時間まで、少ないほどよい、代わりに大人との読み聞かせやお話）/夕飯準備中だけ・30分までなど決め方の例と、見たあとに「どれが面白かった？」と話す案/完全に禁止しなくていいと肯定/冒頭の結論のすぐ後に「オススメ度：★★★★★」形式で1行（5段階。根拠の強さ・手間・続けやすさで決め、理由を1文添える）/「やること（1日何分・どんなふうに）」→「期待できる効果」→「なぜそうなる？（ロジック）」→「根拠の強さ（相関か実験か、どこまで言えるか）」の順/できない日があっても責めない/数字は出典どおりにし作らない
+  category: kakawari
+  stage: age3_pre
+  official_sources:
+  - https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
+  ref_urls: []
+  status: queued
+- slug: oshi-do-sotoasobi-basics
+  type: basics
+  series: おすすめ度シリーズ
+  not_before: '2027-01-10'
+  title_seed: 体を動かして遊ぶことの効果とオススメ度。家の中でも数えていい
+  angle: 文部科学省「幼児期運動指針」（3〜6歳は毎日合計60分以上、多様な動きを楽しく）/家の中の遊びや園での時間も合計に入る/安全な場所で/同じサイトの運動神経の記事とは重ならないよう「1日の行動」として書く/冒頭の結論のすぐ後に「オススメ度：★★★★★」形式で1行（5段階。根拠の強さ・手間・続けやすさで決め、理由を1文添える）/「やること（1日何分・どんなふうに）」→「期待できる効果」→「なぜそうなる？（ロジック）」→「根拠の強さ（相関か実験か、どこまで言えるか）」の順/できない日があっても責めない/数字は出典どおりにし作らない
+  category: hatsuiku
+  stage: age3_pre
+  official_sources:
+  - https://www.mext.go.jp/a_menu/sports/undousisin/1319771.htm
+  ref_urls: []
+  status: queued
