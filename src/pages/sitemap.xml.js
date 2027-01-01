@@ -1,5 +1,6 @@
 import { getCollection } from 'astro:content';
 import { CATEGORIES, STAGES } from '../lib/site';
+import { SERIES } from '../lib/series';
 
 // @astrojs/sitemap はこの環境でビルドが落ちるため使わない（CLAUDE.md 参照）。
 // 代わりに手書きの XML エンドポイントで最小限の sitemap を出す。
@@ -9,9 +10,10 @@ export async function GET({ site }) {
     (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
   );
 
-  const staticUrls = ['/', '/about/', '/contact/', '/search/', '/blog/', '/archive/', '/categories/', '/stages/'];
+  const staticUrls = ['/', '/about/', '/contact/', '/search/', '/blog/', '/archive/', '/categories/', '/stages/', '/series/'];
   const catUrls = CATEGORIES.map((c) => `/categories/${c.key}/`);
   const stageUrls = STAGES.map((s) => `/stages/${s.key}/`);
+  const seriesUrls = SERIES.map((s) => `/series/${s.key}/`);
 
   const urlTag = (loc, lastmod, priority) =>
     `  <url><loc>${base}${loc}</loc>` +
@@ -26,6 +28,8 @@ export async function GET({ site }) {
     catUrls.map((u) => urlTag(u, undefined, '0.6')).join('\n') +
     '\n' +
     stageUrls.map((u) => urlTag(u, undefined, '0.6')).join('\n') +
+    '\n' +
+    seriesUrls.map((u) => urlTag(u, undefined, '0.6')).join('\n') +
     '\n' +
     posts
       .map((p) =>

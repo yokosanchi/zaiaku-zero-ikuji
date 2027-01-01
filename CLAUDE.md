@@ -334,6 +334,13 @@ pick_topic → research → draft → concept_rewrite → thumbnail → publish 
 
 ---
 
+### シリーズ（連載）（2027-01-01 追加）
+
+- 定義は `src/lib/series.ts` の `SERIES`（いまは `理想形シリーズ`・`おすすめ度シリーズ`）。記事の `tags` にシリーズ名が入っていれば、そのシリーズの記事になる。
+- 自動生成：`data/topic-bank.yml` の `series:` が記事タグの先頭に付く（`publish.py::_tags`）。`not_before: YYYY-MM-DD` のネタはその日まで選ばれない（`topic.py::pick`）。
+- 表示：`/series/`（一覧）、`/series/[key]/`（読む順＝公開の古い順に「第n回」）、記事末の `SeriesBox`（目次と前後の回）、記事上部のシリーズチップ、トップの「シリーズで読む」、フッター、sitemap。
+- シリーズを増やすときは `SERIES` に1件足すだけ。
+
 ## 8. トップページの動的パーツ
 
 - **「さいきん届いた記事」**：日付に関係なく、公開日が新しい順に最新3本を常に表示（`index.astro`）。下の「あたらしい記事」は重複しないよう4本目から、列の端に空きが出ない6の倍数で表示。カードは `ArticleCard` の `featured`。写真は `assignEyecatches` で割り当て、下の一覧へ `excludeImages` で渡して被りを防ぐ。
