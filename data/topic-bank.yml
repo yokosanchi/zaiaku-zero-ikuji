@@ -2362,25 +2362,24 @@
   type: basics
   series: 理想形シリーズ
   not_before: '2027-01-02'
-  title_seed: 「東大に入る子の家」の習慣、データで見ると本当に効くこと
-  angle: 「東大生の家はリビング学習」系の話は生存者バイアスと家庭の経済力の影響が混ざると正直に書く/国の学力調査の分析で、家の経済状況が厳しくても学力が高い子に多かった特徴（朝ごはんなど規則正しい生活・幼いころの読み聞かせ・最後まで取り組む力）を、相関であり因果ではないと断って紹介/「なぜそうなる？（ロジック）」の節を必ず立てる/実在の個人名は出さない/読む親を責めない
+  title_seed: 「勉強ができる子」の家の習慣、国の調査でわかったこと
+  angle: 国の学力調査の分析で、家の経済状況が厳しくても学力が高い子に多かった特徴（朝ごはんなど規則正しい生活・幼いころの読み聞かせ・最後まで取り組む力）を、相関であり因果ではないと断って紹介/家でできる小さな習慣に落とす/「東大生の家」の成功談は扱わない（同じサイトに別記事あり）/「なぜそうなる？（ロジック）」の節を必ず立てる/実在の個人名は出さない/読む親を責めない
   category: saino
   stage: gakudo
   official_sources:
   - https://www.mext.go.jp/content/20230531-mxt_chousa02-000030189_04.pdf
   ref_urls: []
   status: queued
-- slug: katei-kankyou-fuufu-genka-basics
+- slug: katei-kankyou-umarejun-seikaku-basics
   type: basics
-  series: 理想形シリーズ
+  series: 家庭環境と子どもの心シリーズ
   not_before: '2027-01-03'
-  title_seed: 子どもの前で夫婦げんかしちゃった…家庭環境が子に与える影響
-  angle: 家庭環境の影響回。意見の違いや言い合いがゼロの家はないと肯定/子どもの前での暴力や暴言は心理的虐待にあたり得ると公的情報で正確に/仲直りの姿を見せる・子どものせいではないと伝える、の具体策/「なぜそうなる？（ロジック）」の節を必ず立てる/DV・子育ての相談窓口（DV相談ナビ#8008、189など）に必ずつなぐ/読む親を責めない
+  title_seed: 「長男だから」「末っ子だから」？生まれ順と性格の関係
+  angle: 家庭環境の影響回。ドイツ・アメリカ・イギリスの2万人超を調べた研究（Rohrerら2015、米国科学アカデミー紀要）で、生まれ順は性格（外向性・協調性・まじめさ等）にほぼ影響しなかった/知能は第1子がわずかに高い傾向だが個人レベルではほぼ意味がない差/「お兄ちゃんだから」を言わなくていい/きょうだいそれぞれと1対1の時間/「なぜそうなる？（ロジック）」の節を必ず立てる/読む親を責めない
   category: kakawari
   stage: age3_pre
   official_sources:
-  - https://www.gender.go.jp/policy/no_violence/dv-child_abuse/index.html
-  - https://www.cfa.go.jp/policies/jidougyakutai/taibatsu
+  - https://press.uni-mainz.de/birth-order-has-only-very-small-effects-on-personality/
   ref_urls: []
   status: queued
 - slug: risou-shippai-chousen-ie-basics
@@ -2409,7 +2408,7 @@
   status: queued
 - slug: katei-kankyou-keizai-gakuryoku-basics
   type: basics
-  series: 理想形シリーズ
+  series: 家庭環境と子どもの心シリーズ
   not_before: '2027-01-06'
   title_seed: 家の収入で学力は決まる？家庭環境の影響と、家でできること
   angle: 家庭環境の影響回。国の学力調査の分析では家庭の経済状況が学力と関係すると正直に示す/一方で、経済状況を考えに入れても学習時間などの努力は学力と関係し、厳しい環境でも学力が高い子の家の特徴（規則正しい生活・読み聞かせ）がある/就学援助や図書館など無料で使える支えも紹介/「なぜそうなる？（ロジック）」の節を必ず立てる/数字は出典どおりにし作らない/読む親を責めない
@@ -2491,5 +2490,53 @@
   stage: age3_pre
   official_sources:
   - https://www.mext.go.jp/a_menu/sports/undousisin/1319771.htm
+  ref_urls: []
+  status: queued
+- slug: koekake-asa-hayakushite-basics
+  type: basics
+  series: 声かけ・叱り方シリーズ
+  not_before: '2027-01-08'
+  title_seed: 「早くして！」を減らす朝の声かけ。言う回数を減らす工夫
+  angle: 朝の支度で「早くして」が増える理由（時間の見通しが子どもにはない）/選ばせる・時計や絵カードで見える化・前の晩に準備、の具体例/肯定文で具体的に伝える工夫（公的資料）/「なぜそうなる？（ロジック）」の節を必ず立てる/読む親を責めない
+  category: kakawari
+  stage: age3_pre
+  official_sources:
+  - https://www.cfa.go.jp/policies/jidougyakutai/taibatsu
+  ref_urls: []
+  status: queued
+- slug: shiburi-kyuukeake-toukou-basics
+  type: basics
+  series: 登園・登校しぶりシリーズ
+  not_before: '2027-01-09'
+  title_seed: 長い休み明けに「学校行きたくない」と言われたら
+  angle: 休み明けは生活リズムと気持ちの切り替えで行き渋りが出やすい/理由を問い詰めず、まず聞く/休む日があっても大丈夫と肯定/続くときは担任・スクールカウンセラー・教育委員会の相談窓口へ（文部科学省の不登校対策COCOLOプラン、欠席中の学習も評価され得る）/「なぜそうなる？（ロジック）」の節を必ず立てる/読む親を責めない
+  category: kokoro
+  stage: gakudo
+  official_sources:
+  - https://www.mext.go.jp/a_menu/shotou/seitoshidou/1397802_00005.htm
+  ref_urls: []
+  status: queued
+- slug: koekake-kyoudai-genka-basics
+  type: basics
+  series: 声かけ・叱り方シリーズ
+  not_before: '2027-01-11'
+  title_seed: きょうだいげんかの声かけ。どっちが悪いかを決めなくていい
+  angle: 毎回裁かなくていい/危ないときは間に入って止める/それぞれの気持ちに名前をつける/上の子に「お兄ちゃんだから」を言わない/体罰や暴言によらない工夫（公的資料）/「なぜそうなる？（ロジック）」の節を必ず立てる/読む親を責めない
+  category: kakawari
+  stage: age3_pre
+  official_sources:
+  - https://www.cfa.go.jp/policies/jidougyakutai/taibatsu
+  ref_urls: []
+  status: queued
+- slug: koekake-shukudai-katazuke-basics
+  type: basics
+  series: 声かけ・叱り方シリーズ
+  not_before: '2027-01-13'
+  title_seed: 宿題・片付けをしない小学生への声かけ。言い合いを減らす
+  angle: 「やりなさい」の代わりに、始める時刻を一緒に決める・最初の1問だけ隣にいる・終わりを見える化/できたことを具体的にほめる/叱りすぎた日のやり直し/体罰や暴言によらない工夫（公的資料）/「なぜそうなる？（ロジック）」の節を必ず立てる/読む親を責めない
+  category: kakawari
+  stage: gakudo
+  official_sources:
+  - https://www.cfa.go.jp/policies/jidougyakutai/taibatsu
   ref_urls: []
   status: queued
