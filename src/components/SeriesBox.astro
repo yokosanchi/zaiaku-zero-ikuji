@@ -1,0 +1,91 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { ACCENT } from '../lib/site';
+import type { SeriesMeta } from '../lib/series';
+
+interface Props {
+  series: SeriesMeta;
+  posts: CollectionEntry<'blog'>[]; // 読む順に並んだシリーズの記事
+  currentSlug: string;
+}
+
+const { series, posts, currentSlug } = Astro.props;
+const idx = posts.findIndex((p) => p.slug === currentSlug);
+const prev = idx > 0 ? posts[idx - 1] : undefined;
+const next = idx >= 0 && idx < posts.length - 1 ? posts[idx + 1] : undefined;
+// 長くなりすぎないよう、今の記事の前後を中心に最大7本まで見せる
+const start = Math.max(0, Math.min(idx - 3, posts.length - 7));
+const shown = posts.slice(start, start + 7);
+---
+
+<section
+  class:list={[
+    'mt-8 rounded-[1.75rem] border-2 border-ink/5 p-5 shadow-pop',
+    ACCENT[series.accent].softBg,
+  ]}
+  data-pagefind-ignore
+>
+  <p class="flex flex-wrap items-center gap-x-2 font-heading text-base font-bold text-ink">
+    <span>{series.emoji}</span>
+    <a href={`/series/${series.key}/`} class="inline-flex min-h-[44px] items-center underline decoration-2 underline-offset-2">
+      {series.label}
+    </a>
+    <span class="text-sm font-medium text-ink-soft">（全{posts.length}本・この記事は第{idx + 1}回）</span>
+  </p>
+
+  <ol class="mt-2 space-y-1 text-base">
+    {
+      shown.map((p) => {
+        const n = posts.indexOf(p) + 1;
+        return p.slug === currentSlug ? (
+          <li class="flex min-h-[44px] items-center gap-2 rounded-xl bg-white/80 px-3 font-bold text-ink">
+            <span class="shrink-0 text-sm text-ink-soft">第{n}回</span>
+            <span class="leading-snug">{p.data.title}</span>
+          </li>
+        ) : (
+          <li>
+            <a
+              href={`/blog/${p.slug}/`}
+              class="flex min-h-[44px] items-center gap-2 px-3 leading-snug text-ink-soft underline decoration-2 underline-offset-2 hover:text-coral-deep"
+            >
+              <span class="shrink-0 text-sm no-underline">第{n}回</span>
+              <span>{p.data.title}</span>
+            </a>
+          </li>
+        );
+      })
+    }
+  </ol>
+
+  <div class="mt-3 grid gap-2 sm:grid-cols-2">
+    {
+      prev ? (
+        <a
+          href={`/blog/${prev.slug}/`}
+          class="flex min-h-[44px] items-center rounded-2xl bg-white px-4 py-2 text-sm font-bold text-ink shadow-pop transition-transform hover:-translate-y-0.5"
+        >
+          ← 前の回
+        </a>
+      ) : (
+        <span />
+      )
+    }
+    {
+      next ? (
+        <a
+          href={`/blog/${next.slug}/`}
+          class="flex min-h-[44px] items-center justify-end rounded-2xl bg-white px-4 py-2 text-sm font-bold text-ink shadow-pop transition-transform hover:-translate-y-0.5"
+        >
+          次の回 →
+        </a>
+      ) : (
+        <a
+          href={`/series/${series.key}/`}
+          class="flex min-h-[44px] items-center justify-end rounded-2xl bg-white px-4 py-2 text-sm font-bold text-ink shadow-pop transition-transform hover:-translate-y-0.5"
+        >
+          シリーズの一覧へ →
+        </a>
+      )
+    }
+  </div>
+</section>

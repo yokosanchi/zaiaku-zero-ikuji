@@ -3,6 +3,8 @@ import type { CollectionEntry } from 'astro:content';
 import BaseLayout from './BaseLayout.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import CrossSiteCard from '../components/CrossSiteCard.astro';
+import SeriesBox from '../components/SeriesBox.astro';
+import type { SeriesMeta } from '../lib/series';
 import { CATEGORY_MAP, STAGE_MAP, ARTICLE_TYPES, ACCENT } from '../lib/site';
 import
 {eyecatchFor}
@@ -14,9 +16,11 @@ interface Props {
   related?: CollectionEntry<'blog'>[];
   nextReads?: CollectionEntry<'blog'>[];
   toc?: { depth: number; slug: string; text: string }[];
+  series?: SeriesMeta;
+  seriesPosts?: CollectionEntry<'blog'>[];
 }
 
-const { post, related = [], nextReads = [], toc = [] } = Astro.props;
+const { post, related = [], nextReads = [], toc = [], series, seriesPosts = [] } = Astro.props;
 const {
   title,
   description,
@@ -155,6 +159,20 @@ const share = {
       >
         {type.emoji} {type.label}
       </span>
+      {
+        series && (
+          <a
+            href={`/series/${series.key}/`}
+            class:list={[
+              'inline-flex min-h-[44px] items-center rounded-full border-2 border-ink/5 px-3.5 py-1 text-sm font-bold shadow-pop transition-transform hover:-translate-y-0.5',
+              ACCENT[series.accent].softBg,
+              ACCENT[series.accent].text,
+            ]}
+          >
+            {series.emoji} {series.label}
+          </a>
+        )
+      }
     </div>
 
     <div class="mt-3 flex flex-wrap gap-2">
@@ -199,6 +217,10 @@ const share = {
         <slot />
       </div>
     </div>
+
+    {series && seriesPosts.length > 0 && (
+      <SeriesBox series={series} posts={seriesPosts} currentSlug={post.slug} />
+    )}
 
     {
       snsRefs.length > 0 && (

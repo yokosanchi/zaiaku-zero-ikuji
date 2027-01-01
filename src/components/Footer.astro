@@ -1,6 +1,7 @@
 ---
 import Logo from './Logo.astro';
 import { CATEGORIES, STAGES } from '../lib/site';
+import { SERIES } from '../lib/series';
 
 const year = new Date().getFullYear();
 ---
@@ -42,6 +43,16 @@ const year = new Date().getFullYear();
             CATEGORIES.map((c) => (
               <a href={`/categories/${c.key}/`} class="inline-flex min-h-[44px] items-center hover:text-coral-deep">
                 {c.emoji} {c.short}
+              </a>
+            ))
+          }
+        </nav>
+        <p class="pt-1.5 text-xs font-bold text-ink">シリーズ</p>
+        <nav class="flex flex-wrap gap-x-5">
+          {
+            SERIES.map((s) => (
+              <a href={`/series/${s.key}/`} class="inline-flex min-h-[44px] items-center hover:text-coral-deep">
+                {s.emoji} {s.label}
               </a>
             ))
           }
