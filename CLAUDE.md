@@ -336,7 +336,7 @@ pick_topic → research → draft → concept_rewrite → thumbnail → publish 
 
 ### シリーズ（連載）（2027-01-01 追加）
 
-- 定義は `src/lib/series.ts` の `SERIES`（いまは `理想形シリーズ`・`おすすめ度シリーズ`）。記事の `tags` にシリーズ名が入っていれば、そのシリーズの記事になる。
+- 定義は `src/lib/series.ts` の `SERIES`（理想形／おすすめ度／声かけ・叱り方／家庭環境と子どもの心／登園・登校しぶり）。記事の `tags` にシリーズ名が入っているか、`slugs` に載っていれば、そのシリーズの記事になる。公開済みの記事は `slugs` に足すだけで入れる（記事ファイルとURLは変えない）。1記事1シリーズ（`SERIES` の先にあるものが優先）。
 - 自動生成：`data/topic-bank.yml` の `series:` が記事タグの先頭に付く（`publish.py::_tags`）。`not_before: YYYY-MM-DD` のネタはその日まで選ばれない（`topic.py::pick`）。
 - 表示：`/series/`（一覧）、`/series/[key]/`（読む順＝公開の古い順に「第n回」）、記事末の `SeriesBox`（目次と前後の回）、記事上部のシリーズチップ、トップの「シリーズで読む」、フッター、sitemap。
 - シリーズを増やすときは `SERIES` に1件足すだけ。
