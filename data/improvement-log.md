@@ -305,3 +305,5 @@
 - 2027-01-01 🗂️ ネタ調整 学力の回を国の調査の「家の習慣」に絞り、夫婦げんか（既存記事と重複）を生まれ順に差し替え。声かけ3本・登校しぶり1本を1/8〜1/13に追加
 - 2027-01-01 ➕ 新規 `age3-pre-hamigaki-kihon-basics` (basics / hatsuiku) — 嫌がる仕上げ磨きは無理なく切り上げて大丈夫
 - 2027-01-01 🔧 点検 `age3-pre-hamigaki-kihon-basics` — 問題なし
+- 2027-01-02 ➕ 新規 `risou-gakuryoku-toudai-ie-basics` (basics / saino) — 勉強ができる子の家庭習慣とは？親が無理せず試せる基本のき
+- 2027-01-02 🔧 点検 `koekake-iikae-bamenbetsu-basics` — 問題なし

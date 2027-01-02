@@ -2369,7 +2369,9 @@
   official_sources:
   - https://www.mext.go.jp/content/20230531-mxt_chousa02-000030189_04.pdf
   ref_urls: []
-  status: queued
+  status: published
+  published_slug: risou-gakuryoku-toudai-ie-basics
+  published: '2027-01-02'
 - slug: katei-kankyou-umarejun-seikaku-basics
   type: basics
   series: 家庭環境と子どもの心シリーズ
