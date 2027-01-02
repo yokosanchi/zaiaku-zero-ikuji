@@ -5,6 +5,7 @@ import ArticleCard from '../components/ArticleCard.astro';
 import CrossSiteCard from '../components/CrossSiteCard.astro';
 import SeriesBox from '../components/SeriesBox.astro';
 import type { SeriesMeta } from '../lib/series';
+import { readingMinutes } from '../lib/readingTime';
 import { CATEGORY_MAP, STAGE_MAP, ARTICLE_TYPES, ACCENT } from '../lib/site';
 import
 {eyecatchFor}
@@ -40,6 +41,8 @@ const {
 } = post.data;
 const
 eye=eyecatchFor(post,1200); import { assignEyecatches } from '../lib/eyecatch.mjs'; const relatedImages = assignEyecatches(related, 640, [eye, eyecatchFor(post, 1200, 1)]);
+
+const minutes = readingMinutes(post.body);
 
 const cat = CATEGORY_MAP[category];
 const stg = STAGE_MAP[stage];
@@ -120,8 +123,11 @@ const share = {
     >
       {title}
     </h1>
-    <p class="mb-4 mt-2 font-hand text-sm text-ink-soft">
+    <p class="mt-2 font-hand text-sm text-ink-soft">
       {dateLabel} 公開{updatedLabel && ` ・ ${updatedLabel} 更新`} ・ {author}
+    </p>
+    <p class="mb-4 mt-1 font-hand text-sm text-ink-soft" data-reading-time data-pagefind-ignore>
+      読む目安 約{minutes}分
     </p>
 
     {
